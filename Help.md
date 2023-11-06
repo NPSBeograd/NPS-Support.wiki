@@ -1,7 +1,11 @@
 # Advanced-Manufacturing-Cost-Calculation
 Our demo package encompasses transactions that require posting. Through a practical example, our goal is to illustrate how costs are subsequently allocated to different work centers. To enhance and expedite your familiarity with Advanced Manufacturing Cost Calculation, the package contains relevant data. In the following steps, you are required to post several costs to the General Ledger. Costs recorded in the General Ledger can be distributed, and are specifically linked to capacity costs, as detailed in the following text.
+
+## Cost posting
+
 1.	Begin by conducting a search for "Purchase Invoice." Within the package, you will find two purchase invoices. One invoice corresponds to the expenses incurred (from vendor NPS) for electricity and other associated costs, while the other invoice is related to the materials utilized in product manufacturing. Both invoices need to be posted in the accounting system. 
 In this manner, we have logged the expenses in the General Ledger and acquired the materials intended for consumption during product production.
+
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b8d630b4-c5e4-4ffc-b12a-38c0ef31b575.png)
 
