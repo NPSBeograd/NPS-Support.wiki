@@ -240,7 +240,9 @@ By posting this journal, as a result value entry and general ledger entry will b
 
 # Electronic Invoicing
 
-# ****1.** Obtaining of API key**
+## Settings
+
+ ****1.** Obtaining of API key**
 
 After registering on the E-fakture portal you need to select the "API management" section from the “Settings” menu.
 
@@ -254,7 +256,7 @@ Once the new page opens you need to toggle the “Active” button and copy the 
 After the settings have been adjusted, the user does not have to log into the E-Fakture portal in order to send an invoice since they will be able to regularly create and post documents through Business Central as usual. Logging into the E-Fakture portal is only necessary if there arises a need for more detailed document checks or changes to the settings.
 
 
-# **2. Service Connections**
+ **2. Service Connections**
 
 After the API key is obtained it is necessary to enter said API key into further settings in Business Central. By entering the Service Connections search you are to select EIN e-Invoice setup.
 
@@ -274,7 +276,7 @@ In the same setting, in the Treasury section, fill in the data essential for int
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8d82582a-0c07-43af-8ec8-76dbc9b79359.png)
 
 
-# **3. Electronic Documents Formats**
+  **3. Electronic Documents Formats**
 To access the formats, you need to set the following: Type the keyword Company Information in the search bar and set the user experience to premium. The following image represents the tab page that will open after the search.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4b77b051-e3a2-4432-a23f-1e6131d91904.png)
@@ -313,7 +315,7 @@ All customers’ cards whose profile is set up in this way can send e-invoices d
 
 In both of these cases, sending is always initiated from the Actions -> Electronic Invoicing -> Send Sales Invoice
 
-# **4. VAT Posting Setup**
+  **4. VAT Posting Setup**
 
 On the VAT posting setup, each combination of VAT posting that is used for invoicing should be marked with a corresponding letter in the "Tax category" field. In the search, type VAT Posting Setup, select the VAT Business Post. Group and add the tax category on the VAT posting setup tab itself, as in the picture.
 
@@ -329,7 +331,7 @@ According to the current Tax Administration instructions, VAT categorize are def
 Based on the previously listed categories, the settings should be set so that 20% VAT can indicate the letter "S", exemption from VAT can be indicated by the letter combination "AE", etc.
 
 
-# **5. VAT Product Posting Groups**
+ **5. VAT Product Posting Groups**
 
 In the case of a sales invoice with a line of 0% VAT, it is mandatory that the code of the article of the law according to which the right to calculate VAT of 0% is acquired is entered in the description of the product posting group for VAT on the group used when posting invoices with 0% VAT. The code must be entered in the exact format mandated by the Ministry of Finance.
 
@@ -341,7 +343,7 @@ After this setting, you move on to the setting of posting for VAT, where the cor
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a73f2ccd-d033-4ba9-b388-210d9baa6545.png)
 
-#  **6. Standardize codes for units of measure**
+  **6. Standardize codes for units of measure**
 
 
 In order to standardize codes for the units of measure, possible units of measure that will be used when creating invoices are defined on the E-Faktura portal. In order for the exchange of documents on the NAV/BC-SEF relationship to be possible, it is necessary to standardize the units of measure in the "Units of measure" table. Possible units of measure are:
@@ -364,7 +366,7 @@ Adjustment in NAV/BC is done by adding one of the mentioned units of measure to 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6a8dc2a7-a2dd-4c45-b930-ffa6a24ca053.png)
 
 
-# **7. EU country/region code**
+ **7. EU country/region code**
 
 
 As the working principle of E-Fakture is based on the exchange of data that is in accordance with the European exchange system, the country codes must also be defined according to precisely mandated standards. Until now, the encryption standards of the countries were not taken into account, so the existing codes cannot be changed. In the search, type the country/region because a new setting is required in the fields:
@@ -378,7 +380,7 @@ As the working principle of E-Fakture is based on the exchange of data that is i
 
 If the exchange of invoices is extended to other countries, the same setting must be made for each new country.
 
-# **8. Customer Card – Public companies**
+ **8. Customer Card – Public companies**
 
 If we work with clients who are public companies (they have a JBKJS number - a unique number of users’ of public funds), it is necessary to fill in their cards with JBKJS number as well as the PIB number. JBKJS is transferred over from the Treasury Administration portal into the JBKJS field in the customer's card.
 
