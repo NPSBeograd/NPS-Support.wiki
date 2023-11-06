@@ -116,3 +116,120 @@ When you've finished following all the steps to import the package, an additiona
 **Premium Experience**- All the features mentioned in the user documentation for Business Central are designed with the assumption of the Premium experience, implying that these features encompass the entire range of User Experience elements.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-98534cae-d42b-432a-be9f-4eae7d5fc4f8.png)
+
+## How to setup and use Advanced Manufacturing
+
+**1. Defining the types of capacity costs.** 
+
+Using the "search" function, we can access the table of capacity costs. The types of costs can be defined according to the company's preferences. In our case, we have created capacity costs that correspond to the expenses we recorded in the general ledger, and we are offering guidance on allocating them to the work center in the subsequent text.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-251a571a-f860-4a7a-8441-afca29125d9d.png)
+
+**2. Linking the G/L Account with the work centers.** 
+
+In the capacity cost allocation table, each work center should be associated with the cost type from the previous step. In the "g/l account" field, it is necessary to enter a range of accounts (e.g., 51...51999) or a single G/L Account that represents a specific cost type. Because the costs that are recorded in the general ledger need to be transferred to the Capacity Cost Share table. It's possible to consider only costs that are recorded with a specific dimension value. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2fff762c-30bf-43d7-b302-9b4cabe9ffab.png)
+
+
+- Type – Determines the type of capacity cost allocation.
+
+-  No. – Number of the work center.
+
+- Description – Work center name.
+
+- Capacity Code  Cost type label (electricity, gas, wages, other...). The cost types defined in the "Capacity Cost" table.
+
+- Entry Type – Specifies the type of capacity cost share (Direct cost, Indirect cost). This data is taken from the work center card, where the definitions of these entries are specified.
+
+On the work center card, you can assign indirect costs (shown under the posting section with an image of indirect costs), and you can enter the percentage of the indirect cost. Work Center Card:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-331d5a08-921b-4a32-badd-e00f99ee484f.png)
+
+The image demonstrates the transfer of the indirect cost percentage from the work center card, where it is defined, and how it impacts of capacity costs. The indirect cost percentage is assigned to direct costs during the calculation process
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8ab14fb9-c179-4428-b329-199e0e828b26.png)
+
+- Direct Unit Cost – Specifies the cost of one unit of the selected item or resource.
+
+- Indirect cost – Percentage of indirect cost defined at the work center card. This percentage is applied to the direct cost.
+
+- Unit Cost – Specifies the cost of one unit of the item. It is obtained when you divide. The Cost Posted in GL (share): Capacity Quantity
+
+- New Unit Cost – Specifies the new cost of one unit of the item on the line.
+
+- G/L Account No. – Represent a cost account or a group of cost accounts in the general ledger where actual costs incurred at a given Work Center are recorded.
+
+- Share of Cost on G/L account % – Represents the percentage of actual costs from defined accounts that should be allocated to the given work center (and thus to all products produced on it in the given period)
+
+- Cost Posted to GL – It determines whether the cost is posted in the general ledger (GL).
+
+- The Cost Posted in GL (share) – Determines the cost posted to GL (share).
+
+- Capacity Quantity – Determines the amount of capacity.
+
+_**Note**: You need to post your production journal using the standard "Released Production Order" function and then change its status to "Finished"._
+
+
+The complete cost can be taken from the set configuration or only a percentage can be entered. Both direct and indirect costs can be mapped at each work center. After completing the setup, you should proceed to the "Adjust Capacity cost" action. This action will show the amounts for the Direct Unit Price, Unit Price, and New Unit Price.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-31f79879-be25-4c70-a011-86769e979836.png)
+
+_**Note:** The Direct Unit Price, Unit Price, and New Unit Price will be visible in the capacity cost share table only after the Production Journal and Adj. Capacity Journal are posted._
+
+
+_The field Share of Cost % on the account also has an impact on the price. The percentage value in the Share of Cost % field is calculated from the posting of the Adj. Capacity Journal. In Business Central, the system considers the capacity of a work center, multiplies it by one hundred, divides it by the total capacity, and then applies this resulting percentage to the cost amount allocated to the work center in the capacity allocation table._
+
+
+**3. Creating and posting Calculation**
+
+Initiating a calculation based on previously set parameters is done using an ‘’Adj. capacity Journal’’. After opening journal, it is necessary to set the package for a specific calculation (for specific period).
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3962f87e-99b6-4ea5-b8ba-a79ba302c3a3.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-93f65d3d-0451-40f7-abc0-24392a5b3674.png)
+
+**4. Filling journal**
+
+After setting up the Journal Batches, the mapping process is initiated in 4 steps, as in the picture.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-00e49138-8da3-41b2-9fbf-5d4a46b465da.png)
+
+Once we have selected mapping, the Capacity Cost Share page opens, where we initiate the mapping process:
+
+**1) Initialization Mapping** - Implies that the mapping for the given subsequent capacity calculation is created as a copy of the current mapping.
+
+**2) Update the cost share on account by cost code and entry mapping** - The percentage costs share at the work center is calculated based on the capacity consumed.
+
+**3) Checking the applicability of direct costs**- The process of checking the applicability of direct costs entails identifying costs that the specified work centers cannot fully absorb due to insufficient activity (such as work hours or production quantity) during the designated period. These unabsorbed costs are subsequently categorized as indirect costs and they are distributed among work orders.
+
+**4) Unapplied cost share** - It checks if any cost is not allocated and updates the Share of Cost %  field.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b25c0d95-dac0-4467-8437-0a896bb105fc.png)
+
+
+**5. Adjust Sherd per Order**
+
+After completing all four mapping points, you should return to the Adj. Capacity Journal, it is necessary to fill the Journal. That function will automatically fill in the lines of the order for further posting.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-415ffacd-9666-476d-a3ca-68d65f42956d.png)
+
+
+_**Note:** Before posting Adjust Capacity Journal, it is necessary to:_
+
+_• Promptly post all consumption items or outputs for active work orders._
+
+_• Close completed work orders (if a work order is not closed, only additional capacity items are booked, and they are transferred to actual production costs only after the work order is closed)._
+
+_• Post depreciation for fixed assets for the calculation period (e.g., on the last date of the calculation period), as well as invoices for other expenses that are allocated-mapped as direct (indirect) capacity labor costs._
+
+_• Initiate processing for calculating unrealized exchange rate differences (particularly important at the end of the year)_
+
+
+**6. Journal posting**
+
+The final step is to post Adj. Capacity Journal.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d1fa8fa1-b718-458a-ba98-ce65c91d9bef.png)
+
+By posting this journal, as a result value entry and general ledger entry will be created. Also, after posting the journal, it is necessary to initiate report ''Adjust Cost - Item Entries'' to apply the calculation to the cost of produced items.
