@@ -147,8 +147,51 @@ All customers who have a KJS Type defined on their card will be sent to the Cent
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-76bf5d7a-b512-468f-a3f8-43a5da3b08aa.png)
 
 
+# Work with documents
+
+##  **1. Get Purchase Invoice**
+
+In order to get electronic invoices from the portal, we enter Purchase e-Invoices in the search box, then select Electronic Invoicing -> Get purchase invoice from the Actions tab.
 
 
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-715da585-c6bd-43d2-8de0-cabc18a7095b.png)
+
+
+After confirming we want to get invoices from the portal, a new window pops up offering us the option to choose which invoice we want to download. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-69589da0-03c2-4ed5-85f2-2a1e0b8ad86a.png)
+
+
+If we want to download an individual invoice, then we enter the ID which is found on the portal in the designated field. The ID for the individual purchase invoice can be copied from the URL, as seen in the picture.
+
+![image.png](/.attachments/image-1de56b31-ce14-45d6-a8a2-89bce70644a6.png)
+
+
+Once the download is done, you get a confirmation that the download was successful, as shown in the picture
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f085c079-c879-4d50-910f-77594a07083f.png)
+
+When we open the downloaded invoice (2x click on the invoice) in order to accept it we start the process of posting the purchase invoice. In addition to accepting, we also have the option of rejecting incoming invoices on the same page.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a01a0d5-8fcd-466d-a94a-cbd8d023696b.png)
+
+After accepting it, we will receive a confirmation message, as shown in the picture
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a521d5fc-eac1-4b2b-b6bd-43e379a7ddfb.png)
+
+ **2. Create incoming document** 
+
+After the invoices have been downloaded from the portal, we create the incoming document from the same page where we confirmed the accepting of the invoice by clicking on the function Related -> Incoming document -> View document, as shown in the picture.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fc5841d3-0366-4bf4-b9dc-21c2090f3655.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ea1bee4c-dbde-4a71-b592-317dd0fcdf75.png)
+
+Once the window opens, we get a document for posting by clicking the record.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-dca8671e-c999-497e-b2e3-b537386a95af.png)
+
+After entering the lines, we can post the document.
 
 
 
