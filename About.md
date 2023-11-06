@@ -45,10 +45,3 @@ Check how to create a [ New Issue ](https://github.com/NPSBeograd/BusinessCentra
 **[Support product Life Cycle](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/64/Support-Product-Life-Cycle)**
 
 Check our timetable that NPS has to offer in Support Product Life cycle. Our goal is to maintain regulatory features up to date.
-
-**Support Service**
-
-
-|Company ​Name  |  ​Phone| ​E-mail |
-|--|--|--|
-| NPS d.o.o.|+381 11 260 9850|info@nps.rs|
