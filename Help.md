@@ -34,3 +34,39 @@ _**Calendar** - Shows the sum of the available time for all work and machine cen
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ad5eb864-5a2f-4f50-a97f-0ffbd5839628.png)
 
 When you confirm OK, the calendar initialization process is completed.
+
+
+# How to create-Prod. Order Report
+This report offers valuable insights into the production quantity, the associated material consumption and the level of capacity utilization specific to that quantity. The rows of the report show the quantities produced, the amount of material consumed for that quantity and the capacity utilized for that quantity. 
+
+In the search bar, enter Prod. Order - Detailed Calc.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f64b7a09-eb93-4443-9e5c-e99a707b940e.png)
+
+**1) Produced Show** - If it's checked, it indicates that the item details will be shown.
+
+**2) Component Show** - If the checkbox is checked, it indicates that material costs will be shown on the report.
+
+**3) Capacity Show** - If the checkbox is checked, it indicates that capacity costs will be shown on the report.
+
+**4) Status** - On the list, you can choose the order status for which you wish to review the details.
+
+**5) No.**  -  Select Production Order 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bf7cd817-f7ec-48c6-9509-8a555cdc4f5a.png)
+
+This report shows us:
+
+1. The produced quantity per unit of measure.
+
+1. The amount of material consumed for the produced quantity per unit of measure (for example, for a package, one material is in kg, and the other material is in pcs).
+
+1. The amount of capacity consumed for the produced quantity per unit of measure (for example, for a package, it's in minutes).
+
+1. The costs included in production and their proportion (allocated based on the specified percentage in the capacity cost distribution table).
+
+1. The total cost value per work centers.
+
+1. The total value of the produced product.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9559ef1c-a005-4ff2-8570-f8052df063c3.png)
