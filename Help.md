@@ -9,7 +9,6 @@ In this manner, we have logged the expenses in the General Ledger and acquired t
 
 3.	Work centers have been created within the package. They are set up for product manufacturing, as per our example from the package, as shown in the image below.
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3147f1f9-b430-48cd-85ce-6993985ab06e.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3147f1f9-b430-48cd-85ce-6993985ab06e.png)
 
 4.	 Navigate to the search bar and enter Items. In that page, there is a product along with two materials used for its production. The product is accompanied by Production (BOM) and by Routing,  as shown in the image below.
 
@@ -19,9 +18,9 @@ In this manner, we have logged the expenses in the General Ledger and acquired t
 
 When the status is set to NEW, the use of Production BOM and Routing is not possible.
 
- ![image.png](/.attachments/image-adde8fce-eae5-4a98-bc5c-cd5174e4c863.png)
+ ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-adde8fce-eae5-4a98-bc5c-cd5174e4c863.png)
 
-![image.png](/.attachments/image-08d05724-b2e8-4c76-8675-7f6a2e065e55.png)
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-08d05724-b2e8-4c76-8675-7f6a2e065e55.png)
 
 You need to initiate the action Calculate Work Center Calendar at the work center.
 
@@ -30,8 +29,8 @@ _**Note:** The work center calendar calculation is a standard action that you ca
 _**Calendar** - Shows the sum of the available time for all work and machine centers that are assigned to each work center group. You can view the information by day, week, month, quarter, year, or fiscal period by selecting the appropriate matrix option prior to selecting Show Matrix. You can also view the capacity by any capacity units of measure that you've defined._
 
 
-![image.png](/.attachments/image-82415cbd-3095-4fb0-9316-d6f32ade4d1f.png)
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-82415cbd-3095-4fb0-9316-d6f32ade4d1f.png)
 
-![image.png](/.attachments/image-ad5eb864-5a2f-4f50-a97f-0ffbd5839628.png)
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ad5eb864-5a2f-4f50-a97f-0ffbd5839628.png)
 
 When you confirm OK, the calendar initialization process is completed.
