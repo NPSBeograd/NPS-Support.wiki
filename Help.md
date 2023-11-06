@@ -70,3 +70,49 @@ This report shows us:
 1. The total value of the produced product.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9559ef1c-a005-4ff2-8570-f8052df063c3.png)
+
+## How to import Advanced Manufacturing Cost Calculation package
+Import the package to familiarize yourself with our Advanced Manufacturing Cost Calculation. This package assists in the analysis of production costs and optimization to achieve greater efficiency, accuracy, and prudent decision-making in the manufacturing environment. 
+
+_**Note:** The package available for import into your system is a demo. This implies that you should import it into an empty environment or a sandbox, and you're welcome to experiment with its functionalities to gain a better understanding for our Advanced Manufacturing Cost Calculation._
+
+In the search bar enter Assisted Setup.
+1.	Select the Set Up NPS Manufacturing Management package. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4b964c8a-6d62-495a-93a7-724f3e915114.png)
+
+2.	Accept warning and next.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-674986d4-2165-4b82-8c10-32c127435cb1.png)
+
+3.	Select demo.
+
+![image.png](/.attachments/image-204432fa-b897-44cb-a257-fbe3d49b12bd.png)
+
+4.	Download package.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e90045a4-bae3-4a6d-8492-879705e84baa.png)
+
+5.	It asks the question only the first time you download the package. - Allow Always
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-79fe5358-f208-4f12-8b52-2ca95a1600ab.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-06cc3f4f-c051-4049-b0e3-03f1d9beaf7c.png)
+
+6.	Apply Package and next.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fa609e67-7eb4-47a8-a1d6-d9c47d97c393.png)
+
+7.	Finish.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8082af1a-2ac7-4c31-ade1-d8359a27e692.png)
+
+The package will be ready in a matter of minutes, allowing you to resume your work in Business Central.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3e9056b-d8bf-4c12-af1b-4574a1d9878d.png)
+
+When you've finished following all the steps to import the package, an additional tuning is required under **Company Information → User Experience → Premium,** as shown in the image. Enter Company Information into the search bar.
+
+**Premium Experience**- All the features mentioned in the user documentation for Business Central are designed with the assumption of the Premium experience, implying that these features encompass the entire range of User Experience elements.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-98534cae-d42b-432a-be9f-4eae7d5fc4f8.png)
