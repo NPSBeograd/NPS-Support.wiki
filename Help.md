@@ -9,7 +9,7 @@ In this manner, we have logged the expenses in the General Ledger and acquired t
 2.	Navigate to the search bar and enter General Journal. In this page General Journal, you will be required to post the salary cost and depreciation that have been previously entered. After posting journal entry you will receive expenses in the general ledger, related to the capacity costs and work centers.
 
 3.	Work centers have been created within the package. They are set up for product manufacturing, as per our example from the package, as shown in the image below.
-
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/master/.attachments/image-3147f1f9-b430-48cd-85ce-6993985ab06e.png)
 [[https://github.com/NPSBeograd/NPS-Support/blob/master/.attachments/image-3147f1f9-b430-48cd-85ce-6993985ab06e.png|alt=Alt Text]]
 
 4.	 Navigate to the search bar and enter Items. In that page, there is a product along with two materials used for its production. The product is accompanied by Production (BOM) and by Routing,  as shown in the image below.
