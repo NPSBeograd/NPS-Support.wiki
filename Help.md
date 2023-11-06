@@ -36,7 +36,7 @@ _**Calendar** - Shows the sum of the available time for all work and machine cen
 When you confirm OK, the calendar initialization process is completed.
 
 
-# How to create-Prod. Order Report
+##  How to create-Prod. Order Report
 This report offers valuable insights into the production quantity, the associated material consumption and the level of capacity utilization specific to that quantity. The rows of the report show the quantities produced, the amount of material consumed for that quantity and the capacity utilized for that quantity. 
 
 In the search bar, enter Prod. Order - Detailed Calc.
