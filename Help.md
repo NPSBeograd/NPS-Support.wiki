@@ -10,7 +10,7 @@ In this manner, we have logged the expenses in the General Ledger and acquired t
 
 3.	Work centers have been created within the package. They are set up for product manufacturing, as per our example from the package, as shown in the image below.
 
-[[/.attachments/image-3147f1f9-b430-48cd-85ce-6993985ab06e.png|alt=Alt Text]]
+[[https://github.com/NPSBeograd/NPS-Support/.attachments/image-3147f1f9-b430-48cd-85ce-6993985ab06e.png|alt=Alt Text]]
 
 4.	 Navigate to the search bar and enter Items. In that page, there is a product along with two materials used for its production. The product is accompanied by Production (BOM) and by Routing,  as shown in the image below.
 
