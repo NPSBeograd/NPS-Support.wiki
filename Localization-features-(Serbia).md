@@ -2098,10 +2098,10 @@ By clicking the button _Preview_ on the request page, the report will be present
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-570b5a69-423b-4149-8c64-a44d746b4061.png)
 
-# Differences from standard reports
+_Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
-## 🔹 NPS Customer-Detail Trial Balance
+## 🔹 NPS Customer - Detail Trial Balance
 
 Shows a detail trial balance with entries for selected customers for a selected period. This report provides with further details on Customer balance accounts. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. The report can be used at the close of an accounting period, for example, or for an audit.
 
@@ -2164,7 +2164,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d50d149-98cf-467a-b5b2-8b09a0ea540f.png)
 
-# Differences from standard reports
+_Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
 ## 🔹 NPS Customer-Summary Aging Simp
