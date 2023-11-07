@@ -46,7 +46,7 @@ __Number series for Vendors can be the same as for Contacts, or they can be diff
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5385b0bf-66dd-4702-be1d-5696bfe4e8a4.png)
 
-Check the Vendors list, there should be a Vendor with the same number and data as the contact and with the settings as the selected [template](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/66/Help).
+Check the Vendors list, there should be a Vendor with the same number and data as the contact and with the settings as the selected [template](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors).
 
 ##   🔹 Customer Vendor-templates
 
