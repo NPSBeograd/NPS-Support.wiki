@@ -149,7 +149,7 @@ All customers who have a KJS Type defined on their card will be sent to the Cent
 
 # Work with documents
 
-## Purchase
+* ## Purchase
   **1. Get Purchase Invoice**
 
 In order to get electronic invoices from the portal, we enter Purchase e-Invoices in the search box, then select Electronic Invoicing -> Get purchase invoice from the Actions tab.
@@ -194,7 +194,7 @@ Once the window opens, we get a document for posting by clicking the record.
 
 After entering the lines, we can post the document.
 
-## Sales
+* ## Sales
  **1. Invoices**
 
 The process of creating sales invoices is done in a standardized procedure by entering sales invoices in the search bar and creating your new sales invoice for the respective customer. For the purposes of sending the data specification together with the sales invoice/order document, it is necessary to define the tax liability method field. The tax liability method field is located in the output document in the electronic invoicing section. The field gives us following options to choose from: trade date, issue date, payment date.
