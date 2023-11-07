@@ -310,6 +310,867 @@ If your Purchase credit memo account is set to have posting only on debit side, 
 |53100| -100,00 | - |
 | 43500 | 100,00 |  -|
 
+## 🔹 Change debit credit side
+
+This functionality allows you to change posting side of transactions.
+It is provided to change in Customer ledger entries, Vendor ledger entries, Bank account ledger entries and FA ledger entries.
+
+### ▪️ **How to change debit credit side:**
+
+1. Go to G/L ledger entries
+2. Choose entry you want to change
+3. Go to Actions - Functions - Change debit/credit
+4. It will automatically change side of your entry.
+
+_Example:_
+
+1. Find posted purchase invoice
+2. Choose entries to change side, for example vendor ledger entry
+3. Check if it is adjusted in Vendor ledger entries
+
+## 🔹 Red reversal posting
+
+Sometimes a user wants to _Undo_ shipment or a receipt. In these cases, it is more suitable to post this undo as **red reversal**, causing opposite sign transaction on the same side, instead of making new net change entry on the related account.
+
+**General Ledger Setup**
+
+To use this functionality, you need to set up some fields on table General Ledger Setup.
+
+1.	Open General Ledger Setup.
+2.	On field Show Amounts on General tab choose the option All Amounts.
+
+To simplify, in a standard transaction posting, take Purchase credit memo as an example. Without this option, posting entries would show:
+
+
+|**G/L account**| **Debit amount** |  **Credit amount**|
+|--|--|--|
+| 53100 | -100,00 |  -|
+|43500| 100,00 | -|
+
+
+If you choose and activate _Correction_ on the Purchase credit memo general tab, posting will change:
+
+
+|**G/L account**| **Debit amount** |  **Credit amount**|
+|--|--|--|
+| 53100 | -100,00 |  -|
+| 43500 | - |-100,00  |
+
+
+
+
+It posts correction of vendor balance account on the same credit side, with minus as an opposite sign of the original invoicing posting.
+
+_Note_: In this example assumption is that our cost account 53100 has already set up posting only on debit side, as cost account usually have. 
+
+
+**Example with inventories**
+
+The same functionality will correct posting on the same side, without creating new net change.
+Bellow you will find the example for Purchase credit memo.
+
+_Purchase credit memo (inventories)_
+
+
+|**Account number**|  **Debit amount**| **Credit amount** |
+|--|--|--|
+| 43500 | - | -1200 |
+|27000|-200|-|
+|13200|-|1000|
+|13009|1000|
+|13000|-1000|-|
+
+_13200 - Inventory account;
+13009 - Inventory adjustment account;
+13000 - Purchase account_
+
+
+# 🔶 Document Subtypes
+
+## 🔹 Purchase document subtype
+
+Here is the example with new Purchase document subtype for transactions of return of goods sold. According to specific VAT regulation, in a certain situations this return is to be considered as new outgoing net change and requires new VAT settings. 
+
+Therefore, new VAT business posting group is POVDOBIZFA, set up to post this return through outgoing VAT account for sales (470001), instead of incoming account(270001). It is necessary to enter this account in Purchase VAT account field.
+
+Also, there is a new Posting no.series created for this transaction type, PKFPOVDOB.
+
+|  **Code**| **Description** |**Doc.type**  |**VAT gen.buss.post.gr.**  |**Posting no.series(Purchase hdr)**  |
+|--|--|--|--|--|
+| POVDOBIZFA |Povrat dobavljacu izl.fakt. izl.pdv  |Credit memo|POVDOBIZFA|PKFPOVDOB|
+
+If we select this new Purchase document subtype code, in Purchase credit memo General tab, posting result would look like in the table below:
+
+|**G/L account**|  **Debit amount**| **Credit amount** |
+|--|--|--|
+| 96000 |  -| 1000,00 |
+|10009|1000,00|-|
+|10000|-|1000,00|
+|470001|-|200,00|
+|43500|1200,00|-|
+|96000|600,00|-|
+|10009|-|600,00|
+
+## 🔹 Sales document subtype
+
+In our example, there is a new sales document subtype for items in use to test new machine. 
+
+|  **Code**| **Description** | **Doc.type** |**Gen.buss.post.gr.**  |  **VAT buss.post.gr.**| **Payment method code**| **Post.no.series** |
+|--|--|--|--|--|--|--|--|
+| POTZTPM | Items expenditure for new machines testing | Invoice | POTZTPM | PRESKPDVV | POZTPM| PFKRAS|
+
+Defined sales account for this combination is set to be 62106 (_Revenues from activating products to test the operation of a new machine_). 
+
+VAT buss. post. group is PRESKPDV – VAT is defined to be 0% and new posting no. series is PKFRAS.
+
+New payment method code is created as POTZPM, with Balance account type set to be _G/L cost account_ 511400 (_Spent products for testing new machine_). Here we want to post this transaction as an expenditure, since the revenue will be equal to our expenses and to "close" customer balance with posting the transaction. You can create customer for internal purposes to post similar transactions.  
+
+As we post our invoice and choose subtype POTZPM in general tab on our sales invoice document, we get G/L entries from the table below:
+
+|**G/L account**|**Debit amount**  |**Credit amount**  |
+|--|--|--|
+| 96000 |  -| 10000,00 |
+| 98000 | 10000,00 | - |
+| 62106 |  -|10000,00 |
+| 20400 | 10000,00 | - |
+| 511400 | 10000,00 |  -|
+| 20400 | - | 10000,00 |
+
+
+# 🔶 Document-Printout
+
+## 🔹 Internal-Invoice
+
+## 🔹 Purchase-Credit Memo
+
+## 🔹 Purchase-Receipt
+
+## 🔹 Sales-Quote
+
+## 🔹 Sales-Credit Memo
+
+## 🔹 Sales-Invoice
+
+## 🔹 Sales-Shipment
+
+## 🔹 Sales Pro Forma Invoice
+
+## 🔹 Service-Shipment
+
+## 🔹 Service-Credit Memo
+
+## 🔹 Service-Invoice
+
+## 🔹 Warehouse-Posted-Receipt
+
+## 🔹 Warehouse-Posted-Shipment
+
+# 🔶 Double-Posting
+
+## 🔹 Direct double posting on account
+
+Double posting should be active if one transaction (ex. Cost of materials) is to be recorded both on class 5 and class 9, by defining two additional accounts: _Double posting – account and Double posting – balance account_.
+
+In cases similar to this one, when one additional cost account is required, it is easy to define two additional double posting accounts (Double posting-account and Double posting-balance account). As a result, we will have regular G/L entries and additionally, class 9 entries. 
+1.	Go to Chart of accounts and find Account number for double-posting.  Edit Account card, and on the _Posting tab_ activate _Double posting_ option 
+2.	Define _Double posting – account_ and _Double posting – balance account_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9a1c3627-08d0-407b-869f-df3f11a66803.png)
+
+## 🔹 Double-posting through dimension group values
+
+Double posting accounts can depend on a dimension (Cost centre department or any other dimension). 
+
+You can select dimensions to be obligatory for double posting and to set up dimension groups codes for dimensions selected for double posting. Groups are related to dimension values. 
+Needed is to define specific accounts for double posting (class 9) for each dimension group code (warehouse, purchase, sales etc).
+
+If, for example, dimension for obligatory double posting was Cost centre dimension, as a result of this setting every posting on cost accounts brings related posting on debit side of class 9, depending on dimension group value for Cost centre that is used on a document. 
+
+With dimension group value selection, we practically pre-define posting result, meaning to which account will our transaction double-post after we select certain group dimension value.
+It is necessary to adjust dimension settings in order to respect this dependence. 
+
+1.	Go to Dimensions and select dimensions for obligatory double-posting
+2.	Next search for _Dimensions_ page, select _Dimension – Dimension values_ from the ribbon, for dimensions previously selected for double posting
+3.	New page with dimension values will open. On the page, define _Group dimension codes_
+4.	Go to G/L account card – _Navigation – Double posting setup_ and write down account numbers for each group dimension codes 
+
+
+_Note_: For cost accounts, it is necessary to set dimension posting as required for cost centre.
+
+# 🔶 Banking and Electronic Payment
+
+## 🔹 Payment import and export files
+
+**How to export payment journal lines file**
+
+After the payment lines for vendors and/or employees are confirmed, these can be exported as txt. file, ready for import within the electronic payment app.
+
+To export this file, go to _Confirmation/Related/Payments/E-Payment export_:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ad47fcbd-125d-4563-8582-d5475136063f.png)
+
+
+
+**How to import bank statement**
+
+From Electronic payment menu select _Statement_:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-518a276a-51c3-4c0e-99ac-653c78f046b8.png)
+
+Next, go to _Related/Payments/E-payment import_
+
+New window will appear, choose file for import (previously exported from el. payment app).
+During importing process, the system searches for customers/vendors by bank account. If there is no bank account on customer/vendor card, there will be a notification warning.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ea5d9778-f75f-49b7-ac66-1c153d3c4eb7.png)
+
+Even though some customer/vendors have not been found, all the transaction will be imported. Depending on side (Debit/Credit), the system will choose Account type (Vendor or Customer) leaving account no. empty if those lines have not been found. 
+
+If payment needs to post as prepayment, there is a filed _Prepayment_ that has to be checked.
+
+Vendor and customer ledger entries that are found by credit reference no. will be selected for application in "Applies to doc. no". If desired, further entries application can be completed through this journal. 
+
+After regular control of the statement, it can be posted through "Post" action on header.
+
+## 🔹 Payment-suggestions
+
+
+**How to create vendors payment suggestion**
+
+Go to _Electronic payment menu_. Select bank you want to work with. Next step is to choose Preparation - El. payment journal will open. Choose option _Prepare/Suggest_ _vendor payments_. In new window, define important filters: 
+
+- _Last payment date_: Last invoice date that will be included in payment suggestions; all entries before that date and on the date will be included
+- _Use vendor priority_: if there are limited payment funds, type in Available amount LCY and along with this filed the system will suggest lines by priority until this limit is entirely used
+- _Posting date_
+- _Summarize per vendor_: activate this option if all vendor entries need to show as summarized in one line
+-  _New doc. no. per line_ - type manually if no. series are not set up
+If there are already suggested lines in other journal batch, the system will show warning, escaping the possibility to have duplicated payments:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-36743dc0-ab18-4f5b-94e1-23c8ef7b936b.png)
+
+**Vendor payments confirmation**
+   
+Next step is to select and confirm lines for payment. If all the lines need to be selected, choose _Related/Payments/Confirmation_:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-aa4b5efb-13da-4061-8bac-3ebfaaab325d.png)
+
+Payment lines will be found in _Confirmation_ at the Electronic payment menu:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-cbf8f88c-de97-4002-a1d8-700a2e109763.png)
+
+**How to create employee payment suggestion**
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c30bec29-2ec4-4a79-a5d1-71a988be407d.png)
+
+
+Similar to Vendor payment suggestion, go to Electronic payment menu, choose Preparation :
+
+1. Suggest Vendor Payments.
+
+2. Suggest Employee Payments.
+
+Next thing to fill in is the request page
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d1a785a7-1d7b-4510-98b7-98fc6245bbda.png)
+
+## 🔹 Sales & Receivables Setup
+
+On the Sales & Receivables Setup page there is a field Def. Credit Ref. Formula Code. The field is adjusted and the formula is defined for further recognition. The field will be filled in on sales invoices and on posted sales invoices.
+
+![image.png](/.attachments/image-856fe800-a28f-430f-96ec-7c1dfdb5bb51.png)
+
+To create a code, choose select from full list.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7a61bda3-1953-4965-a2ee-584e3b134a0d.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-901db977-fe3b-49f3-8ec0-01fda55cb7df.png)
+
+1. Code name is entered
+2. Enter the description for the code
+3. Model - it can be filled in, it is not a mandatory field
+4. Formula - gives us a list where we can choose parameters
+5. The maximum number of parameters allowed to be selected
+
+
+Sales invoices - Invoice Detailes
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-92aa0fc9-7589-4b9d-86c6-3a1261287799.png)
+
+Posted sales invoice - Invoice Detailes
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b5d02bde-9982-40ba-888c-1bcb8b28e8f7.png)
+
+The Credit Reference No field will also be filled in on the statement. When importing txt format.
+
+## 🔹 Set-up bank accounts
+
+The first setting when creating a bank account is the number series. Entering the search  bar No. Series.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5c30694b-49d8-414d-ab97-0c2d6bd7b1a1.png)
+
+After that enter in the search Electronic Payment menu. Action New will open a new bank card.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5469d6b3-c04d-4831-993b-ac3d700c2b53.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d5c3e55-4a5b-4a6d-a7fc-f46725a63c8e.png)
+
+
+**How to set up bank accounts**
+
+It is necessary to set up bank accounts – posting groups, currency, account number, no. series, source codes. For each bank you can set up **General journal template**, defining type – Electronic payment, Bal. Account type – Bank account, No. series, and Source code.
+
+![image.png](/.attachments/image-42d60968-ee34-423e-9377-56c2cc02a7bf.png)
+
+You can set up _General journal batches_ for each bank: 
+- _Copy VAT setup to journal lines_ (whether the program calculates VAT for accounts and balancing accounts on the journal lines of the selected journal batch)
+- _Insert XML data ports_ requires to complete setup, depending on bank client, both for file imports and exports
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f57f2548-a530-4f5b-b77b-a2929a47b035.png)
+
+No series and XMPL port need to be entered on General Journal Batch.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-41f42cd1-aa94-4e77-9d6e-d37ca94381bf.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3a2ce683-5ea3-44a1-8026-cf33a7386f74.png)
+
+# 🔶 Fixed Assets Management
+
+
+Functionality is enabled for overview and analyses of Fixed assets posting transactions types and dates such as: preparation, activation, depreciation, acquisition cost, maintenance, insurance.
+1.	Open Fixed asset details report and set filters:
+
+2. _Options_:
+-	_Depreciation book_: choose entries to print
+-	_New page per asset_: check if yes
+-	_Include reversed entries_: check for reversed entries in report
+-	_Starting date, Ending date_: enter to define period for your report
+
+3. _FA filters_: 
+-	_No_: if you want to choose one, or a few fixed assets
+-	_FA_ class code: FA group listed by class code
+-	_FA subclass code_: FA group listed by subclass code
+-	_Budgeted asset_: choose whether to show budgeted fixed assets
+
+Some of the additional filters to use for your report optimisation are _Acquisition date, FA posting group, FA posting date filter, Location code, Under maintenance etc_.
+
+The report can be printed, reviewed, or sent to pdf, Word or Excel format for further analyses.
+
+## 🔹 FA History
+
+Functionality enables tracking of Fixed assets location and responsible employee/customer changes. 
+Functionality also includes report, with the purpose to verify where specific FA is/was or to whom it is/was assigned.
+
+ **Fixed Asset Setup**
+
+To enable FA history entries and therefore the following report, it is necessary to activate field _Enable FA History_ on the page Fixed Asset Setup.
+1.	Open Fixed Asset Setup.
+2.	Set field Enable FA History to enable posting of FA History Entries when Location or Responsible Employee is changed on Fixed Asset Card.
+
+ **How to update information on FA Location Code - Responsible Employee - Responsible Customer on Fixed Asset Card**
+
+For each fixed asset, you must set up a card, containing information about the asset. If you want to log changes that are made on Fixed Asset, you should check the steps below.
+1.	Open Fixed Asset Card.
+2.	Enter or change a value in the field FA Location Code - Responsible Employee - Responsible Customer. The program shows a message to assign a change to Fixed Asset. By choosing an option "Yes", FA Location Code - Responsible Employee - Responsible Customer is changed/entered. The program automatically creates a new entry in FA History table with all related data.
+3.	The program also shows a message to print FA Assignment/Discharge. This report can be printed by choosing a button Preview.
+4.	You can check new entries by choosing History Entries on button History on Navigate Tab.
+
+ **Print FA Assignment/Discharge Report**
+
+If you want to print changes about FA Location Code, Responsible Employee or Responsible Customer, you can do that any time.
+
+1. Open Fixed Asset card.
+1.	Go to _Report_ tab and find/print FA Assignment/Discharge report.
+2.	This report can be filtered by FA History entry:
+-	Type: Location, Employee, Customer
+-	Additional filters: Date, Old value, New value, Entry no…
+
+ **How to check FA history entries**
+
+FA history enabling provides that all the changes of Location, Customer or Employee are recorder and available through FA History entries. 
+1.	Go to search option and type FA history entries 
+2.	Entries will enlist by No., Type, FA No., Old value, New value, Creation date and some extra information.
+
+ **How to print FA history report:**
+
+FA history entries can be analysed through FA history report. 
+1.	Find and open FA history report
+2.	_Group by_: Location, Responsible employee, Responsible customer
+3.	_As of date_: type the date after the changes are made in order to get information
+4.	_Filter: FA history entry_
+-	You can choose between FA No., Creation date, Type, New value, Old value
+
+
+## 🔹 FA Preparation posting type
+
+Analytical record of fixed assets is extended by additional setting and extension for fixed assets that are not yet being active and in use. These fixed assets should be posted through separate account for FA in preparation, _Preparation account_.
+ 
+ **How to set up FA posting groups:**
+
+
+To set up and use this functionality, it is necessary to update information within FA posting groups. Therefore, new Preparation account is to be defined in the same column name. 
+
+1.	Go to FA posting groups. Write down the Preparation account in the column Preparation
+2.	As a result, if selected on Purchase documents, among with Acquisition cost, posting will go through Preparation account instead of Acquisition cost account
+
+**How to choose Preparation on Purchase documents:**
+
+As previously mentioned, it is necessary to post FA purchase differently if your fixed asset is not planned for immediate activation and usage.
+
+1. On the Purchase order lines, FA posting type is to be Acquisition cost
+2. Next step is to find column FA preparation and check in order to activate new posting functionality
+
+ **How to activate FA:**
+
+1.	For FA activation go to FA list, select the FA for activation and choose button “_Activate Fixed asset_” on the Action ribbon
+2.	The same action is possible within FA card through Actions – “_Activate Fixed asset_”
+3.	This posting creates two FA/GL journal lines, for each fixed asset and two FA and G/L entries accordingly. This amount transfers from FA preparation account to FA Acquisition account, and FA is ready in use
+
+## 🔹 Set depreciation on FA classes and subclasses
+
+**FA classes depreciation setup**
+
+Our feature provides with possibility to define depreciation book, method and percentage by each FA class and subclass. It makes it easier to fill in all necessary information regarding depreciation by only choosing the right class/subclass, instead of filling out each FA detail card separately. 
+
+Every company can define FA subclasses in accordance to their particular classification and this functionality will provide simple and easy set up of depreciation types and percentages, set in advance for each particular sublass.
+
+In addition, by local law and regulations, companies are obliged to keep records on tax depreciation book. In that case, you can easily set up classes for tax book along with percentages and by doing so, define in advance important information for this separate depreciation record.
+
+
+1.	**Search for **FA classes****: here you can define different classes and depreciation percentages for tax depreciation book. By selecting the class when you create new FA on card, it will automatically set up tax depreciation details
+2.	**Search for FA subclasess**: with subclasses there is a possibility to set equal depreciation method and percentage for different FA sublasses within the company. 
+There by selecting the subclass, you automatically define depreciation details for your fixed asset
+
+# 🔶 Item FA Reclassification
+
+## 🔹 Reclass FA to Item
+
+The following steps precede the creation and posting of this document are:
+1.	Go to Reclass Item to FA list - Type in search Item to FA Reclass.
+2.	Click on New to create new document
+3.	Enter FA number at document header and posting dates
+4.	Enter item number, location code, quantity and amount in document line
+5.	All other data is transferred from setup
+6.	Entered and checked data document must be posted
+7.	Clicking on Post a new document is created – Posted Reclass Item to FA journal
+8.	It is possible to print necessary report from the registered document
+
+
+## 🔹 Reclass Item to FA
+
+The following steps precede the creation and posting of this document are:
+1.	Go to Reclass Item to FA list - Type in search Item to FA Reclass.
+2.	Click on New to create new document
+3.	Enter FA number at document header and posting dates
+4.	Enter item number, location code, quantity and amount in document line
+5.	All other data is transferred from setup
+6.	Entered and checked data document must be posted
+7.	Clicking on Post a new document is created – Posted Reclass Item to FA journal
+8.	It is possible to print necessary report from the registered document
+
+# 🔶 NBS web service integration
+
+## 🔹 How to use
+
+Below is the list of all available actions included within this functionality.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a2fbf2c-947c-482e-b111-5bf766ffa336.png)
+
+**Local banks**
+
+This action will import all the information about state registered banks - name, address, contact info, homepage.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2cb4e417-1154-4196-9c33-26d2ae6e3ef3.png)
+
+**Currencies**
+
+This action provide complete exchange currency list. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d7d5ec3c-b31c-42e2-84de-7bea101b71f9.png)
+
+It also provides NBS exchange rates import - through daily job, or action when needed. 
+Daily jobs settings are placed within Job queue entry, where parameters can be edited if necessary. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a64a14bc-1724-41ae-a13a-99e646b19f61.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fbca2187-78ec-4670-b099-ed2afb61958b.png)
+
+**Activities**
+
+Provides info of designated industry groups. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-586304f8-5c16-4848-a0f1-5bbad73f51ff.png)
+
+**Territory regions**
+
+Updates information about state regions:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b9ee9757-9c75-4093-b9be-857dcd55212d.png)
+
+**Countries**
+
+It downloads countries database.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1d25ee03-b7bd-41b9-89af-c57a675bf3f3.png)
+
+
+**Partner data**
+
+This action can be called through customers/vendors cards:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-132daba1-a8fa-4b1c-898d-844d41cccedd.png)
+
+It updates partner's data information - name, address, region, registration date, activity ...It is necessary to have Registration no. recorded on Customer/Vendor card in order for this action to work. It can also help to create new contact - by adding only registration no., the rest of data will be inserted.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-120f9134-f91b-48fa-a21b-8cebc6dcb3fa.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3536f95-a525-4d0e-973a-580f310fed1f.png)
+
+It also serves to link industry activity to contacts and can be used further for marketing segmentation for different industry activities. 
+New contact can be also created from the Contact list:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f856d4b2-ca9a-4938-9462-5cb78eb5ef69.png)
+
+New window will open, to type either Registration no, or VAT registration no. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-daf44b76-6b8a-4739-ab3f-ad75afac8657.png)
+
+With confirmation, company data will show, and with confirmation, new contact is created.
+
+
+**Customer/Vendor bank accounts**
+
+It is enabled to insert and update partner's bank accounts. This action can be initiated for all customers and vendors, or for particular ones, through customer/vendor cards. 
+It works only if VAT registration number is familiar. 
+
+
+**Daily jobs for currencies and bank list update**
+
+It is possible to set up daily jobs, actions that will occur on daily basis, on the exact time, to update the last published exchange currency list and bank list.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b1b7d61c-537f-4f59-91c5-4b1a770cdb92.png)
+
+
+## 🔹 NBS web service integration
+
+Importing a list of contacts could be done by invoking these two actions:
+
+1. Download Excel template 
+
+2. Customer/Vendor from Excel 
+ 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ae3e5529-0250-4523-b5c3-45c4524dc909.png)
+
+_**1.Download Excel template**_ -  Excel contains all important data for creating a contact card (customer and vendor)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e76fbe1a-9082-4f87-96e8-759881271639.png)
+
+The following fields should be filled in:
+- VAT Registration No.
+- Registration No.
+- Customer Templates 
+- Vendor Templates
+- Old customer No - if you transfer data from the previous software
+- Old customer name if you transfer data from the previous software
+- Old vendor No - if you transfer data from previous software
+- Old vendor name - if you transfer data from the previous software
+
+Mandatory fields that need to be filled in are VAT Registration No. or Registration No., Customer Templates and Vendor Templates. If there isn't  such data, contact, customer and vendor won't be created . Other fields from the table should be  filled in if you need that data.
+
+
+**_2.Customer/Vendor from Excel_** -  Invoking this action the data will be imported from Excel
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c00ca2e9-3058-434d-b163-52173861aafa.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d8cd3694-f996-402c-b37f-0f44be42c5fd.png)
+
+On the request page button choose will allow us to select the excel document that we want to import. If any vat registration number is not correct, you will receive error message.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-eb0d8f60-f94b-4d47-b91d-ee575b1b5725.png)
+
+## 🔹 Service setup
+
+
+There are pre-conditions for this extension to be activated.
+
+- Company's membership in National bank of Serbia web system
+- Installation of digital certificate
+
+Find from the menu or search for _Setup&Extensions_, _Service connections_/_NBS Setup._
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0b41cdd3-9882-4269-bd09-65cecee501c3.png)
+
+Click on NBS Setup, then _Setup_.
+
+Enter _NBS user name_, _NBS password_, _NBS licence ID_. The rest will be automatically filled in by clicking on _Set URLs to default_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b4e15ed0-fcab-417f-8dd6-ee6798749bae.png)
+
+Click on "_Test connection_" action. 
+
+If needed, check "Block customer if bank is blocked" and/or "Block vendor is bank is blocked".
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a47f10ac-a088-4f2d-83fa-c1f8b1077b9d.png)
+
+# 🔶 Physical inventory posting
+
+## 🔹 Items reclassification journals
+
+Item reclassification journal can be used for item characteristics changes – variant, dimensions, guarantee expiry date, items tracking codes. 
+
+In order to use this functionality, here are the steps to follow:
+
+1.	Find this journal in Quick search engine - Items reclassification journals
+2.	Define field in Journal lines
+-	Posting date
+-	Item no.
+-	Location code/bin code: old codes
+-	New location code/new bin code: type new code
+-	Variant code, dimension code: old variant, dimension code
+-	New variant column, new dimension code column: type new variant or new dimension code
+-	Quantity: enter quantity for reclassification
+-	Applies to entry: use this field when you want to connect original entry with reclassification entry
+
+3.	If you want to reclassify items with tracking, tracking information can be changed within _Navigate/Lines/Item tracking lines_. On item reclassification lines add information about old and new item tracking serial nos/lot nos/date
+4. Post reclassification journal and check items ledger entries 
+
+## 🔹 Physical inventory order
+
+This functionality provides possibility to do physical inventories, besides Physical inventories journal.
+
+Its benefit lies in the fact to have additional option to organize whole process according to rule, one location, one physical inventory order. 
+Counting goes for one order and one location. 
+
+Inventories can be counted multiple times for one order/location, for example when item groups need to be assigned to different employees.
+
+_The steps go as it follows:_
+
+1.	Physical inventories order creation – for expected quantities are filled in from system information
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e997b2be-873e-47a9-87c5-175778912c7a.png)
+
+2.	Calculation inventory creation – from phys. inventory order, one or more
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fca464c2-cd89-43b3-8151-4741594cb80d.png)
+
+3.	Register of counted quantity in calculation of inventories – manual entry or importing csv file.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b873f6c9-57cb-4b47-9aa5-1c6dc0fea159.png)
+
+
+4.	Physical inventory order posting – at the end of the process of calculating, counting and recording
+
+**Setup:**
+
+
+
+In order to use this functionality, go to _Inventory setup_, _Numbering tab_ and set fields for Physical inventory orders series no. and Posted inventory no. series no.
+
+**Details on physical inventory order creation:** 
+
+1.	In the header of this document are information about the way to complete this activity, and in lines are information on items and locations.
+   
+Document header:
+-	No.
+-	Description
+-	Location code
+-	Responsible employee
+-	Responsible inventory order employee
+-	General product posting group
+-	General business posting group
+-	Order date
+-	Posting date
+-	Dimensions
+
+2.	The next step is to  activate _Calculate lines_ option from the ribbon. This option calculates recorded inventories by defined filters
+   
+It is necessary to turn on option „Calculate qty expected“ in order for the system to suggest qty on hand.
+This processing will fill in physical inventory order lines with calculated quantity in column Exp.qty. 
+
+The column _Use item tracking_ shows if there is tracking or not.
+For each line with tracking, information on tracking for calculated qty is displayed through option _Line-Item tracking lines – Expected item tracking lines._ 
+
+**Create new recordings**
+
+As mentioned, this process is to be done through order and it can be more than one, usually depending on employees no, responsible for this activity.
+
+Inventories counting list is a document for recording physical actual inventories qty found or counted on actual locations. 
+This document is created through option _Make new recording_.
+If we don't select/filter, it will count for all the lines from physical inventory order.
+
+To create counting of items from the order, go to _Navigate – Order – Recording:_
+
+Counting and recording was created for all the lines from the order. Counting shows 0 qtys as we need to enter physical qtys that we found on a certain location. If for one item needs to enter data in more lines, mark the line you want to copy and click Functions – copy line- enter no. of copies and click ok. This will create as many lines with the same data.
+
+On your physical inventory list, you need to fill in with phys. qty and information about serial no. or lot no., if items have tracking codes. 
+
+This list can be printed out.
+
+**After counting and recording:**
+
+Besides manual process of filling out the counted quantities, the lines can be filled in through .txt files. There is a function _Export recording lines_. Complete the list with recorder quantities and go to option Import recording lines. It should automatically add order lines. For those lines you have counted and recorded items, the column _Recorded_ is going to be checked and you won't be able to import file/lines before you uncheck field. 
+
+When this completed, it is necessary to check in option _Finished_. There is an option Reopen, in case this document has to re-edit. 
+
+
+**Physical inventory order posting:**
+
+When counting and recording are finished, the system connected and coupled lines from initial order with lines from the physical recording list. It is shown in order lines. On the initial order document, it is visible that recording is finished and in lines counted quantities and no. of counted (recorded) lines. 
+
+If the process is truly completed, change the status to _Finished_. The system will automatically calculate surpluses and shortages according to serial nos or lot nos.
+
+You can check tracking lines for each lines separately.
+This order can be printed. When all done, it is needed to post the order. The result is Posted physical inventory order and its entries. 
+
+
+**Physical inventories order entries:**
+
+In this example, we have one item with lot no. That has a surplus and shortage in other lot no.
+It will post positive and negative differences. Lots do have different unit price as well.
+
+|  Item no.|  Lot no.| Quantity exp. | Quantity recorded |  Direct unit price|  Unit price|
+|--|--|--|--|--|--|
+| A00029| 12345 | 5 |3| 1000|925  |
+|A00029  |  101112|3  | 5| 800|  925|
+
+
+The first line should be posted as negative correction, the second line as a positive correction.
+
+The positive correction post with average Unit price, negative corrected are valued according to item costing method - items actual cost. 
+
+**Examples on physical inventory orders:**
+
+Let’s assume our item costing method is FIFO and provide some data on items in order to show value entries resulted after posting surplus or shortage of inventory with two different lots. Another assumption is that Automatic cost adjustment is set to "always". For this reason, average unit price will adjust to actual cost of item according to Cost method, each time shortage(neg. correction) is posted.
+
+**Example 1 - Surplus, one lot.no**
+
+|Item ledger entry type|Item ledger qty.  |Cost amount(actual)  | Cost per Unit | Cost posted to G/L |
+|--|--|--|--|--|
+|  Pos. adjustment| +1 |  +925|+925  |  +925|
+
+
+**Example 2 - Shortage, 1 piece, two lot nos.**
+
+_Information on example_:
+Quantity before ph. Inv.: 
+
+- 1st purchase, lot.1, 2 pcs, Cost: 1000                          
+- 2st purchase lot 2: 5 pcs, Cost: 800
+
+_Value entries:_
+
+|Item ledger entry type|Item ledger qty.  |Cost amount(actual)  |Cost per Unit  |Cost posted to G/L  |Entry no.  |
+|--|--|--|--|--|--|
+|  Neg. adjustment| -1 | -925 | -925 | -925 | 1 |
+|  Neg. adjustment|  0|-75  | -75 |  -75| 2|
+
+
+                                           
+Posting will cause two value entries, one with item ledger entry -1 and the second entry that adds/subtracts amount in order to set it equal to Actual item cost (in this case 1000, from the fist purchase)
+
+**Example 2 – shortage of 3 items, two lot nos.**
+
+Quantity before physical inventory order:
+
+- 1st purchase lot.1, 1 pcs, Cost per unit 1000
+- 2st purchase lot 2, 5 pcs, Cost per unit 800
+
+_Value entries:_
+
+|Item ledger entry type  |Item ledger qty.  | Cost amount (actual) | Cost per Unit |  Cost posted to G/L|Entry no.  |
+|--|--|--|--|--|--|
+| Neg. adjustment | -1 | -925 | -925 | -925 | 1 |
+| Neg. adjustment |  0|  -75| -75 | -75 |2|
+| Neg. adjustment |-2  | -1850 |-925  | -1850 |3  |
+|Neg. adjustment | 0|+250 | +125|+250|4
+
+
+In this scenario, two additional value entries occur to equalize the posting to the value of item actual cost (1000+800)
+
+**Example 3, shortage, serial no.**
+
+Information: 
+- purchase 1, serial no 123, 1000 value
+- Purchase 2, Serial no 234, 800 value
+
+_Value entries:_
+                                                     
+Here we can have a situation of item shortage. As explained, this shortage values with actual item cost, the value entries would show:
+
+|Item ledger entry type| Item ledger qty. | Cost amount (actual) |Cost per Unit | Cost posted to G/L | Entry no. |
+|--|--|--|--|--|--|
+| Neg. adjustment |-1  | -900 |-900  | -900| 1 |
+|Neg. adjustment|0|-100|-100|-100|2
+
+
+
+**Items reclassification**
+
+In cases there are similar items, according to accounting rules, and one is a surplus, other shortage, it is allowed to reclassify one to another. 
+
+For that matter, you can use the Assembly order. If Item 1 has a surplus and Item 2 shortage, you can "reclassify" the first item into the second one.
+
+Choose Item 1 in the Assembly order general tab and turn on _Reclassification_ button.
+
+Post the assembly order. After that, re-calculate items quantity in order to get visible changes after reclassification through assembly order. 
+
+It will be necessary to re-open recording and physical inventory order status afterwards.
+
+
+## 🔹 Physical inventory posting
+
+Physical inventories calculation and posting are done throughout Physical inventory journal. The whole process goes as described below.
+
+**Physical inventories calculation:**
+
+1. This processing activates through function _Actions – Functions – Calculate inventory_.	The system automatically counts all inventories on hand based on defined processing parameters and enters data about inventories count at physical inventory journal lines.
+
+2.	  New window opens, to enter data:
+-	Posting date
+-	Document no.
+-	Items not on inventory
+-	Include items without transactions: option to select "yes"
+-	By dimensions:
+
+Filter: Item – possible selection by item/items
+
+Filter by: 
+- Locations filter
+-	Bin filter
+
+3.	Click "ok", and processing will count remaining inventories, according to pre-defined criteria.
+4.	Next step is to print _Physical inventory list_: 
+-	There is a possibility to print out with or without information on calculated inventories 
+-	There is an option to _Show serial/lot number_ if desired
+
+
+**Physical inventories counting**
+
+Next step is to physically count inventories and fill in Physical inventories list by members of physical inventories commission.
+
+1. Data from Physical inventories list are then being entered on Physical inventories journal lines, in field _Quantity(physical inventories)_. After that, the system automatically calculates and shows differences in Quantity column and changes Entry type from initial Positive correction to Negative correction, if the counted quantity is bigger than calculated.
+2. Depending on Entry type, next is to choose appropriate General business posting group and to post this journal lines
+- For _Positive corrections_ (on lines that have registered surplus and the lines without difference between quantity calculated through system processing and physical inventories counting quantity), enter general business posting group for SURPLUS.
+- For _Negative corrections_, on lines with registered shortage of inventories – enter general business posting group SHORTAGE.
+
+_NOTE_: According to VAT regulation, it is necessary to post VAT inventories shortage. That is to be done through Posting journal as a separate activity to physical inventory posting.
+
+**Physical inventory by lots/serial nos./variants**
+
+Physical inventory can hold items with tracking codes or variants. For these items, on Physical inventory journal lines, after Inventory calculation, there will be fields filled with Lot/Serial nos. information, and for items with variants there is a field for variant code.
+1.	If after counting inventories turns out there is a serial number that was not on recorded inventories, that serial number has to reclassify.
+
+In that scenario, go and process one more time Inventories calculation with filter of that item and Serial no./Lot no. There will be new journal line with 0 quantity and serial/lot no. Enter number in Quantity field and post journal line.
+
+
+2.	If after counting certain item quantity with tracking or variant needs to reclassify due to exact physical inventories count, you can use functionality for _Items reclassification_. More information are to be found at: [Items reclassification](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/133/Items-reclassification-journals)
+
+
+
+
+
+
+
+
+
 
 
 
