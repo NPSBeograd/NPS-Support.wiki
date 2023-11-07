@@ -1,4 +1,4 @@
-# Contact-Customer-Vendor-same-No
+# *️⃣ Contact Customer Vendor same No
 
 ##  🔹 Create Contacts from Customers
 
@@ -48,11 +48,11 @@ __Number series for Vendors can be the same as for Contacts, or they can be diff
 
 Check the Vendors list, there should be a Vendor with the same number and data as the contact and with the settings as the selected [template](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/66/Help).
 
-# Customer%2DVendor-templates
+##   🔹 Customer Vendor-templates
 
 Customer/Vendor templates are used to map the data from the contact to the Customer/Vendor. The Customer/Vendor card gets some more features that are defined for the group of Customer/Vendor on the template card, e.g. posting groups, country codes, territories, payments... These are additional data, which the contact does not have, and which greatly affect the transactions that will be performed later with the Customer/Vendor.
 
-##  🔹 Setup
+###  &#9210; Setup
 Typically, the system offers templates that are created on **_Contact Conversion Templates_** only when creating a customer from a contact card. In order to be able to use appropriate templates for both Customers and Vendors, it is necessary to enable this functionality first. In the quick search, type _**Feature Management**_, in the newly opened window it is necessary to enable the option _**Feature Update: Conversion templates to convert contacts to vendors and employees**_
 
 
