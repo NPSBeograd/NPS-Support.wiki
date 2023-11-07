@@ -2036,12 +2036,12 @@ There is an option to print _Posted reverse receipts_, accordingly.
 # 🔶 VAT-Management
 ## 🔹 Postponed VAT
 
-# Postponed VAT
+ Postponed VAT
 The Postponed VAT feature is used every time the VAT amount is to be suspended as it is not possible to settle it at a given time. In case when posting purchase invoice is in one accounting period and VAT is in another, it is necessary to postpone the deduction of the VAT amount. 
 
 Postponed VAT is used in sales and purchases.
 
-## VAT Posting Setup
+VAT Posting Setup
 Before posting postponed VAT on purchase or sales invoice, VAT posting Setup should be created existing combinations should be changed. 
 
 SALES
@@ -2052,7 +2052,7 @@ PURCHASE
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-87315732-e9ab-4262-a526-b2f5e34af210.png)
 
-## Post Purchase or Sales Invoice
+Post Purchase or Sales Invoice
 1.	Open Purchase or Sales Invoices and create a new document.
 2.	Enter data about vendor number, posting date, document date on General Tab.
 3.	Field VAT Date on General Tab must be empty, then description in field Postponed Vat on General Tab will be „Postponed 
@@ -2078,7 +2078,7 @@ SALES
 |--|--|--|--|--|--|--|--|
 |DDOM|  13.07.2020| Invoice | Purchase | 0,00 |0,00  |1.000,00  |5.000,00  |
 
-## Realize postponed VAT on Posted Purchase Invoice
+Realize postponed VAT on Posted Purchase Invoice
 1.	Go to Posted Purchase Invoices. Open document.
 2.	Choose Navigate->Invoice->Functions->Post Postponed VAT and enter VAT Date that should be posted for the Purchase Invoice.
 
@@ -2100,7 +2100,7 @@ VAT Entries must be posted on realized VAT Date
 |--|--|--|--|--|--|--|--|
 |DDOM|  13.07.2020| Invoice | Purchase | 0,00 |0,00  |1.000,00  |5.000,00  |
 |DDOM|  15.07.2020| Invoice | Purchase | 5.000,00 |1.000,00  |0,00  |0,00  |
-## Correct postponed VAT
+ Correct postponed VAT
 1.	Go to posted Purchase invoice
 2.	Choose Navigation->Invoice->Functions->Correct postponed VAT
 3.	Enter VAT Date that should be corrected
@@ -2177,13 +2177,13 @@ When the lines of a VAT Book Groups are defined, it is necessary to state the VA
 
 ## 🔹 VAT Identifiers 
 
-# VAT Identifiers
+VAT Identifiers
 
 This topic describes the posting of VAT Identifier when posting VAT entries for a certain combination of VAT Product Posting Group and VAT Business Posting Group from VAT Posting Setup that is entered on an unposted document to VAT Entries.
 
 In order for the amount of VAT to be correctly displayed in a certain VAT book, it is necessary to create the corresponding VAT identifiers. They will be listed later in the VAT identifier field when creating and setting up a VAT book. For easier connection, the Identifier should have the same code as the field in the POPDV form.
 
-## VAT Identifiers Setup:
+VAT Identifiers Setup:
 1.	In quick search type _VAT Identifiers_
 2.	Choose _New_ 
 3.	Enter _Code_ and _Description_
