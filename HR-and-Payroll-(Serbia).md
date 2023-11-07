@@ -1,16 +1,16 @@
-# Adjusting the Payroll Module
+# 🔶 Adjusting the Payroll Module
 
 
-# Calculation Management
+# 🔶 Calculation Management
 
 
-# Calculation of the Advance Payment of Regular Work
+# 🔶 Calculation of the Advance Payment of Regular Work
 
-# Carnet Lists
+# 🔶 Carnet Lists
 
 
 
-# Employee Card Structure
+# 🔶 Employee Card Structure
 
  **1. Employee profile**
 
@@ -35,13 +35,13 @@ The employee card is divided into the following tabs, ie certain segments with g
  **1.1. General tab**
 
 
-# Entering Calculation Parameters
+# 🔶 Entering Calculation Parameters
 
-# Final Calculation of Regular Work
+# 🔶 Final Calculation of Regular Work
 
-# HR-Reports
+# 🔶 HR-Reports
 
-# Human Resource Management
+# 🔶 Human Resource Management
 
  **HR Role Center**
 
@@ -60,13 +60,13 @@ List arrangement options:
 The Employee List can be exported to Excel by clicking the **Open in Excel** icon.
 
 
-# Payroll Module
+# 🔶 Payroll Module
 
-# Record of Absence
+# 🔶 Record of Absence
 
-# Reports and Analysis
+# 🔶 Reports and Analysis
 
-# Setting up the HRM Module
+# 🔶 Setting up the HRM Module
 
  **1. Setting up Human Resources**
 
@@ -107,10 +107,10 @@ In this section you can find:
 - **Municipalities**
 
 
-# Starting Calculations
+# 🔶 Starting Calculations
 
 
-# Suspensions
+# 🔶 Suspensions
 
 
 
