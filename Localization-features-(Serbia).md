@@ -1,4 +1,4 @@
-# *️⃣  Contact Customer Vendor same No
+# 🔶  Contact Customer Vendor same No
 
 ##  🔹 Create Contacts from Customers
 
