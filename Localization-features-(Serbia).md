@@ -1161,10 +1161,877 @@ Physical inventory can hold items with tracking codes or variants. For these ite
 In that scenario, go and process one more time Inventories calculation with filter of that item and Serial no./Lot no. There will be new journal line with 0 quantity and serial/lot no. Enter number in Quantity field and post journal line.
 
 
-2.	If after counting certain item quantity with tracking or variant needs to reclassify due to exact physical inventories count, you can use functionality for _Items reclassification_. More information are to be found at: [Items reclassification](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/133/Items-reclassification-journals)
+2.	If after counting certain item quantity with tracking or variant needs to reclassify due to exact physical inventories count, you can use functionality for _Items reclassification_.
+
+# 🔶 Prepayment
+
+## 🔹 **Purchase prepayment credit memo**
+
+If there has been a mistake with posted Prepayment invoice, it can be reversed with credit memo documents, Sales credit memo for Sales prepayment invoices and Purchase credit memo for Purchase prepayment invoice.
+
+The process is similar, here is to be explained on Vendor prepayment example.
+
+**How to undo posted Purchase prepayment invoice**
+
+1.	Open new Purchase credit memo document
+2.	Enter Vendor no, date, document no,  and G/L account for Prepayment VAT account in document line (27200) and type 1 in Quantity column field
+3.	On tab General, choose Applies - to Doc. Type (payment, invoices...) and Applies-to Doc. No.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b848ff1c-9c52-4113-a29d-a1d2fb1b2290.png)
+
+4.   Go to Invoice Details tab, check Prepayment “yes” and choose prepayment no.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5436608e-93ea-40c5-8415-e44018bd11b4.png)
+
+
+5.   Post Purchase credit memo; as a result, prepayment invoice will be reversed and linked to purchase credit memo
+
+## 🔹 Purchase prepayments
+
+The settings are similar to sales prepayment, only with different accounts and posting groups.
+
+**Purchase prepayment settings**
+
+1.	Go to Purchase & Payables setup
+2.	_Check advance prepayment before posting_: activate this option of you want the system to recognize before posting if prepayment  % is defined on Sales document lines is actually paid/connected to sales order/invoice
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ae96ed13-2dd0-416a-ae9c-a81dceb00830.png)
+
+3.	On Numbering tab, set series nos. for Prepayment purchase invoices and Prepayment purchase credit memos
+
+**Vendor posting groups setup**
+
+It is necessary to create Prepayment posting group and Prepayment invoice posting group for purchase and to combine them with standard vendor posting groups expected to send prepayments to. 
+
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-52b72354-4134-405f-b1d6-f04cf5217570.png)
+
+
+**VAT posting group settings**
+
+It is required to set up new VAT product posting group and VAT sales account for prepayments and to create relations with vendor posting groups.
+
+VAT product posting group needs to be set with, there is an example with domestic vendor:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e9248306-9422-4934-8d2d-4021e15fc2b0.png)
+
+
+**Purchase prepayment posting**
+
+Purchase prepayments are posted through bank statement. 
+Within Payment journal lines, there is a field to mark payment as a prepayment. With that field and selected Vendor/vendor posting group combination, prepayment will post as previously defined through vendor posting groups settings. 
+
+After prepayment posting, next step is to create and post purchase prepayment invoice, to show VAT amount within the prepayment. 
+This can be done through Purchase order or purchase invoice documents.
+
+**Create prepayment invoice through Purchase invoice:**
+
+1.	Open new purchase invoice document
+2.	Fill in General tab fields as usual
+3.	Go to purchase invoice lines and type Purchase prepayment VAT account (from this example it will be 27200)
+4.	Go to Invoice detailes tab, check Prepayment “yes” and choose prepayment no. This will automatically fill in amount without VAT filed in purchase invoice line
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-eb5ee381-76d3-4a15-a8c9-e595176b678d.png)
+
+5.	Post the document and check for G/L entries
+
+
+**Create final purchase invoice**
+
+1.	Open Purchase orders/Purchase invoices list and create a new one
+3.	Fill in standard General tab fields and document lines
+4.	On tab _Actions – Functions – Apply entries_
+5.	Choose payment you want to apply invoice with and go to _Process – Set applies to ID_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6cf1d83e-f92a-4fbd-bcf5-1582515251fc.png)
+
+6.	Post Purchase order/Invoice
+7.	Check Vendor ledger entries
+
+
+## 🔹 Sales prepayments
+
+### ▪️ **Sales prepayment settings**
+
+1.	Go to _Sales & Receivables setup_
+2.	On Numbering tab, set series nos. for Prepayment invoices and Prepayment credit memos
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5654040e-e662-4ae3-b3d7-98e2ee7e1b15.png)
+
+
+**Customer posting groups setup**
+
+Type in the search bar Customer posting groups.
+ It is necessary to create _Prepayment posting group_ and _Prepayment invoice posting group_ and to combine them with standard posting groups expected to receive prepayments from. 
+
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-be8870e9-a3bc-42c9-9d75-4640bd4a3996.png)
+
+
+			
+
+**VAT posting group settings**
+
+It is required to set up new _VAT product posting group_ and _VAT sales account_ for prepayments and to create relations with customer posting groups.
+
+VAT product posting group needs to be set with:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2b07f3a1-4253-4cec-856a-c65468e68266.png)
+	
+	
+**Prepayment posting**
+
+
+Sales and purchase prepayments are posted through bank statement. 
+Within Payment journal lines, there is a field to mark payment as a prepayment. With that field and selected Customer/customer posting group combination, prepayment will post as previously defined through customer posting groups settings. 
+
+After prepayment posting, next step is to create and post prepayment invoice. 
+This can be done through Sales order or Sales invoice documents. 
+
+**Create prepayment invoice through Sales invoice:**
+
+1.	Open new sales invoice document
+2.	Fill in General tab fields as usual
+3.	Go to sales invoice lines and type Sales prepayment VAT account (from this example it will be 47200)
+4.	Go to Invoice Details tab, check Prepayment “_yes_” and choose prepayment no. This will automatically fill in _Amount without VAT_ field in Sales invoice line.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-76e0eaa0-2cd0-4147-baf2-2e08a0f70513.png)
+ 
+5.	Post the document and check for G/L entries
+
+
+**Create final sales invoice**
+
+1.	Open Sales orders/Sales invoices list and create a new one
+2.	Fill in standard General tab fields and document lines
+3.	On tab _Actions – Functions – Apply entries_
+4.	Choose payment you want to apply invoice with and go to New – Set applies-to ID
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b82b1206-81e8-48db-bb1b-1fea0d075c74.png)
+
+5.	Go back to original document and Post Sales order/Invoice
+6.	Check Customer ledger entries
+
+# 🔶 Reporting
+
+## 🔹 Commitent Analysis Summary
+
+This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.
+
+Type in the search bar _Commitent Analysis Summary_. The following options are available on the open page:
+
+- _**Period Length**_
+
+**Filter: G/L Entry**
+
+- _**Posting Date**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
+- _**G/L Account No.**_
+- _**Source Type**_
+- _**Source No.**_
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+## 🔹 Commitent Analysis
+This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.
+
+Type in the search bar _Commitent Analysis_. The following options are available on the open page:
+
+- _**Sum by Doc. No and Doc. Type**_
+- _**Show Description**_
+- _**Show only opened entries**_
+
+**Filter: G/L Entry**
+
+- _**Posting Date**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
+- _**Document No.**_
+- _**G/L Account No.**_
+- _**Source Type**_
+- _**Source No.**_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5cdbc8c7-7689-47cb-b70e-fbb2b126ed49.png)
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+## 🔹 Detail Trial-Bal. in Curr. and LVT.
+
+Shows a detail trial balance in currency and LVT with entries for selected customers during a selected period. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. 
+
+Each transaction is shown by the document type such as Payment, Invoice, Credit Memo, Finance Charge Credit Memo.
+
+Type in the search bar _Customer - Detail Trial Bal. in Curr. and LVT._ The following options are available on the open page:
+
+**Options**:
+
+- **_New Page per Customer:_** set a field to print each customer on a separate page in case two or more are included in the report.
+
+- **_Show Foreign Exchange Diff._** 
+
+- **_Show Summary_** 
+
+**Filter: Customer** 
+
+- **_No_:** choose customer no. if necessary
+
+**Filter: Customer Ledger Entry**
+
+- **_Document Type:_** mark document type from list
+- **_Customer Posting Group:_** choose customer posting group
+
+**Filter totals by:**
+
+- **_Date Filter:_** enter period for a date that entries should be printed
+
+You can print balance to date for all customers, by customer posting groups or you can choose only one.
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+## 🔹 Customer-IOP
+
+Customer - IOP is a report that shows customer's invoices that are partially paid or not paid.
+
+Type in the search bar Customer - IOP. The following options are available on the open page:
+
+**Options**:
+- _**Show Customers Without Open Entries:**_ show customers without open entries in the report.
+- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
+
+**Filter: Customer** 
+- **_No_:** choose customer no. if needed.
+
+**Filter totals by:**
+- **_Date Filter:_** enter period for a date that entries should be printed.
+- _**Customer Posting Group Filter:**_ choose customer posting groups that you want to filter when printing report.
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-995a2d60-878b-4dc4-990c-a41a8f9f1eeb.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a07565bb-5cec-47b5-b98e-7ce31a6db994.png)
+
+## 🔹 NPS-Customer Balance to Date
+
+This report helps to inquire information about balance per customer on the specific date. 
+It shows all the customers that have open balance. The report can, for example, be used at the close of an accounting period or fiscal year.
+
+Enhancements comes with the option for filtering by _Customer Posting Group_.
+
+Type in the search bar _NPS Customer - Balance to Date_. The following options are available on the open page:
+
+**Options:**
+
+- **_Ending Date:_** Specifies the last date until which information in the report is shown. Choose ending date, this option is required.
+- **_Show amounts in LCY:_** Specifies if amounts in the report are displayed in LCY. Check if needed, if you leave the check box blank, amounts are shown in foreign currencies.
+- **_New page per customer:_** Specifies if each customer balance is printed on a separate page, in case two or more customers are included in the report.
+- **_Include Unapplied Entries:_** Specifies if unapplied entries are included in the report.
+- **_Show Entries with Zero Balance:_** Specifies if the report must include entries with a balance of 0. By default, the report only includes entries with positive or negative balance.
+
+**Filter: Customer**
+
+- _No_
+- _Blocked_
+- _Search name_
+
+**Filter totals by:** 
+- _Customer posting group_
+- _Date_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f740f7c4-c793-4be5-b85f-ec4af0a774df.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-570b5a69-423b-4149-8c64-a44d746b4061.png)
+
+# Differences from standard reports
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
+## 🔹 NPS Customer-Detail Trial Balance
+
+Shows a detail trial balance with entries for selected customers for a selected period. This report provides with further details on Customer balance accounts. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. The report can be used at the close of an accounting period, for example, or for an audit.
+
+Type in the search bar _NPS Customer - Detail Trial Balance_. The following options are available on the open page:
+
+**Options:**
+
+**_Show amounts in LCY:_** Place a check mark in the check box if you want amounts in the report to be displayed in LCY.
+
+**_New page per customer:_** Place a check mark in the check box if you want each customer's detail trial balance to be printed on a separate page.
+
+**_Exclude Customers That Have a Balance Only:_** Place a check mark in the check box if you want entries displayed for customers that have a balance but do not have a net change during the selected time period.
+
+**Filter: Customer**
+
+**_No:_** choose customer no. if necessary
+
+**Filter totals by:**
+
+**_Customer Posting Group Filter_**: choose vendor posting groups that you want to filter when printing report
+
+**_Date Filter:_** enter period for a date that entries should be printed
+
+You can print balance to date for all customers, by vendor posting groups or you can choose only one.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-20c526aa-dc03-461e-bbf4-b6a81a63ff60.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-96621847-4172-4904-8327-65e94ed98651.png)
+
+Differences from standard reports
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
+## 🔹 NPS Customer-Sales-List
+
+This report shows sales per customer within time period.
+
+Enhancements comes with the option for filtering by Customer Posting Group.
+
+Type in the search bar NPS Customer - Sales List. The following options are available on the open page:
+
+**_Options_**:
+
+- **_Amounts (LCY) Greater Than:_** Specifies an amount so that the report will only include those customers to which you have sold more than this amount within the specified dates.
+- _**Hide Address Detail:**_ Place a check mark in the check box if you do not want the report to show address details for each customer.
+
+**Filter: Customer**
+- _**No:**_ enter customer number if desired
+
+**Filter totals by:** 
+- _**Date Filter:**_  to select a time period
+- _**Customer posting group:**_ to select specific customer posting group
+
+It can be processed and previewed without filters. It will show even Customers with 0 LCY balance.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-752e2305-92ca-4f75-bcd9-f3202ecacf81.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d50d149-98cf-467a-b5b2-8b09a0ea540f.png)
+
+# Differences from standard reports
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
+## 🔹 NPS Customer-Summary Aging Simp
+
+This report shows a list of the customers' balances due in LCY divided into seven time periods: not overdue; 0-30 days overdue; 31-60 days overdue; 61-90 days overdue; 91-180 days overdue; 181-360 days overdue; and more than 360 days overdue. 
+
+
+The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
+
+Type in the search bar _NPS Customer - Summary Aging Simp._ The following options are available on the open page:
+
+**Options:**
+
+- **_Starting Date_:** Enter a date to specify the beginning of the period covered by the report.
+
+**Filter: _Customer_**
+
+- _No_
+- _Search name_
+- _Statistics Group_
+- _Payment Terms Code_
+
+**_Filter totals by:_**
+
+- _Customer posting group_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7cabbd73-1025-4807-9c1c-c3d17d7f73b3.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-88fd82bf-bade-4247-b556-4a82210e9247.png)
+
+**Differences from standard reports**
+
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter, additional option to print the amount in LCY, customers' balances due in LCY divided into seven time periods (added 181-360 days overdue; and more than 360 days overdue).
+
+## 🔹 NPS Customer-Trial Balance
+
+This report shows a detail balance for selected customers. You can use the report to verify that the balance for a customer posting group is equal to the balance on the corresponding G/L account on a certain date. It shows changes on both Debit and Credit side. It shows the balance at the beginning and the end of the period among with Net changes in between.
+
+The report can, for example, be used at the close of an accounting period or fiscal year.
+
+Enhancements comes with the option for filtering by _Customer Posting Group_. You can print Trial Balance to date for a Customer or Customer Posting Groups.
+
+Type in the search bar _NPS Customer - Trial Balance_. The following options are available on the open page:
+
+**Filter: _Customer Posting Group_**
+
+Choose if needed to check the report for a certain customer posting group.
+
+**Filter: _Customer_**
+
+Select _**No.**_ if you want to check a report for a certain customer.
+
+**_Filter totals by:_**
+
+- _**Date Filter**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2a15d37b-2573-4ea0-a545-89b898238928.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2e0efb12-434f-4183-9fa3-8dc4a0397b72.png)
+
+_Differences from standard reports_
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
+## 🔹 NPS Inventory-Transaction Detail
+
+This report shows the value and quantity changes in the condition of items by locations and document numbers.
+The changes of items can be tracked by their seral numbers / lots.
+
+The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
+
+Type in the search bar _NPS Inventory - Transaction Detail_. The following options are available on the open page:
+
+**Options:**
+
+- _New Page per Item_: 
+- _Sort by Date_: 
+- _Show output at actual prices_: 
+- _Show Summary_:
+- _Hide Transit Location_: 
+- _Show items without entries_:
+
+**Filter: _Item_**
+
+- _No_
+- _Description_
+- _Assembly BOM_
+- _Inventory Posting Group_
+
+**_Filter totals by_:**
+
+- _Date Filter_
+
+**Filter: Item Ledger Entry**
+- _Entry Type_
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+_Differences from standard reports_
+
+Added columns: 
+- _Serial No._
+- _Code_
+- _Client Name_
+- _Location_
+- _Inventory_
+- _Price_
+- _Increases Value_
+- _Decreases Value_ 
+- _Inventory Value_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-18a30a31-f56e-49ab-8a0a-4fc3e6572610.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3c7e50be-22ee-4db8-99da-90ff6661162c.png)
+
+## 🔹 NPS Trial Balance With Start Balance
+
+This report shows Credit and Debit Balance, Net Charge and Net Charge Balance for each G/L Account, group and class of G/L Accounts on the specific date.
+
+Type in the search bar _NPS Trial Balance With Start Balance_. The following options are available on the open page:
+
+**Options:**
+- _Data Filter_
+- _Rounding Factor_
+- _Skip account without Net Change_
+- _Print to Excel_
+
+**Filter: G/L Account**
+
+- _No_
+- _Account Type_ _(Posting, Heading, Total, Begin-Total, End-Total)_
+
+**Filter totals by:**
+
+- _Dimension_
+- _Budget_ 
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8af71057-9143-48ae-9f1e-14eca940e781.png)
+
+_Differences from standard reports_
+
+Added options:
+- _Rounding Factor_
+- _Skip Account without Net Change_
+- _Print to Excel_
+
+Added columns: _Start Balance_, _Net Change Balance_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4d792b66-a53e-46be-853e-92a7bfcd7cc6.png)
+
+## 🔹 NPS Vendor-Balance to Date
+
+This report helps to inquire information about balance per vendor on the specific date. It shows all the vendors that have open balance. The report can, for example, be used at the close of an accounting period or fiscal year.
+
+Enhancements comes with the option for filtering by Vendor Posting Group.
+
+Type in the search bar NPS Vendor- Balance to Date. The following options are available on the open page:
+
+**Options:**
+
+**_Show amounts in LCY:_** Specifies if amounts in the report are displayed in LCY. Check if needed, if you leave the check box blank, amounts are shown in foreign currencies.
+
+**_New page per Vendor:_** Specifies if each vendor balance is printed on a separate page, in case two or more vendors are included in the report.
+
+**_Include Unapplied Entries:_** Specifies if unapplied entries are included in the report.
+
+**_Show Entries with Zero Balance:_** Specifies if the report must include entries with a balance of 0. By default, the report only includes entries with positive or negative balance.
+
+**_Use External Document No:_** Specifies if you want to print the vendor's document numbers, such as the invoice number, for all transactions. Clear this check box to print only internal document numbers.
+
+**Filter: Vendor**
+
+- _No._
+- _Search name_
+- _Blocked_
+
+**Filter totals by:**
+
+- _Date Filter_
+- _Vendor posting group_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e781a346-1239-4c42-a344-7a28cb906b4e.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-31c1f85c-1a1d-4dd1-982a-54e564e5e142.png)
+
+_Differences from standard reports_
+Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
+
+## 🔹 NPS Vendor-Detail Trial Balance
+
+Shows a detail trial balance with entries for selected vendors during a selected period. This report provides further details on vendor balance accounts. It also comes with enhanced possibility of viewing vendor ledger entries by vendor posting group. 
+
+The report can be used at the close of an accounting period, for example, or for an audit.
+
+Each transaction is shown by the document type such as Invoice, Credit Memo, Compensation, Payment. 
+
+Type in the search bar NPS Vendor - Detail Trial Balance. The following options are available on the open page:
+
+**Options**:
+
+- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
+
+- **_New Page per Vendor:_** set a field to print each vendor on a separate page in case two or more are included in the report.
+
+- **_Exclude Vendor that have a balance only_:** set field not to print entries for vendors that have only balance in a certain period, but do not have any posted entries for the period.
+
+**Filter: Vendor** 
+
+- **_No_:** choose vendor no. if necessary
+
+**Filter totals by:**
+
+- **_Vendor Posting Group Filter:_** choose vendor posting groups that you want to filter when printing report
+
+- **_Date Filter:_** enter period for a date that entries should be printed
+
+
+You can print balance to date for all vendors, by vendor posting groups or you can choose only one.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4e82e627-c659-44aa-8850-5c04203ec9a5.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+_Differences from standard reports_
+Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
+
+## 🔹 NPS Vendor-Purchase List
+
+This is a useful report with attention to all the purchases within the certain time period, summarized per vendor.
+
+Enhancements comes with the option for filtering by Vendor Posting Group.
+
+Type in the search bar NPS Vendor - Purchase List. The following options are available on the open page:
+
+**Options:**
+
+- **_Amounts (LCY) Greater Than:_** Specifies an amount so that the report will only include those vendors to which you have sold more than this amount within the specified dates.
+
+- **_Hide Address Detail:_** Place a check mark in the check box if you do not want the report to show address details for each vendor.
+
+**Filter: Vendor**
+
+- **_No_**: enter vendor number if needed
+
+**Filter totals by:**
+
+- **_Date Filter:_** to select a time period
+
+- **_Vendor Posting Group Filter:_** to select specific vendor posting group
+
+It can be processed and previewed without filters. It will show even Vendors with 0 LCY balance.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0c18293e-a8f6-4f4d-b1f2-9a783ac8f382.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3009cbe4-77d5-47dd-803a-aac5a93069e0.png)
+
+_Differences from standard reports_
+Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
+
+## 🔹 NPS Vendor-Summary Aging Simp
+
+This report shows a list of the vendors' balances due in LCY divided into seven time periods: not overdue; 0-30 days overdue; 31-60 days overdue; 61-90 days overdue; 91-180 days overdue; 181-360 days overdue; and more than 360 days overdue.
+
+The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
+
+Type in the search bar NPS Vendor - Summary Aging Simp. The following options are available on the open page:
+
+**Options:**
+
+- _**Starting Date:**_ Enter a date to specify the beginning of the period covered by the report.
+- **_Print Amount in LCY:_** Mark if you want to print amounts in LCY.
+
+**Filter: Vendor**
+- _No._
+- _Search name_
+- _Statistics Group_
+- _Payment Terms Code_
+
+**Filter totals by:**
+- _Vendor Posting Group Filter_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5fdd38f7-9bf2-4f63-986d-5b4489936988.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
 
 
 
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bc40b7f2-7400-47ba-a2d9-19ce588e3371.png)
+
+_Differences from standard reports_
+Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter, additional option to print the amount in LCY, vendors' balances due in LCY divided into seven time periods (added 181-360 days overdue; and more than 360 days overdue).
+
+## 🔹 NPS Vendor-Trial Balance
+
+This report shows the balance in the beginning of the selected period, net changes recorded within the period and ending balance. Amounts are shown in LCY. It shows changes on both Debit and Credit side. 
+
+The report can be used at the close of an accounting period, for example, or for an audit.
+
+Enhancements comes with the option for filtering by _Vendor Posting Group_. You can print Trial Balance to date for a Vendor or Vendor Posting Groups.
+
+Type in the search bar NPS Vendor - Trial Balance. The following options are available on the open page:
+
+**Filter: Vendor Posting Group**
+
+Choose if needed to check the report for a certain vendor posting group.
+
+**Filter: Vendor**
+
+Select _**No.**_ if you want to check a report for a certain vendor.
+
+**Filter totals by:**
+
+- _**Date Filter:**_ Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-35ec668e-a7d7-485f-8db2-47ad618db869.png)
+
+_ Differences from standard reports_
+Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
+
+
+## 🔹 Purchase Price Calculation 
+
+The purchase calculation shows the item charge costs associated with that receipt as well as the unit cost
+LVT (domestic currency) and DVT (foreign currency).
+
+This report can be printed from the _**Posted Purchase Receipt Document**_.
+
+Type in the search bar _Posted Purchase Receipt Document_. On the open list click on the _Posted Purchase Receipt Document Number_ to print the report. At the _Actions_ tab select _Purchase Price Calculation_. 
+
+The following options are available on the open page:
+
+- _Show Value Entries_ 
+- _Show amounts in ACY_
+
+**Filter Purch. Rcpt. Line**
+- _Document No._
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+
+## 🔹 Stock List
+
+Stock list is a report that shows the availability of items by location in the quantity expressed in their units of measure.
+The availability of items can be tracked by their serial numbers / lots.
+
+Type in the search bar _Stock List_. The following options are available on the open page:
+
+**Options:**
+- _On Date:_ choose the date.
+- _Show Items Without Inventory_
+- _Show Item Tracking_
+- _Show Item Variant_
+- _Show Variants And Tracking_
+- _Show Bin Content_
+- _Show Low Details_
+
+**Filter: Item**
+- _No_
+- _Item Category Code_
+
+**Filter totals by:** 
+- Location Filter
+- Bin Filter
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b29d93ec-5144-4c77-b8a9-af50a73bc6ab.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bbb0c1d5-bdc9-4b95-8d7d-919d9ea5f89f.png)
+
+## 🔹 Vendor-Detail Trial Bal. in Curr. and LVT
+
+Shows a detail trial balance in currency and LVT with entries for selected vendors during a selected period. It also comes with enhanced possibility of viewing vendor ledger entries by vendor posting group. 
+
+Each transaction is shown by the document type such as Payment, Invoice, Credit Memo, Finance Charge Credit Memo.
+
+Type in the search bar _Vendor - Detail Trial Bal. in Curr. and LVT._ The following options are available on the open page:
+
+**Options**:
+
+- **_New Page per Vendor:_** set a field to print each vendor on a separate page in case two or more are included in the report.
+
+- **_Show Foreign Exchange Diff._** 
+
+- **_Show Summary_** 
+
+**Filter: Vendor** 
+
+- **_No_:** choose vendor no. if necessary
+
+**Filter: Vendor Ledger Entry**
+
+- **_Document Type:_** mark document type from list
+- **_Vendor Posting Group:_**  choose vendor posting group
+
+**Filter totals by:**
+
+- **_Date Filter:_** enter period for a date that entries should be printed
+
+You can print balance to date for all vendors, by vendor posting groups or you can choose only one.
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+## 🔹 Vendor-IOP
+
+Vendor - IOP is a report that shows vendor's invoices that are partially paid or not paid.
+
+Type in the search bar Vendor - IOP. The following options are available on the open page:
+
+**Options**:
+- _**Show Vendors Without Open Entries:**_ show vendors without open entries in the report.
+- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
+
+**Filter: Vendor** 
+- **_No_:** choose vendor no. if needed.
+
+**Filter totals by:**
+- **_Date Filter:_** enter period for a date that entries should be printed.
+- _**Vendor Posting Group Filter:**_ choose vendor posting groups that you want to filter when printing report.
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-59063f5b-2eb8-43a2-a2c4-37ea9860f663.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6282561c-a28c-4f04-b030-3a288f40b802.png)
+
+# 🔶 Reverse
+## 🔹 Inventory reverse preview
+
+
+In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c465c6a1-1ff5-4964-8a74-cf42b9228a0b.png)
+
+1. Search for this report and choose filters:
+1. _Options–Print details_: choose "Yes" if needed to print even posted shipment/receipt reverse numbers and lines. If not, it will only show item quantity assigned with the source type
+1. _No_.: number of posted reverse shipment
+1. _Source type_: Employee, Customer or Vendor
+1. _Location code_: choose one of the locations, for employees, customers or vendors
+1. _Item no._: if we want to check for the reverse order details for particular item no.
+1. _Posting date_: it is possible to filter by posting date
+
+Among all filters, Location code is obligatory for report processing. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-af90079f-1c2d-4349-8b76-7bcbf8ebfbe3.png) 
+
+As usual, there is an option to Send to, Print or Preview the report.
+
+## 🔹 Reverse orders
+
+### ▪️ **How to set up reverse order functionality:**
+1.	First step is to set Locations for source type – Vendor, Customer or Employee. Search Locations and add a new one.
+The field „Location for outside goods“ is to be set with the value of source type and „Use as transit location“ needs to be checked. 
+2.	It is necessary to adjust _Inventory posting setup_. New locations/items combination is to be created fot posting items you want to enable transfering from/to.
+
+_Example_: If our location is for Employees, and we want to transfer Minor assets, this item posting group has to be defined as in correlation with Employees location
+
+
+
+|Location code  |  Inventories posting group |Inventory account  |
+|--|--|--|
+|  EMPL_LOC|Minor assets  | 10100 |
+
+
+
+
+### ▪️ **How to create Reverse order:**
+
+
+Go to search and find Reverse order list and select _New_. There is a set of fields to enter data:
+
+1. 	_No_: revers order number
+1. 	_Transfer-from code_: specifies the code of the location items are transfered from
+1. 	_Transfer-to code_: specifies the code of the location items are transferred to after items is returned from source type(employee, customer or vendor).  
+1. _In-transit code_: specifies the transit location where the item is located by the assignment, according to source type, this location correlates with the source type.
+
+By choosing In-transit code, the field source type is automatically filled in.
+Next step is to choose source no – employee, vendor or customer number. 
+
+5. 	_Source type_: It will be employee, customer or vendor
+1. 	_Source no_: Choose employee, customer or vendor number
+1. _General business posting group:_ choose business posting group for reverse orders
+1. _Posting date_: the date when item release is posted
+_Return date_: the date when item is expected to be returned from employee, customer or vendor
+
+
+With reverse order header completed, next is to add items for transfer in Reverse lines tab:  
+
+1. _Item no_.: choose item
+1. _Quantity_: choose quantity
+1. _Unit of measure code_: write in unit of measure code 
+
+_Note_: When assigning item with tracing by lot or serial number, it is necessary to fill in tracing lines (_Lines – Item tracking lines – shipment)_
+
+
+### ▪️ **Releasing items – posted reverse shipment:**
+After you have assigned items to specific source type and location accordingly, the next step is posting on path _Process – Post – Ship._
+
+It will create posted reverse shipment, assigning this item to the source type. The following status change changes _to_ _Released_ and field _Quantity shipped_ is changed in Reverse lines. 
+
+With posted shipment reverse, two item ledger entries are posted:
+1. Taking off quantity from _Transfer-from_ location
+1. "Placing" that quantity in _In-transit_ location
+
+Posted reverse shipment can be found from reverse order, through menu _Navigate – Documents – Shipments_ and it is possible to print out the document.
+
+### ▪️ **Return of items – posted reverse receipt**
+When the source type (customer, employee or vendor) returns the item, it is necessary to post reverse receipt and return items to original _From-to_ location. The steps for this action are from _Reverse order – Process – Post - Receive_.
+
+As a result, our reverse order is being deleted, since the process circle is completed, and we have two additional item ledger entries showing:
+1. The quantity of items returned from source type _In-transit_ location
+1. "Placing" this quantity to initial _Transfer-from_ location.
+There is an option to print _Posted reverse receipts_, accordingly. 
 
 
 
