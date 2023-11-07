@@ -56,9 +56,27 @@ Customer/Vendor templates are used to map the data from the contact to the Custo
 Typically, the system offers templates that are created on **_Contact Conversion Templates_** only when creating a customer from a contact card. In order to be able to use appropriate templates for both Customers and Vendors, it is necessary to enable this functionality first. In the quick search, type _**Feature Management**_, in the newly opened window it is necessary to enable the option _**Feature Update: Conversion templates to convert contacts to vendors and employees**_
 
 
-- [Vendor templates](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/159/Vendor-templates) 
-- [Customer templates](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors) 
+### &#9210; Customer templates
 
+Setup
+
+1. In the quick search type _**Customer templates**
+
+2. Choose New
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-dff69a1c-989c-402b-8c70-cc276b9d68a8.png)
+
+3. On _**the _**General tab**_**_ enter Code, Description, Contact Type
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7bfc0492-221f-4873-8839-d64492d6d65d.png)
+
+4. On _**the Invoicing tab**_ enter appropriate posting details (such as Gen.Bus.Posting Group, VAT Bus. Posting Group, Customer Posting Group), Prices and Discounts
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-88ed63ad-2830-4bf5-ae61-a4428b272bbe.png)
+
+5. On **_the Payments tab_** enter the payment settings.
+
+### &#9210; Vendor templates
 
 
 
