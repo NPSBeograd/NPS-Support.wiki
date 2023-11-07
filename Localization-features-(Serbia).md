@@ -13,7 +13,7 @@ This processing should be started if the Customer was first created from the Cus
 Contact with the same number as the Customer is now in the contact list.
 
 
-## - Create Contacts from Vendors
+## – Create Contacts from Vendors
 This processing should be started if the Vendor was first created from the Vendor table and the Customer/Vendor same No. setting was not active (if the setting is active, the contact would be created automatically). So, the Vendor (which was entered before the setting) should also be in the contact list. To ensure this, it is necessary to make the previously described settings, and then start processing:
 
 1. In the quick search type: Create Contact from Vendors
