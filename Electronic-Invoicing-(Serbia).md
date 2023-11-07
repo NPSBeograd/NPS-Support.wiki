@@ -298,7 +298,7 @@ Downloading a number of invoices simultaneously is possible from the E-invoices 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-24c925b5-1744-488d-a0b3-bf44188d2b36.png)
 
 
-# **3. Job Queue Entries**
+ **3. Job Queue Entries**
 
 For automatic download, you need to setup up a Create Job Queue entries that downloads the statuses from the portal at a certain time. In the search, type Service Connections -> E-invoice setup -> Actions -> Job queue -> Create Job Queue entries, as shown in the picture.
 
