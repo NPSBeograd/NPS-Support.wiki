@@ -149,7 +149,7 @@ All customers who have a KJS Type defined on their card will be sent to the Cent
 
 # Work with documents
 
-## * Purchase
+## &centerdot;Purchase
   **1. Get Purchase Invoice**
 
 In order to get electronic invoices from the portal, we enter Purchase e-Invoices in the search box, then select Electronic Invoicing -> Get purchase invoice from the Actions tab.
