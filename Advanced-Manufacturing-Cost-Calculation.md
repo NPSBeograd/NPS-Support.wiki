@@ -1,6 +1,6 @@
 Our demo package encompasses transactions that require posting. Through a practical example, our goal is to illustrate how costs are subsequently allocated to different work centers. To enhance and expedite your familiarity with Advanced Manufacturing Cost Calculation, the package contains relevant data. In the following steps, you are required to post several costs to the General Ledger. Costs recorded in the General Ledger can be distributed, and are specifically linked to capacity costs, as detailed in the following text.
 
-# Cost posting
+# 🔶 Cost posting
 
 1.	Begin by conducting a search for "Purchase Invoice." Within the package, you will find two purchase invoices. One invoice corresponds to the expenses incurred (from vendor NPS) for electricity and other associated costs, while the other invoice is related to the materials utilized in product manufacturing. Both invoices need to be posted in the accounting system. 
 In this manner, we have logged the expenses in the General Ledger and acquired the materials intended for consumption during product production.
@@ -39,7 +39,7 @@ _**Calendar** - Shows the sum of the available time for all work and machine cen
 When you confirm OK, the calendar initialization process is completed.
 
 
-# How to create-Prod. Order Report
+# 🔶 How to create-Prod. Order Report
 This report offers valuable insights into the production quantity, the associated material consumption and the level of capacity utilization specific to that quantity. The rows of the report show the quantities produced, the amount of material consumed for that quantity and the capacity utilized for that quantity. 
 
 In the search bar, enter Prod. Order - Detailed Calc.
@@ -74,7 +74,7 @@ This report shows us:
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9559ef1c-a005-4ff2-8570-f8052df063c3.png)
 
-# How to import Advanced Manufacturing Cost Calculation package
+# 🔶 How to import Advanced Manufacturing Cost Calculation package
 Import the package to familiarize yourself with our Advanced Manufacturing Cost Calculation. This package assists in the analysis of production costs and optimization to achieve greater efficiency, accuracy, and prudent decision-making in the manufacturing environment. 
 
 _**Note:** The package available for import into your system is a demo. This implies that you should import it into an empty environment or a sandbox, and you're welcome to experiment with its functionalities to gain a better understanding for our Advanced Manufacturing Cost Calculation._
@@ -120,7 +120,7 @@ When you've finished following all the steps to import the package, an additiona
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-98534cae-d42b-432a-be9f-4eae7d5fc4f8.png)
 
-# How to setup and use Advanced Manufacturing
+# 🔶 How to setup and use Advanced Manufacturing
 
 **1. Defining the types of capacity costs.** 
 
