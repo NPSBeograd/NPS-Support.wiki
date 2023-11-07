@@ -31,16 +31,16 @@ After these settings, the Adjust Exchange Rates functionality can be started:
 
  Contact Customer Vendor same No
 
-**This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts from [Customers](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/156/Create-Contacts-from-Customers)/[Vendors](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors)) and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
+**This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
 1. Setup
 
 New Vendors can be created in two ways: 
-- [From the Contact table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/153/Creating-a-Vendor-from-a-Contact-card) 
-- [Directly from the Vendor table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors) 
+- [From the Contact table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-vendor-from-a-contact-card) 
+- [Directly from the Vendor table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors) 
 
 New Customers can be created in two ways: 
 - [From the Contact table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/154/Creating-a-Customer-from-a-Contact-card) 
-- [Directly from the Customers table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/156/Create-Contacts-from-Customers) 
+- [Directly from the Customers table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-customer-from-a-contact-card) 
 
 When entering a contact, it is possible to enter additional information, e.g. economic sector of business, type of business relationship, mail groups, addresses. If the Customer/Vendor is created from the contact card, all data that already exists on the contact will be transferred to the Customer/Vendor card, and vice versa, if the contact is created from the Customer/Vendor card, all data that exists on the Customer/Vendor will be transferred to the contact. 
 
@@ -57,6 +57,66 @@ It is necessary to set the number series in the field **Vendor Nos**. This is do
 It is necessary to set the number series in the field **Customer Nos**. This is done from the Sales & Receivables Setup page.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
+
+## 🔹 Compensation
+
+This functionality is created for planning, contracting and posting obligations fall due by compensating Customers and Vendors, creating related document called _Compensation proposal_.
+
+Pre-requisites for using this functionality is to set contacts relations between linked Customers and Vendors, which are business partners a company has payables and receivables at the same time. 
+
+There are fields, _Balance(DVT) as a vendor_ and _Balance(DVT) as a customer_ on vendors and customers contact cards. According to these amounts, the system recognizes total amount of payables/receivables with certain partner and can create Compensation proposal.
+
+ **How to create Compensation overview:**
+
+Before Compensation proposal is created, you can find Vendors and Customers that have condition for compensation and look for the amount for compensation. This can be done through report called _Customer/Vendor preview_, with possibility to filter Customer/Vendor.
+1.	Go to Search window and type Customer/Vendor preview
+2.	Select No. of contact from Filter-Contact list, if you want overview balances for one or a few partners. 
+3.	You can Filter totals by Date filter, Salesperson filter, Sales cycle filter etc.
+
+
+|**No**.| **Name** |**Cust.balance**  |**Vend.balance**  |**Difference**  | **Possible compensation amount** |
+|--|--|--|--|--|--|
+|  C0050| Dynamic trade doo | 12000 | 22000 | -10000 | 12000 |
+
+
+
+
+ **How to create _Compensation proposal_:**
+
+
+With the list of partners eligible for compensation, next step is to create Compensation proposal. Compensation proposal can be printed as a separate report to send to business partner for confirmation.
+1.	Go to _Payment journal – Process – Suggest compensations_. New page will open, it is necessary to set up fields for Posting date, Document number and Description. It is possible to select certain Vendor/Customer, simply enter Ven./Cust. No.
+2.	Depending on open entries for all or a few Vendors/Customers and payables/receivables due date, the system will create journal lines. You can arrange the journal, having some lines deleted, if not desired to make a compensation for all the payment journal lines.
+3.	You can check Applies to doc. No. and Applies to doc. Due date. These fields are editable, in case you want to choose a different invoice to apply.
+4.	Correct amounts to be applied are related to open Customer/Vendor entries. Payment journal balance is to be 0.
+5. Then go to _Report – Compensation proposal_ to print the report in order to forward it to your business partner for confirmation. 
+
+**How to post compensation:**
+
+If your business partner confirms, the final step is to post compensation journal lines from Payment journal.
+
+New Customer/Vendor entries will occur after Payment journal is posted. As a result, original invoices are applied, having payables and receivables settled.
+
+## 🔹 Cash-Desk
+
+
+
+
+Cash Desk operations include taking, keeping and issuing cash. Transactions cash in one company are done through the cash register
+. This functionality was developed due to the need to record cash transactions. Cash registers are based on the possibility of posting payment journals. 
+
+
+| Feature | Description | Release |
+|--|--|--|
+|[Cash desk settings](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| Description of important steps to follow for completion of functionality setup |  |
+|[Cash Receipt List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-receipt-list)| It is the process of opening journal in order to make the posting|  |
+|[Cash Withdrawal List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-withdrawal-list)| It is the process of closing journal in order to make the posting|  |
+|[Correction Select Lines and Reverse](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-correction-select-lines-and-reverse)| It is the process of correction select lines or cash order reverse |
+|[Closed and Post Cash Report](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-closed-and-post-cash-report)| It is the process closed and posting cash report  |
+
+
+
+
 
 
 
