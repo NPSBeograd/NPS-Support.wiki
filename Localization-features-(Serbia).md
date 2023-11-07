@@ -1,3 +1,65 @@
+# 🔶 Overview
+## 🔹 Advanced Exchange Rates
+
+Within this functionality, users are allowed to select a separate account for each posting group of customers/vendors, on which the realized and unrealized exchange rate differences will be posted. The need for this functionality arose from the accounting regulations which require that exchange rate differences from relations with Parent, Dependant and related legal entities be recorded in different accounts (about to accounts set in currencies). 
+
+An additional advantage that the processing includes is that the general ledger items resulting from the processing of exchange rate differences are recorded by the number of sources (number of customers/vendors). 
+
+Before working with this functionality, it is necessary to enter the NBS exchange rate on the day when the processing is done:
+1. In quick search find Currencies
+2. Select the currency for which you want to enter the exchange rate
+3. Choose Process->Exch. Rates and enter the currency
+
+ Adjust Exchange Rates Setup
+
+1.	In a quick search, type Adjust Exchange Rates Setup
+3.    Choose New to add a new line
+2.	Enter posting groups, currency and corresponding accounts of realized / unrealized, gains/losses exchange rate differences
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0c0b7a11-252b-4066-ab9a-20c0f2787e1f.png)
+
+
+Lines on this list can be edited or deleted with the appropriate actions.
+Based on these settings when processing exchange rate, these combinations will be posted to the corresponding accounts.
+
+After these settings, the Adjust Exchange Rates functionality can be started:
+
+1. In a quick search, type Adjust Exchange Rates
+2. Enter Starting/Ending Date for which exchange rate differences are to be calculated.
+3. Enter other related data 
+4. Click OK to start the calculation and posting 
+
+ Contact Customer Vendor same No
+
+**This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts from [Customers](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/156/Create-Contacts-from-Customers)/[Vendors](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors)) and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
+1. Setup
+
+New Vendors can be created in two ways: 
+- [From the Contact table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/153/Creating-a-Vendor-from-a-Contact-card) 
+- [Directly from the Vendor table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors) 
+
+New Customers can be created in two ways: 
+- [From the Contact table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/154/Creating-a-Customer-from-a-Contact-card) 
+- [Directly from the Customers table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/156/Create-Contacts-from-Customers) 
+
+When entering a contact, it is possible to enter additional information, e.g. economic sector of business, type of business relationship, mail groups, addresses. If the Customer/Vendor is created from the contact card, all data that already exists on the contact will be transferred to the Customer/Vendor card, and vice versa, if the contact is created from the Customer/Vendor card, all data that exists on the Customer/Vendor will be transferred to the contact. 
+
+In order to be able to create a new vendor/customer/contact same No, it is necessary to enter the keyword _**Marketing settings**_ in the quick search, then on **_the Numbering tab_** mark the fields **Vendor same No.** and **Customer same No**. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9156270c-738b-4dd1-9022-98d0355a5ebc.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-925d2e86-50be-4e0e-9525-0821d4efe20d.png)
+
+It is necessary to set the number series in the field **Vendor Nos**. This is done from the Purchases & Payables Setup page.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-53feeeb1-f2b1-4b0b-ae5a-427fdfba4470.png)
+
+It is necessary to set the number series in the field **Customer Nos**. This is done from the Sales & Receivables Setup page.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
+
+
+
 # 🔶  Contact Customer Vendor same No
 
 ##  🔹 Create Contacts from Customers
@@ -11,6 +73,7 @@ This processing should be started if the Customer was first created from the Cus
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8b8ebd48-d4cb-4b83-aba4-914e3cf63a93.png)
 
 Contact with the same number as the Customer is now in the contact list.
+
 
 
 ##  🔹 Create Contacts from Vendors
@@ -2253,16 +2316,26 @@ Once the POPDV form has been set up, a report review can be run:
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-16245974-c1d5-49d3-85f9-7991a44bd9ae.png)
 
 
+# 🔶 Year-end Process
+
+## 🔹 Create No. Series Line
+
+This functionality allows you to automatically create new No. series lines for the new business year.
+In quick search type "No. series" and start Create No. Series line function. 
 
 
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d2833a81-8203-4d07-9f18-1383222e6af9.png)
+
+On the question form enter the year for which it should be created No. series, then enter the no series code we want to create on the filter tab, then clik "Ok". The system will create new no. series. You can check it on Navigate-Lines as in the pictures below
 
 
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-73b39ce5-5827-46db-adb8-4d5da170adf1.png)
 
 
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-58b82851-4d9a-43eb-898a-13575ea4adca.png)
 
 
-
-
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-937edd2b-c0e4-4092-bd9f-fd1d17126e84.png)
 
 
 
