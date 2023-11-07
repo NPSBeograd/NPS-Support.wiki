@@ -35,7 +35,7 @@ In order to use this functionality, it is first necessary to define the Number s
 2. On the tab Number Series, define the Vendor Nos
 
 _Hint:_ 
-__Number series for Vendors can be the same as for Contacts, or they can be different, in which case if a Vendor is created first, Contact with the same Number series as the Vendor will be created automatically. [Check link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors)_
+__Number series for Vendors can be the same as for Contacts, or they can be different, in which case if a Vendor is created first, Contact with the same Number series as the Vendor will be created automatically. [Check link](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors)
 
 ### &#9210; Creating
 1. Go to Contacts
@@ -46,7 +46,7 @@ __Number series for Vendors can be the same as for Contacts, or they can be diff
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5385b0bf-66dd-4702-be1d-5696bfe4e8a4.png)
 
-Check the Vendors list, there should be a Vendor with the same number and data as the contact and with the settings as the selected [template](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors).
+Check the Vendors list, there should be a Vendor with the same number and data as the contact and with the settings as the selected.
 
 ##   🔹 Customer Vendor-templates
 
