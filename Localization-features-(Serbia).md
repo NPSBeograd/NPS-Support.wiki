@@ -28,7 +28,7 @@ Contact with the same number as the Vendor is now in the contact list.
 
 
 ##  🔹 Creating a Vendor from a Contact card
-### &#9210; Setup
+### ▪️ Setup
 In order to use this functionality, it is first necessary to define the Number series: 
 
 1. In a quick search type Purchase and Payables Setup
@@ -37,7 +37,7 @@ In order to use this functionality, it is first necessary to define the Number s
 _Hint:_ 
 __Number series for Vendors can be the same as for Contacts, or they can be different, in which case if a Vendor is created first, Contact with the same Number series as the Vendor will be created automatically. [Check link](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors)
 
-### &#9210; Creating
+### ▪️ Creating
 1. Go to Contacts
 2. Click New, or find an already created contact
 3. Fill in the required fields (No., Name, Adress...)
@@ -52,11 +52,11 @@ Check the Vendors list, there should be a Vendor with the same number and data a
 
 Customer/Vendor templates are used to map the data from the contact to the Customer/Vendor. The Customer/Vendor card gets some more features that are defined for the group of Customer/Vendor on the template card, e.g. posting groups, country codes, territories, payments... These are additional data, which the contact does not have, and which greatly affect the transactions that will be performed later with the Customer/Vendor.
 
-###  &#9210; Setup
+###  ▪️ Setup
 Typically, the system offers templates that are created on **_Contact Conversion Templates_** only when creating a customer from a contact card. In order to be able to use appropriate templates for both Customers and Vendors, it is necessary to enable this functionality first. In the quick search, type _**Feature Management**_, in the newly opened window it is necessary to enable the option _**Feature Update: Conversion templates to convert contacts to vendors and employees**_
 
 
-### &#9210; Customer templates
+### ▪️ Customer templates
 
 Setup
 
@@ -76,7 +76,7 @@ Setup
 
 5. On **_the Payments tab_** enter the payment settings.
 
-### &#9210; Vendor templates
+### ▪️ Vendor templates
 
  Setup
 
