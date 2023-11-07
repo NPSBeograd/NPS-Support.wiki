@@ -28,7 +28,7 @@ Contact with the same number as the Vendor is now in the contact list.
 
 
 ## – Creating a Vendor from a Contact card
-###  Setup
+### &#9210; Setup
 In order to use this functionality, it is first necessary to define the Number series: 
 
 1. In a quick search type Purchase and Payables Setup
@@ -37,7 +37,7 @@ In order to use this functionality, it is first necessary to define the Number s
 _Hint:_ 
 __Number series for Vendors can be the same as for Contacts, or they can be different, in which case if a Vendor is created first, Contact with the same Number series as the Vendor will be created automatically. [Check link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors)_
 
-### – Creating
+### &#9210; Creating
 1. Go to Contacts
 2. Click New, or find an already created contact
 3. Fill in the required fields (No., Name, Adress...)
