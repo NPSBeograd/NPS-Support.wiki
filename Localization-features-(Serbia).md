@@ -23,3 +23,32 @@ This processing should be started if the Vendor was first created from the Vendo
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fbcdcecf-085d-4cb5-b198-e795656bdc18.png)
 
 Contact with the same number as the Vendor is now in the contact list.
+
+## – Creating a Customer from a Contact card
+
+
+## – Creating a Vendor from a Contact card
+###  Setup
+In order to use this functionality, it is first necessary to define the Number series: 
+
+1. In a quick search type Purchase and Payables Setup
+2. On the tab Number Series, define the Vendor Nos
+
+_Hint:_ 
+__Number series for Vendors can be the same as for Contacts, or they can be different, in which case if a Vendor is created first, Contact with the same Number series as the Vendor will be created automatically. [Check link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/155/Create-Contacts-from-Vendors)_
+
+### – Creating
+1. Go to Contacts
+2. Click New, or find an already created contact
+3. Fill in the required fields (No., Name, Adress...)
+4. Go to Actions-> Functions->Create as->Vendor
+5. Choose the appropriate Vendor template
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5385b0bf-66dd-4702-be1d-5696bfe4e8a4.png)
+
+Check the Vendors list, there should be a Vendor with the same number and data as the contact and with the settings as the selected [template](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/66/Help).
+
+
+
+
+
