@@ -108,6 +108,85 @@ I the following topics will be described complete usage of travel orders in Busi
 | [Travel Order Reporting](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/289/Travel-Order-Reporting) | This functionality provides printing a Travel Order as Travel Order Calculation and Travel Order Form. |
 
 
+# 🔶 How to setup Travel Order Setup
+
+
+## 🔹 Travel Order Resources
+
+**Setting Travel Order Resources**
+
+Search for _Travel Order Resources_, by opening the list you will be able to choose wage, relation or cost to set up. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9944e320-27fa-418f-90e6-785908c6a21d.png)
+
+If any Travel Order Resource Template exist in current company, when you are starting with creating Travel Resource, the system will show dialog for choosing right template for your needs.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-10e7423d-22ff-487f-8447-abc7416501e7.png)
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4d77c121-dd3d-4464-abe4-2c622869a185.png)
+
+In case no template is selected and dismissing the page, system will ask for opening the blank resource card.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ee21cba8-631a-4821-b86f-502b9f95ae35.png)
+
+
+ **1. Setting Travel Order Relation**
+
+Relation setting refers to the business trip route. To calculate wages automatically, it is necessary for each type of wage (eg. wage for Italy or for Austria) that exist an open relation with the same currency and country code as wage that refers to that relation.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5421fe88-2b4e-492e-8e86-79448e6b9498.png)
+
+- **Type** - select here Relation.
+- **Description** - enter the name of the relation.
+- **General Posting Group** - in this field select posting group for the relation.
+- **Unit Measure** -in this field in case of relation creation should choose H.
+
+The rest of the fields on resource card should be filled in the same way as explained in the wage setting, noting that Quantity per Unit of Measure and Half Quantity per Unit of Measure should be entered as in the example above.
+
+ **2. Setting Wage**
+To be able to create a wage for Travel Orders, click on the function _New_. The new empty card of Travel Order Resource will be open.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-125a5001-3edd-4f94-ad5b-abec57cdf29a.png)
+
+To create wage, on the Travel Order Resource card the fields should be filled in the following way:
+
+- **No.** - this field is automatically filled in and the next available number from the defined numeric series is assigned.
+- **Type** - this field is for making choice whether is it wage, relation or an cost.
+- **Description** - description of the selected resource type.
+- **Valid From** - the effective date of the setting.
+- **Valid To** - the end date of a wage. In case the end date doesn't exist, leave the field blank.
+- **General Product Posting Group** - select a general posting group for a wage from the list.
+- **VAT Product Posting Group** - select the VAT product posting group from the list.
+- **Calculation Cost per Unit** - available choice for this field is _Unit_ or _Time_, depending on which one unit of measure is used for cost calculation. For wages and relations it's necessary the Calculation Cost per Unit to be _Time_.
+- **Unit of Measure** - unit of measure for wage calculation (H).
+- **Quantity per Unit of Measure** - in this field should be the number as an hour limit for wage calculation. For wages should be entered 12 hours (if the employee spent on the road 12 hours, one whole wage will belong to him).
+- **Half Quantity per Unit of Measure** - here enter the minimum hours for the half of the daily allowance to be paid. In the example from the picture, the worker will be paid an half wage for spending on the trip between 8 and 12 hours a day, and full wage for over 12 hours.
+- **Currency Code** - the currency code for calculating the daily allowance on a business trip. If this field remains unfilled, the currency is assumed to be LCY. For automatic wage calculation feature the currency code and the country code entered on the wage must be the same as on the route which represents that country.
+- **Country / Region code** - select the destination country code.
+- **Comment** - clicking on this link field the comment entry form will be open.
+- **Blocked** - by checking this box, it's not possible to use the blocked travel order resource.
+- **Unit Price** - enter the amount of half wage on a business trip (in order to be calculated correctly: the half wage is from 8 to 12 hours).
+- **Search Description** - the field is filled in automatically by entering Description field.
+
+
+ **3. Setting Travel Order Cost**
+
+Cost adjustment refers to the adjustment of the costs of accommodation, food, as well as other costs incurred on a business trip.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ff1ad4cb-9ce2-4c6e-ae7f-ee41c245d410.png)
+
+- **Type** - select _Cost_ in this field.
+- **Description** - enter the name of the cost here.
+- **Not Post to GL** - by placing a check mark on this field the system will not post a specific travel cost through the general ledger, but will only take the cost for travel order statistics. The same cost will not appear as the difference for payment to the employee. This functionality is used when there are costs that are paid by bank transfer and are already calculated on invoices (eg. air transport or card payment).
+
+The rest of the fields on resource card should be filled in the same way as explained in the wage setting, noting that Quantity per Unit of Measure and Half Quantity per Unit of Measure should be entered as in the example above.
+
+
+
+
+
+
+
 
 
  
