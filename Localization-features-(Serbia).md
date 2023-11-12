@@ -653,6 +653,33 @@ Our reporting functionality provides you with such tools and simplifies your eve
 |[Commitment Analysis Summary](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis-summary)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.||
 |[Commitment Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.||
 
+## 🔹 Reverse
+
+With this functionality, companies can use specific document called _Reverse order_, to assign any item to employees, customers or vendors. 
+
+It goes with an option for print out shipments and receipts of reverse transfers and also with possibility to check reverse assignment review showing active reverse orders for certain period.
+
+**In this section:**
+|Feature  | Description | Release |
+|--|--|--|
+| [Reverse orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-orders) |  Offers possibility for posting and efficient tracking items assigned to either employees, customers or vendors|  |
+|  [Inventory reverse preview](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-inventory-reverse-preview)| It is a report that provides valuable information on when/to whom are items given for use |  |
+
+## 🔹 VAT-Management
+
+VAT is a general consumption tax that is calculated and paid. The Vat in RS is 10% (general percentage) and 20% (special percentage). VAT is calculated for all taxpayers. It is calculated once in a month or once every three months. When VAT will be calculated depends on which category you are. After you finish the VAT calculation, you need to send it to the tax administration. The tax administration controls your VAT, because you will send it.
+
+What is VAT in Business Central and how can we calculate it easily and precisely? It is the right time to find out.
+
+For your VAT calculation to be easier to work with, you should define VAT Identifiers. The VAT Identifiers will be set on VAT Posting Setup. Documents entered and documents created in Business Central will have appropriate VAT identifiers. The VAT Identifiers will help you to define the VAT Book. All VAT books together are a VAT calculation.
+
+
+| **Feature**| **Description**| **Release**| 
+|--|--|--|
+| [VAT book groups](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-book-groups) | Define the lines of a VAT reporting form| |
+| [VAT identifiers](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-identifiers) | Describes the posting of VAT Identifier when posting VAT entries for a certain combination of   Posting Group | |
+| [ Postponed VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-postponed-vat)| VAT amount is to be suspended as it is not possible to settle it at a given time. .||
+| [Reverse Charge VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-charge-vat) | It is calculated on some services from abroad. | |
 
 # 🔶  Contact Customer Vendor same No
 
@@ -2825,7 +2852,7 @@ When you make this setup, you can post a purchase invoice. Two VAT entries will 
  VAT Book Groups
 In order to be able to define the lines of a VAT reporting form, it is necessary to define VAT Book Groups. 
 
-In one VAT Book Group, all [VAT identifiers](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/127/VAT-Identifiers) belonging to that VAT Book Group are defined.
+In one VAT Book Group, all [VAT identifiers](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-identifiers) belonging to that VAT Book Group are defined.
 
  VAT Book Groups Setup
 1. In quick search type _VAT Book
@@ -2843,7 +2870,7 @@ When the lines of a VAT Book Groups are defined, it is necessary to state the VA
 
 1. Select certain line
 2. Choose _VAT Identifiers_
-3. Select from the list the [VAT Identifiers](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/127/VAT-Identifiers) required
+3. Select from the list the [VAT Identifiers](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-identifiers) required
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-168f1636-840c-4142-96cd-f56f107e4374.png)
 
