@@ -1,3 +1,40 @@
+# 🔶 Overview
+
+
+| Help | Version | Release date|
+|--|--|--|
+| [**Human Resource Management**](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-human-resource-management) |  | |
+| [Setting up the HRM Module](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-setting-up-the-hrm-module) |
+| [Employee Card Structure](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-employee-card-structure) | | |
+| [Record of Absence](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-record-of-absence) | | |
+| [HR Reports](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-hr-reports) |  | |
+| [**Payroll Module**](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-payroll-module) |  | |
+| [Adjusting the Payroll Module](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-adjusting-the-payroll-module) |  | |
+| [Suspensions](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-suspensions) |  | |
+| [Calculation Management](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-calculation-management) |  | |
+| [Entering Calculation Parameters](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-entering-calculation-parameters) |  | |
+| [Carnet Lists](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-carnet-lists) |  | |
+| [Starting Calculations](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-starting-calculations) |  | |
+| [Calculation of the Advance Payment of Regular Work](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-calculation-of-the-advance-payment-of-regular-work) |  | |
+| [Final Calculation of Regular Work](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-final-calculation-of-regular-work) |  | |
+| [Reports and Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-reports-and-analysis) |  | |
+
+
+
+Released updates for Microsoft Business Central 365 Business Central
+A released update is a cumulative set of files that includes all hotfixes and regulatory features that have been released for Microsoft Business Central.
+The latest updates are listed in Release Notes in each article and include hotfixes and regulatory features for each package.
+
+_You should always install the latest package._
+
+Help us to improve our functionalities
+If you have any improvements or want to report a new bug you have several channels that you can use to do that. Please follow simple instructions. In case of any additional questions or suggestions regarding the process. Please if you have any suggestion follow this [link] (https://github.com/NPSBeograd/NPS-Support/issues/new?assignees=octocat&labels=suggestion&projects=Client+Support&template=FeatureSuggestion.yml&title=%5BSuggestion%5D%3A+).
+If you want to report a bug please click [here](https://github.com/NPSBeograd/NPS-Support/issues/new?assignees=octocat&labels=bug&projects=Client+Support&template=BugReport.yml&title=%5BBug%5D%3A+).
+
+The goal is to make the process simple and clear, so let us know how we can help you to achieve that.
+
+
+
 # 🔶 Adjusting the Payroll Module
 
 
