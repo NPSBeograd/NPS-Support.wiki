@@ -29,6 +29,7 @@ _You should always install the latest package._
 
 Help us to improve our functionalities
 If you have any improvements or want to report a new bug you have several channels that you can use to do that. Please follow simple instructions. In case of any additional questions or suggestions regarding the process. 
+
 Please if you have any suggestion follow this [link](https://github.com/NPSBeograd/NPS-Support/issues/new?assignees=octocat&labels=suggestion&projects=Client+Support&template=FeatureSuggestion.yml&title=%5BSuggestion%5D%3A+).
 
 If you want to report a bug please click [here](https://github.com/NPSBeograd/NPS-Support/issues/new?assignees=octocat&labels=bug&projects=Client+Support&template=BugReport.yml&title=%5BBug%5D%3A+).
