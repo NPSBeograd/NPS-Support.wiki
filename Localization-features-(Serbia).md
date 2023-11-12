@@ -682,7 +682,25 @@ This processing should be started if the Vendor was first created from the Vendo
 Contact with the same number as the Vendor is now in the contact list.
 
 ##  🔹 Creating a Customer from a Contact card
+ Setup
+In order to use this functionality, it is first necessary to define the Number series: 
 
+1. In a quick search type Sales and Receivables Setup 
+2. On the tab Number Series, define the Customer Nos
+
+_Hint:_ 
+_Number series for Customers can be the same as for Contacts, or they can be different, in which case if a Customer is created first, Contact with the same Number series as the Customer will be created automatically. [Check link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/156/Create-Contacts-from-Customers)_
+
+# Creating
+1. Go to Contacts
+2. Click New, or find an already created contact
+3. Fill in the required fields (No., Name, Adress...)
+4. Go to Actions-> Functions->Create as->Customer
+5. Choose the appropriate Customer template
+
+![image.png](/.attachments/image-378d1aac-5132-459c-9c9f-8a10f4e68c07.png)
+
+Check the Customers list, there should be a Customer with the same number and data as the contact and with the settings as the selected [template](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home?wikiVersion=GBmaster&pagePath=%2FHelp%2FHelp%20for%20Localization%20features%20(Serbia)%2FCCV%20%252D%20Contact%20Customer%20Vendor%20same%20No%2FCustomer%252DVendor%20templates%2FCustomer%20Templates&pageId=158&_a=edit).
 
 ##  🔹 Creating a Vendor from a Contact card
 ### ▪️ Setup
