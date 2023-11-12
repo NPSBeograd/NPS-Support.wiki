@@ -293,6 +293,176 @@ After you enter and check all information, you click on the check mark. By click
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0280325c-6086-4652-b1bb-3374861acaae.png)
 
 
+# 🔶 Travel Order Documents
+
+## 🔹 Creation of Travel Orders
+
+ 1. Create New Travel Order
+By searching for the term _Travel Orders_, the list of Travel Orders will be open. Created Travel Orders can be open with double click on the row, or by choosing the function _New_ a Travel Order will be created.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-79b19fd5-6ac7-4d04-9d1a-5e0b7483ea31.png)
+
+The fields on the Travel Order card will be explained below:
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-716079fe-433a-4362-b472-085da6e5989b.png)
+
+ **Tab General**
+- **No.** - the system assigns travel order numbers automatically from the defined No. Series.
+- **Status** - this field shows status of the Travel Order. It can be: _Open, Issued, Pending Approval, Pending Prepayment, Posted, Reversed_. The status depends on what has been done travel order.
+- **Vendor No.** - the employee number who is sent to a business trip. When the employee number is selected, the system automatically transfers to the travel order the dimensions entered for specific employee.
+- **Name** - full name filled in automatically by entering the employee number.
+- **Address** - filled in automatically by entering the employee number.
+- **Document Date** - the system enters the date when the document was created (processing date).
+- **Posting Date** - this field is filled in when the document is being posted.
+- **Posting Description Codes** - here could be selected _Travel Order_ as the description code, so system will fill in the posting description automatically.
+- **Posting Description** - filled in automatically by selecting the posting description code, but it remains editable according to needs.
+- **Travel Purpose** - should be entered manually, as text.
+- **Planned Travel Start** - planned date when the employee should travel. This field doesn't have to represent when the trip really started and it is for informational purposes only.
+- **Planned Travel End** - planned date of the employee's return from the business trip. This field doesn't have to represent when the trip really ended and it is for informational purposes only.
+- **Vehicle Type** - transport type which is chosen on a business trip. It can be: _Official Car, Private Car, Fellow Traveler, Bus, Train, Plane, Taxi_.
+- **Registration Number** - registration number of the official car license plates, if is used that type of transportation for the trip.
+- **Currency Code** - this field determines currency code of the travel order. If the value is provided here, on posting the system will throw error if in travel order lines is defined currency other then the value here or LCY (local currency). If you omit this field, the system will allow posting of travel order lines with different currencies. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-eaccc01f-a65a-4bad-a911-c1f2f4e0cb44.png)
+
+ **Tab Lines**
+In the rows, the relations are filled first. It is possible to put several routes in one travel order, if there is one employee that travel through several countries on business trip. Also, it's necessary to enter the date and time for each route when the employee left and the date and time of the end of the trip on that route. Based on the entry of the date and time, the system automatically calculates how many hours is spent on the trip and wages for it. Here's the right way to fill in the rows on a travel order:
+- **Type** - here select the type of the row and you can choose: _Cost, Wage or Relation_.
+- **No.** - is automatically filled in by selecting the Type.
+- **Description** - enter a more detailed description of chosen type. If a _Relation_ is selected, different routes can be specified in the description (Dubai, Belgrade - Dubai, Belgrade - Border, Border - Vienna, etc.).
+- **Travel Starting** - in case of the Type _Relation_ here can be defined when the trip really started for this particular route.
+- **Travel Ending** - in case of the Type _Relation_ here can be defined when the trip really ended for this particular route. Also, if fields Travel Starting and Travel Ending are defined system will calculate the Quantity for the _Relation_.
+- **Unit of Measure** - enter the Unit of Measure for the selected row type.
+- **Currency Code** - the Currency Code should be entered depending of the country where an employee is traveling. If the field is left blank, the system automatically takes the LCY as currency.
+- **Unit Price** - enter the price per unit of measure. If the type is _Relation_, the price should be left blank.
+- **Quantity** - enter the number of wages to be paid or days of an accommodation. When the Type of the row is _Relation_, it's not necessary to enter the quantity, the system will automatically count the hours spent on a business trip.
+- **Amount** - the system calculates the amount, and it's obtained by multiplying the values ​​in the Quantity and Unit Price fields.
+- **Amount (LVT)** - in this field the amount is converted and showed in the local currency
+- **Discount Code** - if there is a daily allowance reduction for included meals, it can be chosen a combination of meals on the basis of which the reduction of the daily allowance will be calculated.
+- **Invoice No.** - in case of travel expenses which doesn't have Paid by Employee field set to true, to have accurate statistics, this field should be filled with the incoming invoice number to which this record refers.
+- **Discount Code** - discount on wages based on the provided breakfast, lunch, and dinner can be done by choosing defined Travel Order Discount from list in this field. The field _Line Discount %_ will be validate from this field automatically.
+
+ Create Expense from Resource No.
+
+To create expense from entered number of resource on the travel order line the option on Travel Order Setup _Create Expense from Resource No._ should be set to true.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e20bf931-1348-48bc-8b5a-d21ec423baf8.png)
+
+With this option checked you can create an expense by entering any resource no. on the travel order line you would like. The system will ask to create new expense or select existing one.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1a96ba11-d00e-4db8-9683-e28d7d89f3e5.png)
+
+If you choose to create a new expense card for your resource code, you will be asked to choose resource template in case you have any defined in **Travel Order Resource Templates**, otherwise the blank resource card will be open.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9d6718d4-9c4c-4491-b888-2bc4cb38d594.png)
+# 2. Wage Calculation Functionality
+1. When rows with Relations are defined, the action can be initiated to calculate wages. On the Travel Order under the Functions click on the _Calculate Wage_ action.
+
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-34f184fe-6527-4f0d-9c76-d72a44f1af33.png)
+
+2. The system will automatically calculate and add a row to tab Lines for each pre-defined Relation.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3f0c2e6d-8667-4070-a21a-1103e901c8f5.png)
+
+3. And only after wages has been calculated, the costs should be entered in the Travel Order Lines.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9e42f5d4-26e8-43e2-a4d1-1642a71e8962.png)
+
+
+## 🔹 Posting Prepayments for Travel Orders
+
+ _Setting up Prepayment_
+
+At the Travel Order Setup card can be found _Apply Different Posting Group_ and _Default Prepayment Posting Group_. To be able to post a prepayment and connect it with a Travel Order, it's necessary to set this fields. 
+Set _Default Prepayment Posting Group_ to desired posting group you want to use when posting a Prepayment. This field is useful if you need the group for posting to be different for posting prepayment for traveling employees. Remember, this field will affect prepayments for **_Traveling Employees_** only.
+Set _Apply Different Posting Groups_ field to _true_, so to be able to apply prepayment along with posting of Travel Order.
+
+![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-766059e2-dadb-4ec4-a2b1-69db61f23f38.png)
+
+
+
+ _Posting Prepayments_
+There are two ways of posting prepayment for Travel Orders: posting through electronic payment and posting right on the Travel Order. The following will explain both ways.
+
+ _1. Posting Prepayment Through Electronic Payment_
+
+Search for the term _General Journal_ at the search bar. When you choose a batch and template for the journal, the fields should be entered for the particular travelling employee. When _Account Type_ is set to Vendor, you will be able to see _Travelling Employee_ from the list at _Account No._ field. Then, it is necessary to select the filed _Prepayment_ to _true_. After selected the right Vendor as Travelling Employee and selected _Prepayment_ field to _true_, the system will transfer _Posting Group_ from _Default Prepayment Posting Group_ field on Travel Order Setup.
+
+![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-641105fb-5c4b-446c-ad23-d591924b40ed.png)
+
+When all is set, post the journal.
+
+ _2. Posting Prepayment from Travel Order_
+
+While creating a Travel Order, there is also a possibility to post prepayment for that particular Travel Order right away. Under _Actions_ on Home tab click on the _Post Prepayment for Travel Order_.
+
+![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-591df6eb-3d68-4303-b7d3-a6914b800cb0.png)
+
+The request page will be presented with fields to enter for prepayment. For this prepayment Vendor number (Travelling employee number) and Document Number are taken from the current Travel Order document. _Balance Account Type_ is set to _Bank Account_.
+
+![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d8cc35ed-7f06-4287-89db-ca541f33193a.png)
+
+
+After filling in all necessary fields for your prepayment, by clicking on _OK_ the journal line is posted. The _Approved Amount_ is updated on the Travel Order Header with posted amount as well as _Currency Code of Approved Amount_. The posted prepayment will be automatically marked for applying with Travel Order Document Number as well. After this action no further action is needed to apply current Travel Order with the prepayment. So with posting of the Travel Order, these two amounts will be applied.
+
+![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c50290f0-7fe8-474f-8fc9-0dac5b97f674.png)
+
+
+ _Applying Prepayment_
+
+Like it is said above, the prepayments posted from Travel Orders will be marked with _Applies-to ID_ automatically. In case a prepayment is posted through electric payment marking of it should be done in the following way:
+
+If the employee already received some amount in advance , to enter type and number of the closing document on the _Actions_ tab click on _Functions_ and then _Apply Entries..._ button. 
+
+![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1b1ded22-acc8-49f2-9107-9469e49432d3.png)
+
+Then the page will open where the desired payment can be marked with the document number. It is necessary to position on the row with the right payment and then click on function _Set Applies-to ID_ for assigning Travel Order Number as _Applies-to ID_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a8d530cc-a638-4b3c-bb00-b28becd3dc49.png)
+
+After assigning ID to apply, the entry is showed as in the picture below. After that, the button _OK_ should be clicked and then we are done with process of assigning _Applied-to ID_.
+
+
+
+
+
+## 🔹 Releasing, Posting and Reversing Travel Orders
+
+### Releasing Travel Order
+
+To release a Travel Order, you need to select _Release_ function from tab _Actions_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fd305085-9797-4082-9e29-6ab982abca6b.png)
+
+After the Travel Order is released it can be _Reopen_. The function _Reopen_ is also on the _Action_ tab. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fa84a4a7-8743-4533-ac4f-8b936cce500d.png)
+
+### Posting Travel Order
+
+When all the data have been entered, the travel order can be posted.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-718baf03-aea7-4318-9e03-8659afbed506.png)
+
+Posted Travel Orders can be found when search for the term _Posted travel orders_ at the search bar. Travel Orders with status _Posted_ and _Reversed_ will be shown in the list. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4e19e491-0ee8-408a-86bc-48b2029bc637.png)
+
+By double clicking on the row with the Travel Order, the document card will be open with status _Posted_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3eda4f18-f946-49f2-b49f-467de9ed710f.png)
+
+### Reversing Travel Order
+
+To reverse posted Travel Order, find desired posted Travel Order to reverse from the _Posted Travel Orders_ list. On the _Correct_ tab can be found _Reverse_ action. The same action is on Posted Travel Order card under the _Process_ tab.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-60e3b678-54ab-48f1-905f-1459c0630c4e.png)
+
+After selecting OK on running this action the posted Travel Order will be _Reversed_ and in the list of _Posted Travel Orders_ will have changed _Status_ field to _Reversed._
+
+
+
 
 
 
