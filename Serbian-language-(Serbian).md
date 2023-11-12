@@ -9,7 +9,3 @@ How to set up and use Serbian language (Serbian) extension:
 
 
 [Key usage scenario.pdf](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Key%20usage%20scenario-25ab04ad-1d92-471e-8a34-0f2f792e0996.pdf)
-
-
-	​	
-		
