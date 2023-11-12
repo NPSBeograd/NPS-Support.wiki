@@ -463,6 +463,95 @@ After selecting OK on running this action the posted Travel Order will be _Rever
 
 
 
+## 🔹 Tax Calculation of Travel Orders
+
+If the region of business require wages above particular amount has to be taxed, the tax calculation provides that. This feature finds wage amounts according to the setup and filters you choose, and fill in the General Journal with the lines of calculated amounts. The whole process is described in the following.
+
+_ Setting up amounts_
+
+
+On Travel Order Setup page under _Tax_ tab you can find fields for setting up wage amounts that has to be taxed. By running the calculation report, explained in the following, every wage amount on a Travel Order which is above these amounts on Setup page, will be taxed.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-41654e62-739f-4789-921c-b99b5bca62bd.png)
+
+- **Wage Exception Amount (LCY)** - here enter the wage amount above which tax will be calculated.
+- **Wage Exception Amount(ACY)** - fill in this field with the amount in additional currency if needed.
+- **Default Exception Amount Currency** - in case you defined the amount in additional currency, the _Exception Amount Currency Code_ should be defined in this field.
+- **Calculation Account No.** - fill in the account number on which calculated amount should be posted.
+- **Balance Account No.** - enter the balance account number for posting as well.
+
+
+ _Running the Calculation_
+
+There are two ways the calculation can be run. By searching for it at the search bar and from opened General Journal. Both ways are explained in the following.
+
+1.  Calculation Running from the Search
+
+Search for the term _Tax Calculation for Travel Orders_ at the search bar, and then click on the report. The request page will be run first with needed information. The fields are explained below. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f176759b-c2bd-4f4d-a3a5-6281e5b2d016.png)
+
+- **Document No.** - this field should be filled in with the Document Number for creating of _Journal Lines_ for calculation. If you omit this field, the system will create Document Number from Number Series of the selected _Batch Name_. 
+- **Journal Template** - select the Journal Template for creating _Journal Lines_.
+- **Batch Name** - select the Bach Name of the selected Template.
+- **No.** - fill in the Travel Order Number if you want to calculate the tax amounts for particular Travel Order.
+- **Posting Date** - enter the date of posted Travel Orders for which you want to do the calculation. Here can be entered specific date of posting or date rage.
+
+After filling in the required information click on the _OK_ button, the _General Journal_ with calculated lines will be open.
+
+2.  Running Action on General Journal
+
+At the search bar type for _General Journal_. Click on the result to open the page. When choose suitable Template and Batch, under the _Actions_ tab you can found _Travel Order_ group. Select the group and then _Tax Calculation_ action.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b280e4b8-5166-4bc9-a38f-d14d216e9495.png)
+
+If there are lines created in the process you will get the _Successfully message_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-024e7b6c-1595-4905-9a1a-a32fd7dddbe4.png)
+
+Then you can post journal lines from _Post/Print_ tab, by clicking on the _Post_ action.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e400c8d2-08a8-48af-bbe7-f088d853dce5.png)
+
+Searching for _Posted Travel Orders_ term in the search bar will open the list of _Posted Travel Orders_. You can see information if the tax amounts are calculated for the Posted Travel Order in the _Calculated Tax Amounts_ field.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5eaa59dd-4bed-4dba-97a2-3883749ca3b4.png)
+
+By clicking on the row with the Posted Travel Order and opening the card, there is information as well. You will find _Calculated Tax Amount_ field on the header.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-12c60890-2e1b-40f3-b955-28b50a3aa0f8.png)
+
+Once calculated Travel Order will no longer being processed in the Tax Calculation.
+
+
+
+## 🔹 Travel Order Reporting
+
+
+This functionality provides Travel Order Calculation and Travel Order Form for entering information by employees.
+
+ _Travel Order Calculation_
+
+Type in the search bar _Travel Orders_. On the open list click on the Travel Order Document Number to print the report. At the _Report_ action tab select _Travel Order Calculation_. The same way the report can be printed from _Posted Travel Order_. This report shows all expenses that employees had on business trip in local and foreign currency (if he was travelling abroad).
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-386bcffa-d872-4d04-8a4d-a80b56b8bbad.png)
+
+By clicking the button _Preview_ on the request page, the calculated Travel Order will be presented.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-531ddf8f-3877-4ab1-97b9-04ecb813db86.png)
+
+  _Travel Order Form_
+
+Type in the search bar _Travel Orders_. On the open list click on the Travel Order Document Number to print the report. At the _Report_ action tab select _Print_. This is a report that is printed before going on a business trip that an employee should fill in with expenses during a trip. Based on that a responsible person should enter the information at _Travel Order_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a85fa5a9-1fca-4c7c-a9da-32d0552d4858.png)
+
+By clicking the button _Preview_ on the request page, the calculated Travel Order Form for filling information by employees will be presented.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3565e30a-c702-4eca-b86d-681916a5f7cb.png)
+
+
+
 
 
 
