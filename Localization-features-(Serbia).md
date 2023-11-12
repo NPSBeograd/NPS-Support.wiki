@@ -289,7 +289,7 @@ The following topics provide more information on how to use Fixed asset advanced
 |--|--|--|
 | [FA history](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-history)| Information on changes regarding tracking assignment/discharge of fixed assets by location, employee or customer. It also provides valuable report for review or print out and verification|  |
 | [FA preparation posting type](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-preparation-posting-type)| It serves to companies needs to keep track on fixed assets that are purchased but not yet in use |  |
-| [FA details](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fixed-assets-management)|Detailed information source on fixed assets posted transactions and changes  |  |
+| [FA details](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fixed-assets-management-1)|Detailed information source on fixed assets posted transactions and changes  |  |
 |[Set up depreciation on FA classes and subclasses](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-depreciation-on-fa-classes-and-subclasses)|It makes it easier to fill in all necessary information regarding depreciation by only choosing the right class/subclass, instead of filling out each FA detail card separately|
 
 ## 🔹 How to import Localization package
