@@ -448,7 +448,7 @@ _6. Customer/vendor bank accounts update_
 |--|--|--|
 | [Service setup](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-setup) | The first steps of adjustment are explained below  |  |
 | [How to use](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-how-to-use) | In further steps, you will be instructed how to use and adjust it |  |
-| [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nbs-web-service-integration-1) | Fast way to enter data |  |
+| [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nbs-web-service-integration-2) | Fast way to enter data |  |
 
 ## 🔹 Negative Inventory Adjustment Allowance
 
