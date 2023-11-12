@@ -1,4 +1,4 @@
-# Overview
+# 🔶 Overview
 
 Due to the lack of functionality in the Base Code for this particular area, we developed the Travel Orders application. It covers functionalities that are useful when comes to travel order evidence of your employees.
 
@@ -13,7 +13,7 @@ Due to the lack of functionality in the Base Code for this particular area, we d
 
 https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/366/Package-import
 
-# How to import Travel Expenses package
+# 🔶  How to import Travel Expenses package
 
 To become acquainted with our Travel Expenses Application, you have to perform a package import. This will allow you to receive specific data based on the package you choose to import. Further details are elaborated in the subsequent text.
 
@@ -71,3 +71,53 @@ If your role in Business Central is set to Accountant or Human Resources, after 
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3e4df1d4-5d29-416b-a7dd-570402b2ebd2.png)
 
+
+# 🔶 How to setup Travel Order Setup
+
+ Setting Numeric series
+
+First of all setting numeric series is necessary so Travel Order functionality could work properly. Typing the keyword _Travel Orders Setup_ in the search field will open the view presented as in the picture
+under. Set _Travel Order Nos._, _Travel Order Resource Nos._ and _Travel Order Source Code_. 
+
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-21ea873c-1a9f-4832-934d-3098a7dfc3a6.png)
+
+# 🔶 Travel Expenses
+
+In the following topics will be explained the rest of important settings for Travel Orders:
+
+|  Feature | Description |
+|--|--|
+| [Travel Order Resources](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/282/Travel-Order-Resources) | Creating and setting of resources used in Travel Order as Relation, Wage and Cost |
+| [Traveling Employee (Vendor)](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/283/Traveling-Employee) | Here is described creation of an employee sent on a business trip, which was done by using _Vendors_ |
+
+
+This functionality provides updating expenses on travel in real-time. Using this extended functionality allows users taking pictures of bills incurred during the business trip. Instead of storing them in physical form, now you can attach them to the travel order they referring to. I the following topics will be described complete usage of travel orders in Business Central.
+
+ In This Section
+
+| Feature | Description  |
+|--|--|
+| [Travel Expense Setup](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/326/Travel-Expense-Setup) | Here is described necessary setup of Travel Expense functionality |
+| [Travel Expenses Functionality](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/327/Travel-Expenses-Functionality) | Functionality that provides taking photo of bills, invoices using Business Central mobile application |
+| [Manage Travel Document Approval](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/329/Manage-Travel-Document-Approval) | Here is described the process of reviewing and approving submitted travel expenses |
+
+# 🔶 Travel Order Documents
+
+Travel order functionality enables us to create travel orders before going on a trip, enter any costs and daily allowances, post, calculated the tax amounts and print of Travel Orders.
+I the following topics will be described complete usage of travel orders in Business Central.
+
+ In This Section
+
+| Feature | Description  |
+|--|--|
+| [Creation of Travel Orders](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/279/Creation-of-Travel-Orders) | Here is described creating of Travel Orders documents and calculating the daily allowances based on routes of the business trip |
+| [Posting Prepayments](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/280/Posting-Prepayments-for-Travel-Orders) | Functionality that provide to post prepayment for Travel Orders |
+| [Releasing, Posting and Reversing Travel Orders](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/285/Releasing-Posting-and-Reversing-Travel-Orders) | Here is described working with Travel Order Documents and how the status of a Travel Order can be changed |
+| [Tax Calculation of Travel Orders](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/287/Tax-Calculation-of-Travel-Orders) | If the region of business require wages above particular amount has to be taxed, this functionality provides that |
+| [Travel Order Reporting](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/289/Travel-Order-Reporting) | This functionality provides printing a Travel Order as Travel Order Calculation and Travel Order Form. |
+
+
+
+
+ 
