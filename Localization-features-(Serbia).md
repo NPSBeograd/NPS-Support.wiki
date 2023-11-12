@@ -273,9 +273,9 @@ This functionality is created to help in keeping records of transactions of elec
 
 |  Feature| Description | Release |
 |--|--|--|
-| [No. Series ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-suggestions) | This functionality requires the creation of a No. Series |
+| [No. Series ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-up-bank-accounts) | This functionality requires the creation of a No. Series |
 | [Payments suggestions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-suggestions) |  This functionality calls for vendor or employees open entries to make payment suggestions and import payment journal lines|  |
-| [Payment import and export files](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-suggestions) | It is set up to export payment journal lines through the file that is further imported throughout banking application; the same programming serves to import bank statement file in program and post payments and withdrawals |  |
+| [Payment import and export files](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-import-and-export-files) | It is set up to export payment journal lines through the file that is further imported throughout banking application; the same programming serves to import bank statement file in program and post payments and withdrawals |  |
 | [Sales & Receivables Setup ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales--receivables-setup) | The standard code for the reference credit formula will be defined there|
  
 ## 🔹 Fixed Assets Management
@@ -1252,7 +1252,7 @@ Next thing to fill in is the request page
 
 On the Sales & Receivables Setup page there is a field Def. Credit Ref. Formula Code. The field is adjusted and the formula is defined for further recognition. The field will be filled in on sales invoices and on posted sales invoices.
 
-![image.png](/.attachments/image-856fe800-a28f-430f-96ec-7c1dfdb5bb51.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-856fe800-a28f-430f-96ec-7c1dfdb5bb51.png)
 
 To create a code, choose select from full list.
 
@@ -1292,7 +1292,7 @@ After that enter in the search Electronic Payment menu. Action New will open a n
 
 It is necessary to set up bank accounts – posting groups, currency, account number, no. series, source codes. For each bank you can set up **General journal template**, defining type – Electronic payment, Bal. Account type – Bank account, No. series, and Source code.
 
-![image.png](/.attachments/image-42d60968-ee34-423e-9377-56c2cc02a7bf.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-42d60968-ee34-423e-9377-56c2cc02a7bf.png)
 
 You can set up _General journal batches_ for each bank: 
 - _Copy VAT setup to journal lines_ (whether the program calculates VAT for accounts and balancing accounts on the journal lines of the selected journal batch)
