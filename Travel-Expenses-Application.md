@@ -89,7 +89,7 @@ This functionality provides updating expenses on travel in real-time. Using this
 | Feature | Description  |
 |--|--|
 | [Travel Expense Setup](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-travel-expense-setup) | Here is described necessary setup of Travel Expense functionality |
-| [Travel Expenses Functionality](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/327/Travel-Expenses-Functionality) | Functionality that provides taking photo of bills, invoices using Business Central mobile application |
+| [Travel Expenses Functionality](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-travel-expenses-functionality) | Functionality that provides taking photo of bills, invoices using Business Central mobile application |
 | [Manage Travel Document Approval](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-manage-travel-document-approval) | Here is described the process of reviewing and approving submitted travel expenses |
 
 ## 🔹 Travel Order Documents
@@ -101,11 +101,11 @@ I the following topics will be described complete usage of travel orders in Busi
 
 | Feature | Description  |
 |--|--|
-| [Creation of Travel Orders](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/279/Creation-of-Travel-Orders) | Here is described creating of Travel Orders documents and calculating the daily allowances based on routes of the business trip |
-| [Posting Prepayments](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/280/Posting-Prepayments-for-Travel-Orders) | Functionality that provide to post prepayment for Travel Orders |
-| [Releasing, Posting and Reversing Travel Orders](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/285/Releasing-Posting-and-Reversing-Travel-Orders) | Here is described working with Travel Order Documents and how the status of a Travel Order can be changed |
-| [Tax Calculation of Travel Orders](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/287/Tax-Calculation-of-Travel-Orders) | If the region of business require wages above particular amount has to be taxed, this functionality provides that |
-| [Travel Order Reporting](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/289/Travel-Order-Reporting) | This functionality provides printing a Travel Order as Travel Order Calculation and Travel Order Form. |
+| [Creation of Travel Orders](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-creation-of-travel-orders) | Here is described creating of Travel Orders documents and calculating the daily allowances based on routes of the business trip |
+| [Posting Prepayments](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-posting-prepayments-for-travel-orders) | Functionality that provide to post prepayment for Travel Orders |
+| [Releasing, Posting and Reversing Travel Orders](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-releasing-posting-and-reversing-travel-orders) | Here is described working with Travel Order Documents and how the status of a Travel Order can be changed |
+| [Tax Calculation of Travel Orders](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-tax-calculation-of-travel-orders) | If the region of business require wages above particular amount has to be taxed, this functionality provides that |
+| [Travel Order Reporting](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-travel-order-reporting) | This functionality provides printing a Travel Order as Travel Order Calculation and Travel Order Form. |
 
 
 # 🔶 How to setup Travel Order Setup
@@ -355,17 +355,17 @@ With this option checked you can create an expense by entering any resource no. 
 If you choose to create a new expense card for your resource code, you will be asked to choose resource template in case you have any defined in **Travel Order Resource Templates**, otherwise the blank resource card will be open.
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9d6718d4-9c4c-4491-b888-2bc4cb38d594.png)
-# 2. Wage Calculation Functionality
-1. When rows with Relations are defined, the action can be initiated to calculate wages. On the Travel Order under the Functions click on the _Calculate Wage_ action.
+2. Wage Calculation Functionality
+1). When rows with Relations are defined, the action can be initiated to calculate wages. On the Travel Order under the Functions click on the _Calculate Wage_ action.
 
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-34f184fe-6527-4f0d-9c76-d72a44f1af33.png)
 
-2. The system will automatically calculate and add a row to tab Lines for each pre-defined Relation.
+2). The system will automatically calculate and add a row to tab Lines for each pre-defined Relation.
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3f0c2e6d-8667-4070-a21a-1103e901c8f5.png)
 
-3. And only after wages has been calculated, the costs should be entered in the Travel Order Lines.
+3). And only after wages has been calculated, the costs should be entered in the Travel Order Lines.
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9e42f5d4-26e8-43e2-a4d1-1642a71e8962.png)
 
@@ -378,7 +378,7 @@ At the Travel Order Setup card can be found _Apply Different Posting Group_ and 
 Set _Default Prepayment Posting Group_ to desired posting group you want to use when posting a Prepayment. This field is useful if you need the group for posting to be different for posting prepayment for traveling employees. Remember, this field will affect prepayments for **_Traveling Employees_** only.
 Set _Apply Different Posting Groups_ field to _true_, so to be able to apply prepayment along with posting of Travel Order.
 
-![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-766059e2-dadb-4ec4-a2b1-69db61f23f38.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-766059e2-dadb-4ec4-a2b1-69db61f23f38.png)
 
 
 
@@ -389,7 +389,7 @@ There are two ways of posting prepayment for Travel Orders: posting through elec
 
 Search for the term _General Journal_ at the search bar. When you choose a batch and template for the journal, the fields should be entered for the particular travelling employee. When _Account Type_ is set to Vendor, you will be able to see _Travelling Employee_ from the list at _Account No._ field. Then, it is necessary to select the filed _Prepayment_ to _true_. After selected the right Vendor as Travelling Employee and selected _Prepayment_ field to _true_, the system will transfer _Posting Group_ from _Default Prepayment Posting Group_ field on Travel Order Setup.
 
-![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-641105fb-5c4b-446c-ad23-d591924b40ed.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-641105fb-5c4b-446c-ad23-d591924b40ed.png)
 
 When all is set, post the journal.
 
@@ -397,16 +397,16 @@ When all is set, post the journal.
 
 While creating a Travel Order, there is also a possibility to post prepayment for that particular Travel Order right away. Under _Actions_ on Home tab click on the _Post Prepayment for Travel Order_.
 
-![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-591df6eb-3d68-4303-b7d3-a6914b800cb0.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-591df6eb-3d68-4303-b7d3-a6914b800cb0.png)
 
 The request page will be presented with fields to enter for prepayment. For this prepayment Vendor number (Travelling employee number) and Document Number are taken from the current Travel Order document. _Balance Account Type_ is set to _Bank Account_.
 
-![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d8cc35ed-7f06-4287-89db-ca541f33193a.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d8cc35ed-7f06-4287-89db-ca541f33193a.png)
 
 
 After filling in all necessary fields for your prepayment, by clicking on _OK_ the journal line is posted. The _Approved Amount_ is updated on the Travel Order Header with posted amount as well as _Currency Code of Approved Amount_. The posted prepayment will be automatically marked for applying with Travel Order Document Number as well. After this action no further action is needed to apply current Travel Order with the prepayment. So with posting of the Travel Order, these two amounts will be applied.
 
-![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c50290f0-7fe8-474f-8fc9-0dac5b97f674.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c50290f0-7fe8-474f-8fc9-0dac5b97f674.png)
 
 
  _Applying Prepayment_
@@ -415,7 +415,7 @@ Like it is said above, the prepayments posted from Travel Orders will be marked 
 
 If the employee already received some amount in advance , to enter type and number of the closing document on the _Actions_ tab click on _Functions_ and then _Apply Entries..._ button. 
 
-![image.png]((https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1b1ded22-acc8-49f2-9107-9469e49432d3.png)
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1b1ded22-acc8-49f2-9107-9469e49432d3.png)
 
 Then the page will open where the desired payment can be marked with the document number. It is necessary to position on the row with the right payment and then click on function _Set Applies-to ID_ for assigning Travel Order Number as _Applies-to ID_.
 
