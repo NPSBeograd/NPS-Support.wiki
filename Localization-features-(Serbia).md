@@ -1091,7 +1091,7 @@ If we select this new Purchase document subtype code, in Purchase credit memo Ge
 In our example, there is a new sales document subtype for items in use to test new machine. 
 
 |  **Code**| **Description** | **Doc.type** |**Gen.buss.post.gr.**  |  **VAT buss.post.gr.**| **Payment method code**| **Post.no.series** |
-|--|--|--|--|--|--|--|--|
+|--|--|--|--|--|--|--|
 | POTZTPM | Items expenditure for new machines testing | Invoice | POTZTPM | PRESKPDVV | POZTPM| PFKRAS|
 
 Defined sales account for this combination is set to be 62106 (_Revenues from activating products to test the operation of a new machine_). 
