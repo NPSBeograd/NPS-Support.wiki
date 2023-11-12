@@ -39,8 +39,8 @@ New Vendors can be created in two ways:
 - [Directly from the Vendor table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors) 
 
 New Customers can be created in two ways: 
-- [From the Contact table.](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/154/Creating-a-Customer-from-a-Contact-card) 
-- [Directly from the Customers table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-customer-from-a-contact-card) 
+- [From the Contact table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-customer-from-a-contact-card) 
+- [Directly from the Customers table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-customers) 
 
 When entering a contact, it is possible to enter additional information, e.g. economic sector of business, type of business relationship, mail groups, addresses. If the Customer/Vendor is created from the contact card, all data that already exists on the contact will be transferred to the Customer/Vendor card, and vice versa, if the contact is created from the Customer/Vendor card, all data that exists on the Customer/Vendor will be transferred to the contact. 
 
