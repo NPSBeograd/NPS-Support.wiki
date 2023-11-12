@@ -76,8 +76,8 @@ In the following topics will be explained the rest of important settings for Tra
 
 |  Feature | Description |
 |--|--|
-| [Travel Order Resources](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/282/Travel-Order-Resources) | Creating and setting of resources used in Travel Order as Relation, Wage and Cost |
-| [Traveling Employee (Vendor)](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/283/Traveling-Employee) | Here is described creation of an employee sent on a business trip, which was done by using _Vendors_ |
+| [Travel Order Resources](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-travel-order-resources) | Creating and setting of resources used in Travel Order as Relation, Wage and Cost |
+| [Traveling Employee (Vendor)](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-traveling-employee) | Here is described creation of an employee sent on a business trip, which was done by using _Vendors_ |
 
 
 ## 🔹 Travel Expenses
@@ -88,9 +88,9 @@ This functionality provides updating expenses on travel in real-time. Using this
 
 | Feature | Description  |
 |--|--|
-| [Travel Expense Setup](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/326/Travel-Expense-Setup) | Here is described necessary setup of Travel Expense functionality |
+| [Travel Expense Setup](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-travel-expense-setup) | Here is described necessary setup of Travel Expense functionality |
 | [Travel Expenses Functionality](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/327/Travel-Expenses-Functionality) | Functionality that provides taking photo of bills, invoices using Business Central mobile application |
-| [Manage Travel Document Approval](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/329/Manage-Travel-Document-Approval) | Here is described the process of reviewing and approving submitted travel expenses |
+| [Manage Travel Document Approval](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application#-manage-travel-document-approval) | Here is described the process of reviewing and approving submitted travel expenses |
 
 ## 🔹 Travel Order Documents
 
@@ -261,7 +261,7 @@ Traveling employee to be able to see and update the travel document (order) on t
 
 
 
-## 🔹 Travel Expense Setup
+## 🔹 Travel Expenses Functionality
 
 
 
