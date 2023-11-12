@@ -584,7 +584,7 @@ Also, it provides possibility to reclassify items, regarding changing items dime
 
 |  **Feature**|  **Description**|  **Release**|
 |--|--|--|
-| [Physical inventory posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-posting-1) | Physical inventories calculation and comparison to items on hand, posting of surpluses or shortages |  |
+| [Physical inventory posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-posting-2) | Physical inventories calculation and comparison to items on hand, posting of surpluses or shortages |  |
 | [Item reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-items-reclassification-journals) | Items reclassification, change of dimensions, tracking codes, variants or location codes |  |
 |[Physical inventory orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-order)|Inventories can be counted multiple times for one order/location, for example when item groups need to be assigned to different employees.||
 
