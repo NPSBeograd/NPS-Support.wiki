@@ -681,6 +681,16 @@ For your VAT calculation to be easier to work with, you should define VAT Identi
 | [ Postponed VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-postponed-vat)| VAT amount is to be suspended as it is not possible to settle it at a given time. .||
 | [Reverse Charge VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-charge-vat) | It is calculated on some services from abroad. | |
 
+##  🔹 Yea-End Process
+
+
+All No. Series that we have created and that we use for easier tracking of all business changes and processes should be reopened for the next year.
+
+
+
+|  **Feature**|  **Description**|  Release |
+|--|--|--|
+| [Create No. Series Line](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-no-series-line)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
 # 🔶  Contact Customer Vendor same No
 
 ##  🔹 Create Contacts from Customers
