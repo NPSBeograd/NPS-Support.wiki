@@ -72,8 +72,6 @@ under. Set _Travel Order Nos._, _Travel Order Resource Nos._ and _Travel Order S
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-21ea873c-1a9f-4832-934d-3098a7dfc3a6.png)
 
-## 🔹 Travel Expenses
-
 In the following topics will be explained the rest of important settings for Travel Orders:
 
 |  Feature | Description |
@@ -81,6 +79,8 @@ In the following topics will be explained the rest of important settings for Tra
 | [Travel Order Resources](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/282/Travel-Order-Resources) | Creating and setting of resources used in Travel Order as Relation, Wage and Cost |
 | [Traveling Employee (Vendor)](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/283/Traveling-Employee) | Here is described creation of an employee sent on a business trip, which was done by using _Vendors_ |
 
+
+## 🔹 Travel Expenses
 
 This functionality provides updating expenses on travel in real-time. Using this extended functionality allows users taking pictures of bills incurred during the business trip. Instead of storing them in physical form, now you can attach them to the travel order they referring to. I the following topics will be described complete usage of travel orders in Business Central.
 
