@@ -3,17 +3,7 @@
 Due to the lack of functionality in the Base Code for this particular area, we developed the Travel Orders application. It covers functionalities that are useful when comes to travel order evidence of your employees.
 
 
-| Feature | Description | Release |
-|--|--|--|
-| [How to import Travel Expenses package](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/366/Package-import) | The package import will furnish you with the required data for continued operations | 20 | 
-| [How to setup Travel Order Setup](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/278/Travel-Order-Setup) | Description of basic steps to follow for completion of functionality setup  | 20 | 
-| [Travel Order Documents](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/281/Travel-Order-Documents) | Here is described creation of a travel order, tax calculation and posting | 20 | 
-| [Travel Expenses](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/324/Travel-Expenses) | Here is described creation of a travel order, tax calculation and posting | 20 | 
-
-
-https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/366/Package-import
-
-# 🔶  How to import Travel Expenses package
+## 🔹  How to import Travel Expenses package
 
 To become acquainted with our Travel Expenses Application, you have to perform a package import. This will allow you to receive specific data based on the package you choose to import. Further details are elaborated in the subsequent text.
 
@@ -72,7 +62,7 @@ If your role in Business Central is set to Accountant or Human Resources, after 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3e4df1d4-5d29-416b-a7dd-570402b2ebd2.png)
 
 
-# 🔶 How to setup Travel Order Setup
+## 🔹 How to setup Travel Order Setup
 
  Setting Numeric series
 
@@ -82,7 +72,7 @@ under. Set _Travel Order Nos._, _Travel Order Resource Nos._ and _Travel Order S
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-21ea873c-1a9f-4832-934d-3098a7dfc3a6.png)
 
-# 🔶 Travel Expenses
+## 🔹 Travel Expenses
 
 In the following topics will be explained the rest of important settings for Travel Orders:
 
@@ -102,7 +92,7 @@ This functionality provides updating expenses on travel in real-time. Using this
 | [Travel Expenses Functionality](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/327/Travel-Expenses-Functionality) | Functionality that provides taking photo of bills, invoices using Business Central mobile application |
 | [Manage Travel Document Approval](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/329/Manage-Travel-Document-Approval) | Here is described the process of reviewing and approving submitted travel expenses |
 
-# 🔶 Travel Order Documents
+## 🔹 Travel Order Documents
 
 Travel order functionality enables us to create travel orders before going on a trip, enter any costs and daily allowances, post, calculated the tax amounts and print of Travel Orders.
 I the following topics will be described complete usage of travel orders in Business Central.
