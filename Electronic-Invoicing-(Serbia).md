@@ -1,4 +1,4 @@
-# Settings
+# 🔶 Settings
 
  ****1.** Obtaining of API key**
 
@@ -147,7 +147,7 @@ All customers who have a KJS Type defined on their card will be sent to the Cent
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-76bf5d7a-b512-468f-a3f8-43a5da3b08aa.png)
 
 
-# Work with documents
+# 🔶 Work with documents
 
 ##  🔹 Purchase
   **1. Get Purchase Invoice**
@@ -279,7 +279,7 @@ After filling in the header and rows, the memo can be posted further and then se
 
 In order to successfully create a credit memo, it is necessary that the account we want to reverse is in the accepted status accepted by our customer. When the account has the status approved, then it is possible to make a correction, i.e. reduction or desk account.
 
-# Other functions
+# 🔶 Other functions
 
  ****1.Send** Sales Invoices**
 
