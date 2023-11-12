@@ -183,10 +183,116 @@ The rest of the fields on resource card should be filled in the same way as expl
 
 
 
+## 🔹 Traveling Employee
+
+For the best Travel Order functionality all employees sent on a business trip should be created as Vendors. One step separates creation of employee for Travel Order from standard Vendor creation.
+
+ 1. Setting up Vendor Posting Group
+
+Type _Travel Order Setup_ keyword in the search bar. The following picture represents the card page that will be open after the search. In order to differentiate traveling employee from real Vendor _Vendor Posting Group_ should be entered, the same Vendor Posting Group must be set on a Vendor card as well (like e.g. in the following pictures).
 
 
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4cbfaea5-3edc-45a7-928a-cde99dda6fa5.png)
 
 
+Search for _Vendors_ term at the search bar. After the Vendor list is open, by clicking at the function _New_ on the top bar, the traveling employee information can be entered. Field _Vendor Posting Group_ at the Invoicing tab has to have the same value as the field at _Travel Order Setup_ page, like in the previous picture. Fill in the rest of _Posting Details_ that are needed. _Gen. Bus. Posting Group_ and _VAT Bus. Posting Group_ will be transferred to the Travel Order when you choose an employee.
 
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-567d5642-a038-4d05-84ec-761074de4043.png)
+
+
+# 🔶 Travel Expenses
+
+
+## 🔹 Manage Travel Document Approval
+
+The travel employee can update the travel order opened for that trip and for that particular user. After submitting the travel expenses on the trip by employee who is travelling, the responsible person has to check and then approve them. The process of approving can be tracked trough the Status field on header of the travel document.
+
+When an expense is updated, the document will change status to the _Pending Approval_. This status does not allow posting of the document nor editing it (except continue submitting travel expenses trough form by travel employee).
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-dd987036-f72e-47a2-b9ae-e6f7d31956cf.png)
+
+The row is created with the information provided in the form. Likewise, the photo of the travel expense bill will be uploaded trough standard Microsoft _Incoming Document_ module. The number and access to the Incoming Document is in the _Incoming Document Entry No._ filed on Travel Order Lines.
+To approve the whole Travel Order, the standard approval of each Incoming Document connected to the rows is needed. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-24e9e3c4-1c39-4403-a916-1c4c2815852f.png)
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1a5ca83b-b07b-4610-aa7b-f4cbd874a4d5.png)
+
+On approving of the document, the status will change to Released. Now the posting of the document is possible.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5f7407ae-1fe1-48ad-8f6e-2fe42ca1cf16.png)
+
+
+ Working with Incoming Documents on the Travel Order
+
+By positioning on the row you can find under the Incoming Document action group several actions. 
+
+The _Remove_ action will be enabled if an incoming document is attached to the current row. By choosing this action attached Incoming Document is possible to disconnect from the row. 
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2e63624c-3f75-4744-8691-1e4413dfbeb2.png)
+
+_Create from file_ and _Select_ could be used instead of Travel Expense mobile functionality. If you already have a bill or invoice in electronic form on your computer locally or imported in Business Central as incoming document, it can be attached to the row directly.
+
+_Select_ will open dialog for selecting incoming document from list and _Create from file_ will import the file from local machine to Business Central and then attach it to the row.
+
+On the header of the document under _Incoming Document_ action group there is the action _View_. Run this action and all incoming documents attached to rows will be listed.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c27d7fef-54be-46c5-b522-7c7ebbdf5bb6.png)
 
  
+## 🔹 Travel Expense Setup
+
+
+
+The prerequisites for using the functionality are:
+- the travel employee should be able to use Business Central mobile application (to have an assigned permission set, at least _Team member_)
+- assigned **_NPSTRO Travel Member_** permission set
+
+_Note: The permission set _NPSTRO Travel Order_ gives full access to the rest of the Travel Order functionality (except Travel Expense mobile submitting)._
+
+To assign the necessary permission set search for _Users_. By choosing the user you want to have an access the User card will be open. Under tab _User Permission Sets_ you can assign _**NPSTRO Team Member**_ as showed with the following example.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-62dc4052-3c5e-45c6-bc43-6e5614cd3ef8.png)
+
+Traveling employee to be able to see and update the travel document (order) on the Business Central mobile application, the document should be released and on header should be set for which specific user the document is opened for.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ab5d6620-20c1-4356-a7e7-f192ea6d0fe6.png)
+
+
+
+
+## 🔹 Travel Expense Setup
+
+
+
+After the necessary setup, the employee's travel orders will be visible on the role center.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-17f73328-b11d-4060-aab6-564e57d97570.png)
+
+To preview the travel order click on the cue that represents the number of documents that are open and released for the user.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a70d5660-a1fb-458f-8bf4-59fda9a5d510.png)
+
+To submit travel expense as a photo of a invoice click on the cue _Create Travel Expense from Camera_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f4098a2f-3cd5-4cd1-abb7-cf67a27cf68c.png)
+
+After taking photo of a bill using your device camera and click on OK button, the form for entering expense details will be open. If there is more then one travel order released for that user, in that case before form is presented the system will ask for which particular travel order travel expense is being created.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8bff0190-48b7-428f-9505-8c1712d3a4c8.png)
+
+- **No.** - this field specifies the travel expense code. If the traveling employee know the exact code of the expense being submitted it can be selected from the list or if the expense code is unknow omit this field.
+- **Travel Expense Description** - this field will be updated if you choose travel expense no. Otherwise this filed should be filled with the description of the expense, so the reviewer will easier define travel expense no.
+- **Currency Code** - if the bill amount is expressed in currency other then local currency, by selecting this filed the user will be able to choose from the currency list.
+- **Paid by Company** - the user enters amount that is paid by company (business card). The purpose of the field is to have right and precise information about occurred costs. Amount entered here will not be paid back to the employee, because the company has already paid with its own funds.
+- **Paid by Employee** - here you should enter the amount that is paid by employee and that needs to be paid back to him after the business trip. _Paid by Company_ and _Paid by Employee_ can be filled in the same time. 
+- **Comment** - this field is for additional information that the employee would want to enter. After submitting the form this comment can be found in the _Related information_ , under _Comments_ action in the travel order subform for particular row that is being created.
+
+After you enter and check all information, you click on the check mark. By clicking this for each amount that is entered the row will be created. If you filled _Paid by Employee_ amount then the row in the travel order will be created with the field _Paid by Employee_ set to _true_. If you provide information in the field _Paid by Company_, then the row in the document will be created with the field _Paid by Employee_ set to _false_. If you provide information in both fields on the travel expense form, two rows should be created in the document. The rows will have the same info in No., Description, Currency Code and Comment fields, but the field Amount and Paid by Employee will have different values.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0280325c-6086-4652-b1bb-3374861acaae.png)
+
+
+
+
+
