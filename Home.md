@@ -8,9 +8,9 @@ On top of Base Code partners we have delivered multiple extensions. Help for the
 | Application | Help Link |
 |--|--|
 |Business Central  | [Link](https://docs.microsoft.com/en-us/dynamics365/business-central/) |
-|Serbian Language (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/70/Help-for-Serbian-language-(Serbian)) |
-|Localization features (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/72/Help-for-Serbian-Localization) |
-|Electronic Invoicing (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/331/Help-for-Electronic-Invoicing-(Serbia)) |
-|HR & Payroll  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/164/Help-for-HR-and-Payroll-(Serbia)) |
-|Travel Expenses  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/230/Help-for-Travel-Orders-Application) |
-|Advanced Manufacturing Cost Calculation  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/231/Help-for-Advanced-Manufacturing-Cost-Calculation) |
+|Serbian Language (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Serbian-language-(Serbian)) |
+|Localization features (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)) |
+|Electronic Invoicing (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)) |
+|HR & Payroll  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)) |
+|Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application) |
+|Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Advanced-Manufacturing-Cost-Calculation) |
