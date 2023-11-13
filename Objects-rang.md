@@ -67,9 +67,9 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| RIP       | Retail Inventory Postong                | 49021601 | 49021649 |
+| RIP       | Retail Inventory Posting                | 49021601 | 49021649 |
 
-- **NPS rang objekata za RIP**: 49021650 - 49021699
+- **NPS rang objekata za POS**: 49021650 - 49021699
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
