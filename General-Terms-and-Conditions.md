@@ -10,12 +10,12 @@ On top of Base Code, we have delivered multiple extensions.
 | Application | General Terms and Conditions Link |
 |--|--|
 |Business Central  | [Link](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/terms/legal-onpremises) |
-|Serbian Language (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/176/Serbian-language-(Serbia)-General-Terms-and-Conditions) |
-|Localization features (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/175/Localization-features-(Serbia)-General-Terms-and-Conditions) |
-|HRM and Payroll (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/174/HRM-and-Payroll-(Serbia)-General-Terms-and-Conditions) |
-|Advanced Manufacturing Cost Calculation  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/267/Advanced-Manufacturing-Cost-Calculation-General-Terms-and-Conditions) |
-|Travel Expenses  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/291/Travel-Expenses-General-Terms-and-Conditions) |
-|Electronic Invoices (Serbia)  | [Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/330/Electronic-Invoicing-(Serbia)) |
+|Serbian Language (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-serbian-language-serbia-general-terms-and-conditions) |
+|Localization features (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-localization-features-serbia) |
+|HRM and Payroll (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-hrm-and-payroll-serbia) |
+|Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-advanced-manufacturing-cost-calculation) |
+|Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-travel-expenses) |
+|Electronic Invoices (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-electronic-invoices-serbia) |
 
 # 🔶 Serbian Language (Serbia) General Terms and Conditions
 
