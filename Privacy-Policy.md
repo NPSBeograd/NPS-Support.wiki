@@ -42,7 +42,8 @@ NPS d.o.o. may share personal information to complete any transaction or fulfill
 - to comply with laws in the countries where we operate,
 - to respond to requests and processes according to laws,
 - anonymized data with social media, advertising and analytics partners.
-## What are your rights
+** What are your rights**
+
 You may access and control your personal data that NPS d.o.o. has obtained by contacting as described below. You may:
 
 - request access to, erasure of, and updated to your personal data,
