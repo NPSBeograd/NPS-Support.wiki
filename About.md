@@ -38,7 +38,7 @@ In the first place, our goal is to achieve a high quality of functionalities. Pl
 
 **[Support Link](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Link)**
 
-Check how to create a [ New Issue ](https://github.com/NPSBeograd/BusinessCentralLocalization/issues/new) or check all reported  [ Issues ](https://github.com/NPSBeograd/BusinessCentralLocalization/issues)  regarding Localization features.
+Check how to create a [ New Issue ](https://github.com/NPSBeograd/NPS-Support/issues/new/choose) or check all reported  [ Issues ](https://github.com/orgs/NPSBeograd/projects/19)  regarding Localization features.
 
 **[Support product Life Cycle](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Product-Life-Cycle)**
 
