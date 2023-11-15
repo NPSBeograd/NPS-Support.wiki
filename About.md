@@ -17,9 +17,7 @@ This product is fully compliant with local laws and regulations for Serbia and i
 - Download Invoice records on the CIR portal
 - As a budget user, the functionality of downloading invoices from the CIR portal.
 
-**[Contact](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/57/Contact)**
-
-You can find our contact information on this page.
+You can find our contact information in the footer.
 
 
 **[General Terms and Conditions](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/58/General-Terms-and-Conditions)**
