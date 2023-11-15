@@ -32,14 +32,14 @@ Please read Privacy Policy .
 
 Registration notes.
 
-**[Roadmap](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/62/Roadmap)**
+**[Roadmap](https://github.com/NPSBeograd/NPS-Support/wiki/Roadmap)**
 
 In the first place, our goal is to achieve a high quality of functionalities. Please check out the product Roadmap.
 
-**[Support Link](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/63/Support-Link)**
+**[Support Link](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Link)**
 
 Check how to create a [ New Issue ](https://github.com/NPSBeograd/BusinessCentralLocalization/issues/new) or check all reported  [ Issues ](https://github.com/NPSBeograd/BusinessCentralLocalization/issues)  regarding Localization features.
 
-**[Support product Life Cycle](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/64/Support-Product-Life-Cycle)**
+**[Support product Life Cycle](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Product-Life-Cycle)**
 
 Check our timetable that NPS has to offer in Support Product Life cycle. Our goal is to maintain regulatory features up to date.
