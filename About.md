@@ -24,7 +24,7 @@ You can find our contact information in the footer.
 
 Please read General Terms and Conditions. By downloading and installing an app you agree to terms and conditions that are set in General Terms and Conditions.
 
-**[Privacy Policy](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home/59/Privacy-Policy)**
+**[Privacy Policy](https://github.com/NPSBeograd/NPS-Support/wiki/Privacy-Policy)**
 
 Please read Privacy Policy .
 
