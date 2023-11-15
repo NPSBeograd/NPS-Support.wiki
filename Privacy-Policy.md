@@ -1,6 +1,4 @@
-** NPS d.o.o. Privacy Statement**
 
-[Updated 3.07.2020]
  **Introduction**
 
 NPS d.o.o. (We, Us) is intending to respect and protect your privacy. This privacy statement describes how NPS d.o.o. collects, uses, protects and shares personal information of users.
