@@ -13,7 +13,7 @@ NPS d.o.o. collects data that is needed to operate the cooperation with you. We 
 - Information third parties provide. NPS d.o.o. may get information from other parties and sources about you and your company.
 - Information collected automatically. NPS d.o.o. is using automatic information logging about you and your computer, when our Websites are being accessed.
 - Information logged using "Cookies". NPS d.o.o. sites uses "cookies" - small text files that are placed on your computer. In general, cookies are used to retain user preferences and provide anonymous tracking data to third party applications "Cookies" will make your browsing experience better.
-** How We Use Personal Data**
+**How We Use Personal Data**
 
 NPS d.o.o. uses personal information for following reasons:
 
@@ -25,7 +25,7 @@ NPS d.o.o. uses personal information for following reasons:
 - to inform you about special offers, other products, seminars and other events
 - to determine, which products, articles, solution descriptions provided by NPS d.o.o. attract Customer interest, so that We could tailor our products, articles, solution descriptions based on tendencies of particular industry,
 - to operate, maintain, and improve our sites, products, and services.
-** How We Protect Your Data**
+**How We Protect Your Data**
 
 NPS d.o.o. respects the individual's rights to privacy and makes all reasonable efforts to ensure the security and confidentiality of personal data and other information.
 
@@ -34,6 +34,7 @@ All data in electronic format (emails, documents, uploaded batches of data, etc.
 Non-disclosure agreements with our employees and contractors ensure safe record keeping.
 
 **Sharing Personal Data**
+
 NPS d.o.o. may share personal information to complete any transaction or fulfill any commitment related to our products and/ or services you have requested from us. We share information:
 
 - with your consent to third parties,
@@ -42,7 +43,7 @@ NPS d.o.o. may share personal information to complete any transaction or fulfill
 - to comply with laws in the countries where we operate,
 - to respond to requests and processes according to laws,
 - anonymized data with social media, advertising and analytics partners.
-** What are your rights**
+**What are your rights**
 
 You may access and control your personal data that NPS d.o.o. has obtained by contacting as described below. You may:
 
@@ -52,7 +53,7 @@ You may access and control your personal data that NPS d.o.o. has obtained by co
 - where NPS d.o.o. performs a task in the public interest or pursues legitimate interests or those of a third party.
 Replies to any questions or issues raised by You are to be provided within time of ordinary business processing.
 
-** Privacy Statement Changes**
+**Privacy Statement Changes**
 NPS d.o.o. reserves the rights to change the regulations of this privacy policy at any time. We will provide you with the date when the privacy statement has been revised.
 
 
