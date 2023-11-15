@@ -6,6 +6,7 @@ NPS d.o.o. (We, Us) is intending to respect and protect your privacy. This priva
 This privacy statement shall be subject to, governed by and construed in accordance with laws and Regulations of Republic of Serbia and the EU General Data Protection Regulation (“GDPR”).
 
 **Data We Collect**
+
 NPS d.o.o. collects data that is needed to operate the cooperation with you. We collect information in several ways:
 
 - Information You give us. Personal identifiers such as First name, Last name, company, country; Contact details such as e-mail, Phone number and other information required for business between You and NPS d.o.o..
