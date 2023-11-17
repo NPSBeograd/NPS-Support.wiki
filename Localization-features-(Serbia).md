@@ -299,14 +299,12 @@ Before posting any Item Ledger Entries there should be a setup which defines how
 1.	Open Inventory Setup.
 2.	Set field Prevent Negative Inventory on General Tab to enable standard functionality to prevent negative inventory. 
 
-
  Item Card 
 1.	Open Item Card.
 2.	Choose Prevent Negative Inventory on Inventory Tab from options:
 -	Default (Yes): option is used if you want always to prevent negative posting on the Item.
 -	Yes: option is used if you want always to prevent negative posting on the Item.
 -	No: option is used if you don't want to prevent negative posting on the Item.
-
 
  Post Sales Order
 
@@ -359,11 +357,9 @@ Before Compensation proposal is created, you can find Vendors and Customers that
 2.	Select No. of contact from Filter-Contact list, if you want overview balances for one or a few partners. 
 3.	You can Filter totals by Date filter, Salesperson filter, Sales cycle filter etc.
 
-
 |**No**.| **Name** |**Cust.balance**  |**Vend.balance**  |**Difference**  | **Possible compensation amount** |
 |--|--|--|--|--|--|
 |  C0050| Dynamic trade doo | 12000 | 22000 | -10000 | 12000 |
-
 
  **How to create _Compensation proposal_:**
 
@@ -380,6 +376,80 @@ If your business partner confirms, the final step is to post compensation journa
 
 New Customer/Vendor entries will occur after Payment journal is posted. As a result, original invoices are applied, having payables and receivables settled.
 
+## 🔹 VAT - VAT Management
+
+VAT is a general consumption tax that is calculated and paid. The Vat in RS is 10% (general percentage) and 20% (special percentage). VAT is calculated for all taxpayers. It is calculated once in a month or once every three months. When VAT will be calculated depends on which category you are. After you finish the VAT calculation, you need to send it to the tax administration. The tax administration controls your VAT, because you will send it.
+
+What is VAT in Business Central and how can we calculate it easily and precisely? It is the right time to find out.
+
+For your VAT calculation to be easier to work with, you should define VAT Identifiers. The VAT Identifiers will be set on VAT Posting Setup. Documents entered and documents created in Business Central will have appropriate VAT identifiers. The VAT Identifiers will help you to define the VAT Book. All VAT books together are a VAT calculation.
+
+| **Feature**| **Description**| **Release**| 
+|--|--|--|
+| [VAT book groups](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-book-groups) | Define the lines of a VAT reporting form| |
+| [VAT identifiers](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-identifiers) | Describes the posting of VAT Identifier when posting VAT entries for a certain combination of   Posting Group | |
+| [ Postponed VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-postponed-vat)| VAT amount is to be suspended as it is not possible to settle it at a given time. .||
+| [Reverse Charge VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-charge-vat) | It is calculated on some services from abroad. | |
+
+## 🔹 RVE - Reverse
+
+With this functionality, companies can use specific document called _Reverse order_, to assign any item to employees, customers or vendors. 
+
+It goes with an option for print out shipments and receipts of reverse transfers and also with possibility to check reverse assignment review showing active reverse orders for certain period.
+
+**In this section:**
+|Feature  | Description | Release |
+|--|--|--|
+| [Reverse orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-orders) |  Offers possibility for posting and efficient tracking items assigned to either employees, customers or vendors|  |
+|  [Inventory reverse preview](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-inventory-reverse-preview)| It is a report that provides valuable information on when/to whom are items given for use |  |
+
+## 🔹 MNM - Minor assets management
+
+## 🔹 DPS - Double Posting
+
+This functionality is developed for posting transactions of class 9 – calculation of manufacturing cost of goods sold. 
+
+It is possible to enter these changes through Double posting settings on Account card using two different ways: 
+
+- [ ] Direct double posting on account
+- [ ] Double posting through dimension group values 
+
+**In this section:**
+
+| Feature | Description |  Release|
+|--|--|--|
+| [Direct double posting on account](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-direct-double-posting-on-account) |  This setting is used in case we want to directly post and create two additional class 9 entries, with each transaction posting, for the accounts pre-defined to have this ability|  |
+|  [Double posting through dimension group values](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-double-posting-through-dimension-group-values)| Functionality used if needed to set and post double-posting transactions through group dimension values |  |
+
+## 🔹 AXR - Advanced Exchange Rates
+
+Within this functionality, users are allowed to select a separate account for each posting group of customers/vendors, on which the realized and unrealized exchange rate differences will be posted. The need for this functionality arose from the accounting regulations which require that exchange rate differences from relations with Parent, Dependant and related legal entities be recorded in different accounts (about to accounts set in currencies). 
+
+An additional advantage that the processing includes is that the general ledger items resulting from the processing of exchange rate differences are recorded by the number of sources (number of customers/vendors). 
+
+Before working with this functionality, it is necessary to enter the NBS exchange rate on the day when the processing is done:
+1. In quick search find Currencies
+2. Select the currency for which you want to enter the exchange rate
+3. Choose Process->Exch. Rates and enter the currency
+
+ Adjust Exchange Rates Setup
+
+1.	In a quick search, type Adjust Exchange Rates Setup
+3.    Choose New to add a new line
+2.	Enter posting groups, currency and corresponding accounts of realized / unrealized, gains/losses exchange rate differences
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0c0b7a11-252b-4066-ab9a-20c0f2787e1f.png)
+
+
+Lines on this list can be edited or deleted with the appropriate actions.
+Based on these settings when processing exchange rate, these combinations will be posted to the corresponding accounts.
+
+After these settings, the Adjust Exchange Rates functionality can be started:
+
+1. In a quick search, type Adjust Exchange Rates
+2. Enter Starting/Ending Date for which exchange rate differences are to be calculated.
+3. Enter other related data 
+4. Click OK to start the calculation and posting 
 
 ## 🔹 Item Charge Assignment 
 
@@ -440,35 +510,7 @@ Setup is done in table Reclass items to FA setup. It`s required to set No. serie
 
 
 
-## 🔹 Advanced Exchange Rates
 
-Within this functionality, users are allowed to select a separate account for each posting group of customers/vendors, on which the realized and unrealized exchange rate differences will be posted. The need for this functionality arose from the accounting regulations which require that exchange rate differences from relations with Parent, Dependant and related legal entities be recorded in different accounts (about to accounts set in currencies). 
-
-An additional advantage that the processing includes is that the general ledger items resulting from the processing of exchange rate differences are recorded by the number of sources (number of customers/vendors). 
-
-Before working with this functionality, it is necessary to enter the NBS exchange rate on the day when the processing is done:
-1. In quick search find Currencies
-2. Select the currency for which you want to enter the exchange rate
-3. Choose Process->Exch. Rates and enter the currency
-
- Adjust Exchange Rates Setup
-
-1.	In a quick search, type Adjust Exchange Rates Setup
-3.    Choose New to add a new line
-2.	Enter posting groups, currency and corresponding accounts of realized / unrealized, gains/losses exchange rate differences
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0c0b7a11-252b-4066-ab9a-20c0f2787e1f.png)
-
-
-Lines on this list can be edited or deleted with the appropriate actions.
-Based on these settings when processing exchange rate, these combinations will be posted to the corresponding accounts.
-
-After these settings, the Adjust Exchange Rates functionality can be started:
-
-1. In a quick search, type Adjust Exchange Rates
-2. Enter Starting/Ending Date for which exchange rate differences are to be calculated.
-3. Enter other related data 
-4. Click OK to start the calculation and posting 
 
 ## 🔹 Contact Customer Vendor same No
 
@@ -517,32 +559,6 @@ Cash Desk operations include taking, keeping and issuing cash. Transactions cash
 |[Correction Select Lines and Reverse](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-correction-select-lines-and-reverse)| It is the process of correction select lines or cash order reverse |
 |[Closed and Post Cash Report](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-closed-and-post-cash-report)| It is the process closed and posting cash report  |
 
-## 🔹 Reverse
-
-With this functionality, companies can use specific document called _Reverse order_, to assign any item to employees, customers or vendors. 
-
-It goes with an option for print out shipments and receipts of reverse transfers and also with possibility to check reverse assignment review showing active reverse orders for certain period.
-
-**In this section:**
-|Feature  | Description | Release |
-|--|--|--|
-| [Reverse orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-orders) |  Offers possibility for posting and efficient tracking items assigned to either employees, customers or vendors|  |
-|  [Inventory reverse preview](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-inventory-reverse-preview)| It is a report that provides valuable information on when/to whom are items given for use |  |
-
-## 🔹 VAT-Management
-
-VAT is a general consumption tax that is calculated and paid. The Vat in RS is 10% (general percentage) and 20% (special percentage). VAT is calculated for all taxpayers. It is calculated once in a month or once every three months. When VAT will be calculated depends on which category you are. After you finish the VAT calculation, you need to send it to the tax administration. The tax administration controls your VAT, because you will send it.
-
-What is VAT in Business Central and how can we calculate it easily and precisely? It is the right time to find out.
-
-For your VAT calculation to be easier to work with, you should define VAT Identifiers. The VAT Identifiers will be set on VAT Posting Setup. Documents entered and documents created in Business Central will have appropriate VAT identifiers. The VAT Identifiers will help you to define the VAT Book. All VAT books together are a VAT calculation.
-
-| **Feature**| **Description**| **Release**| 
-|--|--|--|
-| [VAT book groups](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-book-groups) | Define the lines of a VAT reporting form| |
-| [VAT identifiers](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-identifiers) | Describes the posting of VAT Identifier when posting VAT entries for a certain combination of   Posting Group | |
-| [ Postponed VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-postponed-vat)| VAT amount is to be suspended as it is not possible to settle it at a given time. .||
-| [Reverse Charge VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-charge-vat) | It is calculated on some services from abroad. | |
 
 
 ## 🔹 Document-Subtypes
@@ -604,29 +620,6 @@ Now on that G/L entry there must be a new dimension which was entered.
 
 _Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
 
-
-## 🔹 Double Posting
-
-This functionality is developed for posting transactions of class 9 – calculation of manufacturing cost of goods sold. 
-
-It is possible to enter these changes through Double posting settings on Account card using two different ways: 
-
-
-- [ ] Direct double posting on account
-- [ ] Double posting through dimension group values 
-
-**In this section:**
-
-
-| Feature | Description |  Release|
-|--|--|--|
-| [Direct double posting on account](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-direct-double-posting-on-account) |  This setting is used in case we want to directly post and create two additional class 9 entries, with each transaction posting, for the accounts pre-defined to have this ability|  |
-|  [Double posting through dimension group values](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-double-posting-through-dimension-group-values)| Functionality used if needed to set and post double-posting transactions through group dimension values |  |
-
- 
-
-
-## 🔹 Minor assets management
 
 
 
