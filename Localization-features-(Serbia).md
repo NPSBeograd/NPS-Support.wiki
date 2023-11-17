@@ -2226,6 +2226,38 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
+## 🔹 NPS Customer - Trial Balance
+
+This report shows a detail balance for selected customers. You can use the report to verify that the balance for a customer posting group is equal to the balance on the corresponding G/L account on a certain date. It shows changes on both Debit and Credit side. It shows the balance at the beginning and the end of the period among with Net changes in between.
+
+The report can, for example, be used at the close of an accounting period or fiscal year.
+
+Enhancements comes with the option for filtering by _Customer Posting Group_. You can print Trial Balance to date for a Customer or Customer Posting Groups.
+
+Type in the search bar _NPS Customer - Trial Balance_. The following options are available on the open page:
+
+**Filter: _Customer Posting Group_**
+
+Choose if needed to check the report for a certain customer posting group.
+
+**Filter: _Customer_**
+
+Select _**No.**_ if you want to check a report for a certain customer.
+
+**_Filter totals by:_**
+
+- _**Date Filter**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2a15d37b-2573-4ea0-a545-89b898238928.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2e0efb12-434f-4183-9fa3-8dc4a0397b72.png)
+
+_Differences from standard reports_
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
+
 ## 🔹 Commitent Analysis Summary
 
 This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.
@@ -2335,36 +2367,6 @@ _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
 
-## 🔹 NPS Customer-Trial Balance
-
-This report shows a detail balance for selected customers. You can use the report to verify that the balance for a customer posting group is equal to the balance on the corresponding G/L account on a certain date. It shows changes on both Debit and Credit side. It shows the balance at the beginning and the end of the period among with Net changes in between.
-
-The report can, for example, be used at the close of an accounting period or fiscal year.
-
-Enhancements comes with the option for filtering by _Customer Posting Group_. You can print Trial Balance to date for a Customer or Customer Posting Groups.
-
-Type in the search bar _NPS Customer - Trial Balance_. The following options are available on the open page:
-
-**Filter: _Customer Posting Group_**
-
-Choose if needed to check the report for a certain customer posting group.
-
-**Filter: _Customer_**
-
-Select _**No.**_ if you want to check a report for a certain customer.
-
-**_Filter totals by:_**
-
-- _**Date Filter**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2a15d37b-2573-4ea0-a545-89b898238928.png)
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2e0efb12-434f-4183-9fa3-8dc4a0397b72.png)
-
-_Differences from standard reports_
-Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
 
 ## 🔹 NPS Trial Balance With Start Balance
