@@ -22,6 +22,7 @@
 
 
 Released updates for Microsoft Business Central 365 Business Central
+
 A released update is a cumulative set of files that includes all hotfixes and regulatory features that have been released for Microsoft Business Central.
 The latest updates are listed in Release Notes in each article and include hotfixes and regulatory features for each package.
 
