@@ -6,6 +6,62 @@ On top of the Base Code, we have delivered different extensions. It covers appli
 
 # 🔶 Overview
 
+## 🔹 How to import Localization package
+
+To become acquainted with our Localization, you should perform a package import. This will allow you to receive specific data based on the package you choose to import. For importing a package for Localization, you can choose from three types of packages, depending on your company's needs. Further details are elaborated in the subsequent text.
+
+_**NOTE:** To avoid replacing your settings within your production environment, it is advisable to use an empty environment or sandbox for package imports. This precautionary measure is due to the fact that the imported package contains data that could potentially substitute your own data and configurations._
+
+The process of importing a package is straightforward and involves just a few simple steps. You can import the package using the function accessible through a search in the assisted setup. The instructions below will guide you through the essential steps.
+
+1. When you're on the Assisted Setup page, select the package.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-99bf435c-2679-4b39-8974-f2d1597323ad.png)
+
+2. Accept warning and next.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c8fd4582-5b4f-47d3-961c-d52f883c969d.png)
+
+3. Select type of data (Setup Date Only, Complete Sample Data), and next.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-cb9aadb5-6da2-4d95-83aa-4bb74f3e9a8d.png)
+
+**Setup Date Only** - It only includes data with the settings. By choosing this package, you can perform service and expense postings. It includes batch number series and a chart of accounts. You will need to manually create customer and vendor card within your BC. 
+
+**Sample Data** -  It includes data with the settings and data ready for posting (number series, created customers cards, vendor cards, items, fixed asset, chart of accounts, VAT, etc...)
+
+**Complete Sample Data** - It includes data with the settings and data for created customers cards, vendor cards, item, fixed asset, chart of accounts, VAT, posted inventory and documents. Within the General Ledger, you will find recorded transactions, as this package contains them.
+
+4. Download package
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-39c24a17-229f-40c4-b661-365b200610f2.png)
+
+5. It asks the question only the first time you download the package. - Allow Always
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5f6964cc-f8f4-434a-9d0a-c3ded80f5384.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-05146bf9-092e-4479-b226-cebd47b2d93e.png)
+
+6. Apply Package and next.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d7805bfe-1787-4f4b-977e-3c3dbfc3b7dd.png)
+
+
+7. Finish
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-90be332f-16db-4e25-beae-2000ef4c2d6f.png)
+
+The package will be ready in a matter of minutes, allowing you to resume your work in Business Central.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3e9056b-d8bf-4c12-af1b-4574a1d9878d.png)
+
+When you've finished following all the steps to import the package, an additional tuning is required under **Company Information → User Experience → Premium**, as shown in the image. Enter Company Information into the search.
+
+**Help Assumes Premium Experience**- All the features mentioned in the user documentation for Business Central are designed with the assumption of the Premium experience, implying that these features encompass the entire range of User Experience elements.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-976e1556-72d1-4231-8282-35a10be6c42a.png)
+
+
 ## 🔹 Contact Customer Vendor same No
 
 **This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
@@ -326,61 +382,6 @@ The following topics provide more information on how to use Fixed asset advanced
 | [FA preparation posting type](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-preparation-posting-type)| It serves to companies needs to keep track on fixed assets that are purchased but not yet in use |  |
 | [FA details](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fixed-assets-management-1)|Detailed information source on fixed assets posted transactions and changes  |  |
 |[Set up depreciation on FA classes and subclasses](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-depreciation-on-fa-classes-and-subclasses)|It makes it easier to fill in all necessary information regarding depreciation by only choosing the right class/subclass, instead of filling out each FA detail card separately|
-
-## 🔹 How to import Localization package
-
-To become acquainted with our Localization, you should perform a package import. This will allow you to receive specific data based on the package you choose to import. For importing a package for Localization, you can choose from three types of packages, depending on your company's needs. Further details are elaborated in the subsequent text.
-
-_**NOTE:** To avoid replacing your settings within your production environment, it is advisable to use an empty environment or sandbox for package imports. This precautionary measure is due to the fact that the imported package contains data that could potentially substitute your own data and configurations._
-
-The process of importing a package is straightforward and involves just a few simple steps. You can import the package using the function accessible through a search in the assisted setup. The instructions below will guide you through the essential steps.
-
-1. When you're on the Assisted Setup page, select the package.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-99bf435c-2679-4b39-8974-f2d1597323ad.png)
-
-2. Accept warning and next.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c8fd4582-5b4f-47d3-961c-d52f883c969d.png)
-
-3. Select type of data (Setup Date Only, Complete Sample Data), and next.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-cb9aadb5-6da2-4d95-83aa-4bb74f3e9a8d.png)
-
-**Setup Date Only** - It only includes data with the settings. By choosing this package, you can perform service and expense postings. It includes batch number series and a chart of accounts. You will need to manually create customer and vendor card within your BC. 
-
-**Sample Data** -  It includes data with the settings and data ready for posting (number series, created customers cards, vendor cards, items, fixed asset, chart of accounts, VAT, etc...)
-
-**Complete Sample Data** - It includes data with the settings and data for created customers cards, vendor cards, item, fixed asset, chart of accounts, VAT, posted inventory and documents. Within the General Ledger, you will find recorded transactions, as this package contains them.
-
-4. Download package
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-39c24a17-229f-40c4-b661-365b200610f2.png)
-
-5. It asks the question only the first time you download the package. - Allow Always
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5f6964cc-f8f4-434a-9d0a-c3ded80f5384.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-05146bf9-092e-4479-b226-cebd47b2d93e.png)
-
-6. Apply Package and next.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d7805bfe-1787-4f4b-977e-3c3dbfc3b7dd.png)
-
-
-7. Finish
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-90be332f-16db-4e25-beae-2000ef4c2d6f.png)
-
-The package will be ready in a matter of minutes, allowing you to resume your work in Business Central.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3e9056b-d8bf-4c12-af1b-4574a1d9878d.png)
-
-When you've finished following all the steps to import the package, an additional tuning is required under **Company Information → User Experience → Premium**, as shown in the image. Enter Company Information into the search.
-
-**Help Assumes Premium Experience**- All the features mentioned in the user documentation for Business Central are designed with the assumption of the Premium experience, implying that these features encompass the entire range of User Experience elements.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-976e1556-72d1-4231-8282-35a10be6c42a.png)
 
 
 ## 🔹 Item Charge Assignment 
