@@ -1594,26 +1594,6 @@ On the request page button choose will allow us to select the excel document tha
 
 # 🔶 Physical inventory posting
 
-## 🔹 Items reclassification journals
-
-Item reclassification journal can be used for item characteristics changes – variant, dimensions, guarantee expiry date, items tracking codes. 
-
-In order to use this functionality, here are the steps to follow:
-
-1.	Find this journal in Quick search engine - Items reclassification journals
-2.	Define field in Journal lines
--	Posting date
--	Item no.
--	Location code/bin code: old codes
--	New location code/new bin code: type new code
--	Variant code, dimension code: old variant, dimension code
--	New variant column, new dimension code column: type new variant or new dimension code
--	Quantity: enter quantity for reclassification
--	Applies to entry: use this field when you want to connect original entry with reclassification entry
-
-3.	If you want to reclassify items with tracking, tracking information can be changed within _Navigate/Lines/Item tracking lines_. On item reclassification lines add information about old and new item tracking serial nos/lot nos/date
-4. Post reclassification journal and check items ledger entries 
-
 ## 🔹 Physical inventory order
 
 This functionality provides possibility to do physical inventories, besides Physical inventories journal.
@@ -1641,8 +1621,6 @@ _The steps go as it follows:_
 4.	Physical inventory order posting – at the end of the process of calculating, counting and recording
 
 **Setup:**
-
-
 
 In order to use this functionality, go to _Inventory setup_, _Numbering tab_ and set fields for Physical inventory orders series no. and Posted inventory no. series no.
 
@@ -1692,7 +1670,6 @@ Besides manual process of filling out the counted quantities, the lines can be f
 
 When this completed, it is necessary to check in option _Finished_. There is an option Reopen, in case this document has to re-edit. 
 
-
 **Physical inventory order posting:**
 
 When counting and recording are finished, the system connected and coupled lines from initial order with lines from the physical recording list. It is shown in order lines. On the initial order document, it is visible that recording is finished and in lines counted quantities and no. of counted (recorded) lines. 
@@ -1701,7 +1678,6 @@ If the process is truly completed, change the status to _Finished_. The system w
 
 You can check tracking lines for each lines separately.
 This order can be printed. When all done, it is needed to post the order. The result is Posted physical inventory order and its entries. 
-
 
 **Physical inventories order entries:**
 
@@ -1712,7 +1688,6 @@ It will post positive and negative differences. Lots do have different unit pric
 |--|--|--|--|--|--|
 | A00029| 12345 | 5 |3| 1000|925  |
 |A00029  |  101112|3  | 5| 800|  925|
-
 
 The first line should be posted as negative correction, the second line as a positive correction.
 
@@ -1728,7 +1703,6 @@ Let’s assume our item costing method is FIFO and provide some data on items in
 |--|--|--|--|--|
 |  Pos. adjustment| +1 |  +925|+925  |  +925|
 
-
 **Example 2 - Shortage, 1 piece, two lot nos.**
 
 _Information on example_:
@@ -1743,8 +1717,6 @@ _Value entries:_
 |--|--|--|--|--|--|
 |  Neg. adjustment| -1 | -925 | -925 | -925 | 1 |
 |  Neg. adjustment|  0|-75  | -75 |  -75| 2|
-
-
                                            
 Posting will cause two value entries, one with item ledger entry -1 and the second entry that adds/subtracts amount in order to set it equal to Actual item cost (in this case 1000, from the fist purchase)
 
@@ -1764,7 +1736,6 @@ _Value entries:_
 | Neg. adjustment |-2  | -1850 |-925  | -1850 |3  |
 |Neg. adjustment | 0|+250 | +125|+250|4
 
-
 In this scenario, two additional value entries occur to equalize the posting to the value of item actual cost (1000+800)
 
 **Example 3, shortage, serial no.**
@@ -1782,8 +1753,6 @@ Here we can have a situation of item shortage. As explained, this shortage value
 | Neg. adjustment |-1  | -900 |-900  | -900| 1 |
 |Neg. adjustment|0|-100|-100|-100|2
 
-
-
 **Items reclassification**
 
 In cases there are similar items, according to accounting rules, and one is a surplus, other shortage, it is allowed to reclassify one to another. 
@@ -1795,6 +1764,27 @@ Choose Item 1 in the Assembly order general tab and turn on _Reclassification_ b
 Post the assembly order. After that, re-calculate items quantity in order to get visible changes after reclassification through assembly order. 
 
 It will be necessary to re-open recording and physical inventory order status afterwards.
+
+## 🔹 Items reclassification journals
+
+Item reclassification journal can be used for item characteristics changes – variant, dimensions, guarantee expiry date, items tracking codes. 
+
+In order to use this functionality, here are the steps to follow:
+
+1.	Find this journal in Quick search engine - Items reclassification journals
+2.	Define field in Journal lines
+-	Posting date
+-	Item no.
+-	Location code/bin code: old codes
+-	New location code/new bin code: type new code
+-	Variant code, dimension code: old variant, dimension code
+-	New variant column, new dimension code column: type new variant or new dimension code
+-	Quantity: enter quantity for reclassification
+-	Applies to entry: use this field when you want to connect original entry with reclassification entry
+
+3.	If you want to reclassify items with tracking, tracking information can be changed within _Navigate/Lines/Item tracking lines_. On item reclassification lines add information about old and new item tracking serial nos/lot nos/date
+4. Post reclassification journal and check items ledger entries 
+
 
 
 ## 🔹 Physical inventory posting
@@ -1940,18 +1930,13 @@ This can be done through Purchase order or purchase invoice documents.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5654040e-e662-4ae3-b3d7-98e2ee7e1b15.png)
 
-
 **Customer posting groups setup**
 
 Type in the search bar Customer posting groups.
  It is necessary to create _Prepayment posting group_ and _Prepayment invoice posting group_ and to combine them with standard posting groups expected to receive prepayments from. 
 
-
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-be8870e9-a3bc-42c9-9d75-4640bd4a3996.png)
-
-
-			
-
+		
 **VAT posting group settings**
 
 It is required to set up new _VAT product posting group_ and _VAT sales account_ for prepayments and to create relations with customer posting groups.
@@ -1962,7 +1947,6 @@ VAT product posting group needs to be set with:
 	
 	
 **Prepayment posting**
-
 
 Sales and purchase prepayments are posted through bank statement. 
 Within Payment journal lines, there is a field to mark payment as a prepayment. With that field and selected Customer/customer posting group combination, prepayment will post as previously defined through customer posting groups settings. 
