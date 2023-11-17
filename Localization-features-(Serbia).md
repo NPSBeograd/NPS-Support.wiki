@@ -451,6 +451,135 @@ After these settings, the Adjust Exchange Rates functionality can be started:
 3. Enter other related data 
 4. Click OK to start the calculation and posting 
 
+## 🔹 PGI - Inventory (Journal) Posting Groups
+**Items General business posting groups**
+
+This functionality allows to set gen. bus. posting group on locations that will copy to all item journal lines.
+ 
+It can be done for different actions with items – transfer, assembly order, physical inventory, opening balance, revaluation, reclassification. 
+
+ **I How to set gen. bus. posting group on Item journal batch**
+
+This functionality regarding inventories enhancements allows to set up gen. bus. posting groups on _Item journal batches_ that will apply to all item journal lines.
+
+1.	Find Item journal templates in Quick search engine
+2.	Choose template for adjustments and on Navigate tab, select _Journal batches_
+3.	Choose _Gen. bus. posting group_ on Item journal batch that will be used as a default value with data in journal lines
+
+ **II Assembly orders**
+
+We use assembly order to create items that are a combination of more items/resources and needed to be sold or placed in location as assembly on stock. 
+In order to use this option, it is necessary to create an assembly item and adjust assembly setup. 
+
+ **How to create assembly item:**
+1.	Go to items and create a new one. Choose inventory posting group
+2.	On Replenishment tab find Assembly section, and choose Assembly BOM – “yes”
+3.	New page will open. Add lines with items/resources to form  your assembly item. Here you will define item tracking lines if needed
+
+  **Adjust Assembly setup**
+1.	Go to gen. business posting groups and define one for Assembly orders
+2.	Find Assembly set up, General tab and on field Gen. bus. posting group select posting group for assembly orders that is previously created
+3.	_Numbering tab_ requires attention, meaning to select new no. series Assembly order nos., Posted assembly order nos. There are additional two fields for Assembly quote nos. and Blanket assembly order nos., if needed to use and adjust
+
+Here you will find additional assembly setup options such as:
+-	_Stockout warning_: it specifies whether stock availability warning will appear during sales order entry
+-	_Default location for orders:_ specifies in which location assembly order are created by default
+-	_Copy component dimensions from:_ specifies if dimension is to be copied from item/resource card or Order header
+
+**How to create and post Assembly order for stock**
+
+1.	Find Assembly orders and create New
+2.	Choose item assembly and quantity
+3.	Enter items in Assembly order lines
+4.	Check Posting tab, it should have pre-defined gen. business posting group for Assemblies
+5.	Post assembly order. Ledger entries for items/resources spent will show as Assembly consumption entry types, created assembly as Assembly output
+
+**How to create assembly order within the Sales order**
+
+You can create assembly order within Sales order document. Prior to this it is only necessary to have item defined as assembly, as shown in one of the previous sections. 
+1.	Open new sales order
+2.	Fill in standard General tab fields
+3.	In Sales order lines, choose your assembly item and go to column _Quantity to assembly to order_. Fill in with the number of quantity and then on drill down to record, new page will open. On the page, define item/resource lines to compose this assembly order
+4.	By posting the sales order, in the background, assembly order is created and posted; to check this, go to posted assembly orders, or check item ledger entries
+5.	Item ledger entries will be posted with Assembly gen. bus. Posting group, as defined in Assembly setup
+
+ III **Transfer orders**
+
+Gen. bus. Posting group is to be created for transfer orders. It can be set up on Location card. 
+1.	Go to Location. Create In-transit location and setup field Gen. bus. Posting group for “transfers”
+2.	Go to Transfer routes and define Transfer routes matrix
+3.	Set gen. business group for transfers in items journal batch for this activity
+
+**How to create and post Transfer orders**
+
+1.	Search for transfer orders and create a new order
+2.	Set header fields – Transfer from, transfer to location
+3.	In-transit code should automatically appear, according to previously adjusted transfer routes
+4.	With previous steps, field Gen. bus. Posting group will automatically fill in, since it is modified within the location for transfer
+5.	Fill in Transfer order lines, post the shipment and receipt. Two documents will be created: Transfer order shipment and Transfer order receipt
+6.	Item ledger entries will be posted with Transfer gen. bus. posting group, as defined in header of the transfer order document
+
+## 🔹 DCT - Document Subtypes
+
+Document subtypes provide possibility to post different types of transactions regardless of current settings on items, customers and vendors. 
+
+If any specific situation requires to set up new posting scheme (specific combination of posting groups and new G/L accounts), it can be achieved through this extension. 
+
+Companies can create document subtype for each business transaction, having at the same time a benefit of classifying transactions, sorting out and further use in internal analyses.
+
+ **How to set up document subtypes:** 
+
+There are Sales document subtypes and Purchase document subtypes. Instructions go for both Purchase and Sales documents, with remarks to eventual differences. 
+
+Go to search and type Sales document subtypes or Purchase document subtypes.
+
+Click on New and set some of the standard fields:
+1.	_Document code_ – short code for the document type you want to create
+2.	_Document description_ – further details, description on your new document type
+3.	_General business posting group_ – in most of the cases it will be more convenient to create new gen. buss. post. group in order to set up new posting scheme
+4.	_VAT business posting group_ – create a new one if existing are not eligible to make combination
+5.	_Vendor/Customer posting groups_ – this option exists if there is a need to change vendor or customer posting group for the purpose of specific posting scheme
+6.	_Payment method_ – used to define payment method for our document type, it can be chosen as type of balance account (G/L account or Bank account)
+
+8.	_Check_ if it is for Internal correction – for Credit notes and Return orders
+9.	_Document type_ – it can be a choice between existing document types: offer, order, invoice, credit note, return order, blanket order. 
+
+This setting will affect on visibility within different document types. For instance, if our document subtype is for sales invoice, it will not be offered for selection in any other sales document.
+
+10.	_Posting number series_ – serves to create new posting no. series for your document type
+11.	_Receiving number series_ – if necessary, to define new receiving no. series
+12.	_Vendor/Customer name_ – all can be set up only for a certain customer/vendor
+
+**How to use document subtypes**
+
+Document subtypes can be created and used in various transactions such as:
+1.	Sales/Purchase return
+2.	Sales/Purchase prepayment
+3.	Sales return for sales from the previous fiscal year
+4.	Debit and credit notes
+5.	Payment discounts and sales/purchase discounts
+6.	Different expenses, such as gifts given to customers for presentation of products etc
+
+_Note_: 
+It is necessary to add relation between new posting no. series and no. series of the standard posting document type. For instance, if we want to create new sales invoice document subtype, and our new no. series is PNS and our standard no. series for sales invoice is PKF, we need to manage relation between those two. 
+
+This can be done through _No. series administration_ – find your standard posting sales invoice no. series – go to _Navigate – Relationships_. Add new no. series code to relate to this standard one. 
+
+## 🔹 Dimension Management
+
+ Modify dimensions on posted entries
+If some dimension on a document has been posted mistakenly, this functionality enables changing posted dimensions on posted entries. 
+1.	Go to General Ledger Entries and search entry that should be changed.
+2.	Choose Actions->Modify dimensions
+3.	Enter the new dimension
+4.	Press OK button to apply entered changes
+
+Now on that G/L entry there must be a new dimension which was entered.
+
+_Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
+
+
+
 ## 🔹 Item Charge Assignment 
 
  Item Charge Assignment
@@ -561,135 +690,8 @@ Cash Desk operations include taking, keeping and issuing cash. Transactions cash
 
 
 
-## 🔹 Document-Subtypes
-
-Document subtypes provide possibility to post different types of transactions regardless of current settings on items, customers and vendors. 
-
-If any specific situation requires to set up new posting scheme (specific combination of posting groups and new G/L accounts), it can be achieved through this extension. 
-
-Companies can create document subtype for each business transaction, having at the same time a benefit of classifying transactions, sorting out and further use in internal analyses.
-
- **How to set up document subtypes:** 
-
-There are Sales document subtypes and Purchase document subtypes. Instructions go for both Purchase and Sales documents, with remarks to eventual differences. 
-
-Go to search and type Sales document subtypes or Purchase document subtypes.
-
-Click on New and set some of the standard fields:
-1.	_Document code_ – short code for the document type you want to create
-2.	_Document description_ – further details, description on your new document type
-3.	_General business posting group_ – in most of the cases it will be more convenient to create new gen. buss. post. group in order to set up new posting scheme
-4.	_VAT business posting group_ – create a new one if existing are not eligible to make combination
-5.	_Vendor/Customer posting groups_ – this option exists if there is a need to change vendor or customer posting group for the purpose of specific posting scheme
-6.	_Payment method_ – used to define payment method for our document type, it can be chosen as type of balance account (G/L account or Bank account)
-
-8.	_Check_ if it is for Internal correction – for Credit notes and Return orders
-9.	_Document type_ – it can be a choice between existing document types: offer, order, invoice, credit note, return order, blanket order. 
-
-This setting will affect on visibility within different document types. For instance, if our document subtype is for sales invoice, it will not be offered for selection in any other sales document.
-
-10.	_Posting number series_ – serves to create new posting no. series for your document type
-11.	_Receiving number series_ – if necessary, to define new receiving no. series
-12.	_Vendor/Customer name_ – all can be set up only for a certain customer/vendor
-
-**How to use document subtypes**
-
-Document subtypes can be created and used in various transactions such as:
-1.	Sales/Purchase return
-2.	Sales/Purchase prepayment
-3.	Sales return for sales from the previous fiscal year
-4.	Debit and credit notes
-5.	Payment discounts and sales/purchase discounts
-6.	Different expenses, such as gifts given to customers for presentation of products etc
-
-_Note_: 
-It is necessary to add relation between new posting no. series and no. series of the standard posting document type. For instance, if we want to create new sales invoice document subtype, and our new no. series is PNS and our standard no. series for sales invoice is PKF, we need to manage relation between those two. 
-
-This can be done through _No. series administration_ – find your standard posting sales invoice no. series – go to _Navigate – Relationships_. Add new no. series code to relate to this standard one. 
-
-## 🔹 Dimension Management
-
- Modify dimensions on posted entries
-If some dimension on a document has been posted mistakenly, this functionality enables changing posted dimensions on posted entries. 
-1.	Go to General Ledger Entries and search entry that should be changed.
-2.	Choose Actions->Modify dimensions
-3.	Enter the new dimension
-4.	Press OK button to apply entered changes
-
-Now on that G/L entry there must be a new dimension which was entered.
-
-_Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
 
 
-
-
-## 🔹 Inventory (Journal) Posting Groups
-**Items General business posting groups**
-
-This functionality allows to set gen. bus. posting group on locations that will copy to all item journal lines.
- 
-It can be done for different actions with items – transfer, assembly order, physical inventory, opening balance, revaluation, reclassification. 
-
- **I How to set gen. bus. posting group on Item journal batch**
-
-This functionality regarding inventories enhancements allows to set up gen. bus. posting groups on _Item journal batches_ that will apply to all item journal lines.
-
-1.	Find Item journal templates in Quick search engine
-2.	Choose template for adjustments and on Navigate tab, select _Journal batches_
-3.	Choose _Gen. bus. posting group_ on Item journal batch that will be used as a default value with data in journal lines
-
- **II Assembly orders**
-
-We use assembly order to create items that are a combination of more items/resources and needed to be sold or placed in location as assembly on stock. 
-In order to use this option, it is necessary to create an assembly item and adjust assembly setup. 
-
- **How to create assembly item:**
-1.	Go to items and create a new one. Choose inventory posting group
-2.	On Replenishment tab find Assembly section, and choose Assembly BOM – “yes”
-3.	New page will open. Add lines with items/resources to form  your assembly item. Here you will define item tracking lines if needed
-
-  **Adjust Assembly setup**
-1.	Go to gen. business posting groups and define one for Assembly orders
-2.	Find Assembly set up, General tab and on field Gen. bus. posting group select posting group for assembly orders that is previously created
-3.	_Numbering tab_ requires attention, meaning to select new no. series Assembly order nos., Posted assembly order nos. There are additional two fields for Assembly quote nos. and Blanket assembly order nos., if needed to use and adjust
-
-Here you will find additional assembly setup options such as:
--	_Stockout warning_: it specifies whether stock availability warning will appear during sales order entry
--	_Default location for orders:_ specifies in which location assembly order are created by default
--	_Copy component dimensions from:_ specifies if dimension is to be copied from item/resource card or Order header
-
-**How to create and post Assembly order for stock**
-
-1.	Find Assembly orders and create New
-2.	Choose item assembly and quantity
-3.	Enter items in Assembly order lines
-4.	Check Posting tab, it should have pre-defined gen. business posting group for Assemblies
-5.	Post assembly order. Ledger entries for items/resources spent will show as Assembly consumption entry types, created assembly as Assembly output
-
-**How to create assembly order within the Sales order**
-
-You can create assembly order within Sales order document. Prior to this it is only necessary to have item defined as assembly, as shown in one of the previous sections. 
-1.	Open new sales order
-2.	Fill in standard General tab fields
-3.	In Sales order lines, choose your assembly item and go to column _Quantity to assembly to order_. Fill in with the number of quantity and then on drill down to record, new page will open. On the page, define item/resource lines to compose this assembly order
-4.	By posting the sales order, in the background, assembly order is created and posted; to check this, go to posted assembly orders, or check item ledger entries
-5.	Item ledger entries will be posted with Assembly gen. bus. Posting group, as defined in Assembly setup
-
- III **Transfer orders**
-
-Gen. bus. Posting group is to be created for transfer orders. It can be set up on Location card. 
-1.	Go to Location. Create In-transit location and setup field Gen. bus. Posting group for “transfers”
-2.	Go to Transfer routes and define Transfer routes matrix
-3.	Set gen. business group for transfers in items journal batch for this activity
-
-**How to create and post Transfer orders**
-
-1.	Search for transfer orders and create a new order
-2.	Set header fields – Transfer from, transfer to location
-3.	In-transit code should automatically appear, according to previously adjusted transfer routes
-4.	With previous steps, field Gen. bus. Posting group will automatically fill in, since it is modified within the location for transfer
-5.	Fill in Transfer order lines, post the shipment and receipt. Two documents will be created: Transfer order shipment and Transfer order receipt
-6.	Item ledger entries will be posted with Transfer gen. bus. posting group, as defined in header of the transfer order document
 
 
 ## 🔹 Prepayment
