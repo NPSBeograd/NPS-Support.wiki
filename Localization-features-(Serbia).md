@@ -88,7 +88,6 @@ _6. Customer/vendor bank accounts update_
 
 This functionality is created to help in keeping records of transactions of electronic payments, cash balance and bank account balances. 
 
-
 |  Feature| Description | Release |
 |--|--|--|
 | [No. Series ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-up-bank-accounts) | This functionality requires the creation of a No. Series |
