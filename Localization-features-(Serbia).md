@@ -84,6 +84,17 @@ _6. Customer/vendor bank accounts update_
 | [How to use](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-how-to-use) | In further steps, you will be instructed how to use and adjust it |  |
 | [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nbs-web-service-integration-2) | Fast way to enter data |  |
 
+## 🔹 Banking and Electronic Payment
+
+This functionality is created to help in keeping records of transactions of electronic payments, cash balance and bank account balances. 
+
+
+|  Feature| Description | Release |
+|--|--|--|
+| [No. Series ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-up-bank-accounts) | This functionality requires the creation of a No. Series |
+| [Payments suggestions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-suggestions) |  This functionality calls for vendor or employees open entries to make payment suggestions and import payment journal lines|  |
+| [Payment import and export files](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-import-and-export-files) | It is set up to export payment journal lines through the file that is further imported throughout banking application; the same programming serves to import bank statement file in program and post payments and withdrawals |  |
+| [Sales & Receivables Setup ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales--receivables-setup) | The standard code for the reference credit formula will be defined there|
 
 ## 🔹 Contact Customer Vendor same No
 
@@ -113,6 +124,7 @@ It is necessary to set the number series in the field **Vendor Nos**. This is do
 It is necessary to set the number series in the field **Customer Nos**. This is done from the Sales & Receivables Setup page.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
+
 ## 🔹 Advanced Exchange Rates
 
 Within this functionality, users are allowed to select a separate account for each posting group of customers/vendors, on which the realized and unrealized exchange rate differences will be posted. The need for this functionality arose from the accounting regulations which require that exchange rate differences from relations with Parent, Dependant and related legal entities be recorded in different accounts (about to accounts set in currencies). 
@@ -379,18 +391,6 @@ It is possible to enter these changes through Double posting settings on Account
 | [Direct double posting on account](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-direct-double-posting-on-account) |  This setting is used in case we want to directly post and create two additional class 9 entries, with each transaction posting, for the accounts pre-defined to have this ability|  |
 |  [Double posting through dimension group values](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-double-posting-through-dimension-group-values)| Functionality used if needed to set and post double-posting transactions through group dimension values |  |
 
-
-## 🔹 Banking and Electronic Payment
-
-This functionality is created to help in keeping records of transactions of electronic payments, cash balance and bank account balances. 
-
-
-|  Feature| Description | Release |
-|--|--|--|
-| [No. Series ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-up-bank-accounts) | This functionality requires the creation of a No. Series |
-| [Payments suggestions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-suggestions) |  This functionality calls for vendor or employees open entries to make payment suggestions and import payment journal lines|  |
-| [Payment import and export files](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-import-and-export-files) | It is set up to export payment journal lines through the file that is further imported throughout banking application; the same programming serves to import bank statement file in program and post payments and withdrawals |  |
-| [Sales & Receivables Setup ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales--receivables-setup) | The standard code for the reference credit formula will be defined there|
  
 ## 🔹 Fixed Assets Management
 
