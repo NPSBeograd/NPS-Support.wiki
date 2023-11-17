@@ -274,6 +274,79 @@ Our reporting functionality provides you with such tools and simplifies your eve
 |[Commitment Analysis Summary](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis-summary)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.||
 |[Commitment Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.||
 
+## 🔹 FAM - Fixed Assets Management
+
+The following topics provide more information on how to use Fixed asset advanced functionality, to post, change and analyse detailed data on fixed assets through Business central.
+
+**In this section:**
+
+
+|  Feature|Description  | Release |
+|--|--|--|
+| [FA history](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-history)| Information on changes regarding tracking assignment/discharge of fixed assets by location, employee or customer. It also provides valuable report for review or print out and verification|  |
+| [FA preparation posting type](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-preparation-posting-type)| It serves to companies needs to keep track on fixed assets that are purchased but not yet in use |  |
+| [FA details](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fixed-assets-management-1)|Detailed information source on fixed assets posted transactions and changes  |  |
+|[Set up depreciation on FA classes and subclasses](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-depreciation-on-fa-classes-and-subclasses)|It makes it easier to fill in all necessary information regarding depreciation by only choosing the right class/subclass, instead of filling out each FA detail card separately|
+
+
+## 🔹 Item Charge Assignment 
+
+ Item Charge Assignment
+ICA is used to order certain items, dependent costs allocated according to certain criteria to those items.
+
+The program can save the charge of the articles, e.g. transport or packaging - which can be added to ordered items.
+
+Using this functionality, the cost of product purchase can be directly determined and analyzed.
+
+By adding item charge (dependent purchase costs) to the order, costs can be allocated directly to the items.
+
+ Item Charge Assignment by Tariff Number
+
+If a charge by Tariff number is used, the Tariff number must be defined.
+-	In the quick search, type Tariff Numbers and there you can enter the tariff numbers to be used:
+
+
+|No.|Description  |Rate %  |
+|--|--|--|
+|0210.19  |Komadi pilećeg mesa  | 1,5 |
+
+-	After defining the tariff numbers, on the Item card enter the appropriate Tariff number for that item on the Cost & Posting tab. 
+
+On order/Invoice:
+Add a new shipping cost line for the newly created Order / Invoice.
+1.	Select the option Charge (Item) in the field Type.
+2.	Select in the field No. some Item charge
+3.	Enter 1 in the field Quantity.
+4.	Enter the Unit cost as well.
+5.    Click the button Line->Related Information->Item Charge Assignment.
+Run the Item Charge->Suggest Item Charge Assignment by Tariff Number.
+
+After that, the costs will be distributed among the items. 
+
+After selecting the close button, a window will appear asking "Purchase Line has multiple item charge assignments. Do you want to split line per assigned item charge?" If you select "Yes", the program will split the cost into as many lines as there are items with a tariff no with the corresponding amount, if you select "No" the cost will be in one line with the amount in full. 
+
+ _Breaking of dependent costs by dimensions_
+When we have several items with different dimensions on one purchase order/invoice and need to be assigned dependent costs, functionality has been developed that automatically creates separate items for each dimension combination ID when posting dependent cost related to multiple receivers or delivery.
+
+## 🔹 Item-FA Reclassification
+
+This functionality was developed due to the need to record transactions related to fixed assets and items.
+Functionality was developed due to the need to put a certain item into use as fixed asset and that the system maintains the connection of these transactions through adjustment item cost job.
+
+ **How to set up Reclassification:** 
+The path is as follows:
+1.	Type in search Item FA Reclass. Setup
+
+Setup is done in table Reclass items to FA setup. It`s required to set No. series for documents, as well as posting groups, fixed assets posting type and balance account number for item and fixed asset. After that it’s required to enter source code for Reclass from FA to Item and vice versa.
+
+ **How to use Reclassification:** 
+
+| Feature | Description |
+|--|--|
+| [Item to FA Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-item-to-fa)|  How to use Item to FA Reclassification |
+|  [FA to Item Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-fa-to-item)| How to use FA to Item Reclassification |
+
+
 
 ## 🔹 Advanced Exchange Rates
 
@@ -472,78 +545,6 @@ It is possible to enter these changes through Double posting settings on Account
 |  [Double posting through dimension group values](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-double-posting-through-dimension-group-values)| Functionality used if needed to set and post double-posting transactions through group dimension values |  |
 
  
-## 🔹 Fixed Assets Management
-
-The following topics provide more information on how to use Fixed asset advanced functionality, to post, change and analyse detailed data on fixed assets through Business central.
-
-**In this section:**
-
-
-|  Feature|Description  | Release |
-|--|--|--|
-| [FA history](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-history)| Information on changes regarding tracking assignment/discharge of fixed assets by location, employee or customer. It also provides valuable report for review or print out and verification|  |
-| [FA preparation posting type](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-preparation-posting-type)| It serves to companies needs to keep track on fixed assets that are purchased but not yet in use |  |
-| [FA details](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fixed-assets-management-1)|Detailed information source on fixed assets posted transactions and changes  |  |
-|[Set up depreciation on FA classes and subclasses](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-depreciation-on-fa-classes-and-subclasses)|It makes it easier to fill in all necessary information regarding depreciation by only choosing the right class/subclass, instead of filling out each FA detail card separately|
-
-
-## 🔹 Item Charge Assignment 
-
- Item Charge Assignment
-ICA is used to order certain items, dependent costs allocated according to certain criteria to those items.
-
-The program can save the charge of the articles, e.g. transport or packaging - which can be added to ordered items.
-
-Using this functionality, the cost of product purchase can be directly determined and analyzed.
-
-By adding item charge (dependent purchase costs) to the order, costs can be allocated directly to the items.
-
- Item Charge Assignment by Tariff Number
-
-If a charge by Tariff number is used, the Tariff number must be defined.
--	In the quick search, type Tariff Numbers and there you can enter the tariff numbers to be used:
-
-
-|No.|Description  |Rate %  |
-|--|--|--|
-|0210.19  |Komadi pilećeg mesa  | 1,5 |
-
--	After defining the tariff numbers, on the Item card enter the appropriate Tariff number for that item on the Cost & Posting tab. 
-
-On order/Invoice:
-Add a new shipping cost line for the newly created Order / Invoice.
-1.	Select the option Charge (Item) in the field Type.
-2.	Select in the field No. some Item charge
-3.	Enter 1 in the field Quantity.
-4.	Enter the Unit cost as well.
-5.    Click the button Line->Related Information->Item Charge Assignment.
-Run the Item Charge->Suggest Item Charge Assignment by Tariff Number.
-
-After that, the costs will be distributed among the items. 
-
-After selecting the close button, a window will appear asking "Purchase Line has multiple item charge assignments. Do you want to split line per assigned item charge?" If you select "Yes", the program will split the cost into as many lines as there are items with a tariff no with the corresponding amount, if you select "No" the cost will be in one line with the amount in full. 
-
- _Breaking of dependent costs by dimensions_
-When we have several items with different dimensions on one purchase order/invoice and need to be assigned dependent costs, functionality has been developed that automatically creates separate items for each dimension combination ID when posting dependent cost related to multiple receivers or delivery.
-
-## 🔹 Item-FA Reclassification
-
-This functionality was developed due to the need to record transactions related to fixed assets and items.
-Functionality was developed due to the need to put a certain item into use as fixed asset and that the system maintains the connection of these transactions through adjustment item cost job.
-
- **How to set up Reclassification:** 
-The path is as follows:
-1.	Type in search Item FA Reclass. Setup
-
-Setup is done in table Reclass items to FA setup. It`s required to set No. series for documents, as well as posting groups, fixed assets posting type and balance account number for item and fixed asset. After that it’s required to enter source code for Reclass from FA to Item and vice versa.
-
- **How to use Reclassification:** 
-
-| Feature | Description |
-|--|--|
-| [Item to FA Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-item-to-fa)|  How to use Item to FA Reclassification |
-|  [FA to Item Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-fa-to-item)| How to use FA to Item Reclassification |
-
 
 
 ## 🔹 Minor assets management
