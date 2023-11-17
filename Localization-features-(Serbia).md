@@ -565,22 +565,24 @@ It is necessary to add relation between new posting no. series and no. series of
 
 This can be done through _No. series administration_ – find your standard posting sales invoice no. series – go to _Navigate – Relationships_. Add new no. series code to relate to this standard one. 
 
-## 🔹 Dimension Management
+## 🔹 PPE - Prepayment
 
- Modify dimensions on posted entries
-If some dimension on a document has been posted mistakenly, this functionality enables changing posted dimensions on posted entries. 
-1.	Go to General Ledger Entries and search entry that should be changed.
-2.	Choose Actions->Modify dimensions
-3.	Enter the new dimension
-4.	Press OK button to apply entered changes
+Prepayment functionality enables posting of prepayments and preparing related prepayment documents according to local regulations VAT requirements. 
 
-Now on that G/L entry there must be a new dimension which was entered.
+Therefore, this feature requires and correlates with certain VAT functionality extension options. 
 
-_Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
+The rule says that Prepayment sales invoice must be posted if prepayment was received from customers and items were not shipped in a period that prepayment was received. 
+Respectively, prepayment purchase invoice is received from a vendor in case that company has paid for items that were not received within the same period when the prepayment was.
 
+**In this section:**
 
+|Feature|Description  | Release |
+|--|--|--|
+|[Sales prepayments](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-prepayments)  | Shows settings and functionality of sales prepayment posting, prepayment invoices and final invoice for items or services 
+| [Purchase prepayments](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-prepayments)| Shows prepayment functionality regarding purchasing activities
+|[Prepayment credit memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-prepayment-credit-memo)|Information on how to reverse posted prepayment invoice
 
-## 🔹 Item Charge Assignment 
+## 🔹 ICA - Item Charge Assignment 
 
  Item Charge Assignment
 ICA is used to order certain items, dependent costs allocated according to certain criteria to those items.
@@ -619,7 +621,20 @@ After selecting the close button, a window will appear asking "Purchase Line has
  _Breaking of dependent costs by dimensions_
 When we have several items with different dimensions on one purchase order/invoice and need to be assigned dependent costs, functionality has been developed that automatically creates separate items for each dimension combination ID when posting dependent cost related to multiple receivers or delivery.
 
-## 🔹 Item-FA Reclassification
+## 🔹 CSD - Cash Desk
+
+Cash Desk operations include taking, keeping and issuing cash. Transactions cash in one company are done through the cash register
+. This functionality was developed due to the need to record cash transactions. Cash registers are based on the possibility of posting payment journals. 
+
+| Feature | Description | Release |
+|--|--|--|
+|[Cash desk settings](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| Description of important steps to follow for completion of functionality setup |  |
+|[Cash Receipt List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-receipt-list)| It is the process of opening journal in order to make the posting|  |
+|[Cash Withdrawal List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-withdrawal-list)| It is the process of closing journal in order to make the posting|  |
+|[Correction Select Lines and Reverse](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-correction-select-lines-and-reverse)| It is the process of correction select lines or cash order reverse |
+|[Closed and Post Cash Report](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-closed-and-post-cash-report)| It is the process closed and posting cash report  |
+
+## 🔹 IFR - Item - FA Reclassification
 
 This functionality was developed due to the need to record transactions related to fixed assets and items.
 Functionality was developed due to the need to put a certain item into use as fixed asset and that the system maintains the connection of these transactions through adjustment item cost job.
@@ -637,8 +652,18 @@ Setup is done in table Reclass items to FA setup. It`s required to set No. serie
 | [Item to FA Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-item-to-fa)|  How to use Item to FA Reclassification |
 |  [FA to Item Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-fa-to-item)| How to use FA to Item Reclassification |
 
+## 🔹 DIM - Dimension Management
 
+ Modify dimensions on posted entries
+If some dimension on a document has been posted mistakenly, this functionality enables changing posted dimensions on posted entries. 
+1.	Go to General Ledger Entries and search entry that should be changed.
+2.	Choose Actions->Modify dimensions
+3.	Enter the new dimension
+4.	Press OK button to apply entered changes
 
+Now on that G/L entry there must be a new dimension which was entered.
+
+_Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
 
 
 ## 🔹 Contact Customer Vendor same No
@@ -671,55 +696,9 @@ It is necessary to set the number series in the field **Customer Nos**. This is 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
 
 
-## 🔹 Cash-Desk
-
-
-
-
-Cash Desk operations include taking, keeping and issuing cash. Transactions cash in one company are done through the cash register
-. This functionality was developed due to the need to record cash transactions. Cash registers are based on the possibility of posting payment journals. 
-
-
-| Feature | Description | Release |
-|--|--|--|
-|[Cash desk settings](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| Description of important steps to follow for completion of functionality setup |  |
-|[Cash Receipt List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-receipt-list)| It is the process of opening journal in order to make the posting|  |
-|[Cash Withdrawal List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-withdrawal-list)| It is the process of closing journal in order to make the posting|  |
-|[Correction Select Lines and Reverse](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-correction-select-lines-and-reverse)| It is the process of correction select lines or cash order reverse |
-|[Closed and Post Cash Report](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-closed-and-post-cash-report)| It is the process closed and posting cash report  |
-
-
-
-
-
-
-
-## 🔹 Prepayment
-
-Prepayment functionality enables posting of prepayments and preparing related prepayment documents according to local regulations VAT requirements. 
-
-Therefore, this feature requires and correlates with certain VAT functionality extension options. 
-
-The rule says that Prepayment sales invoice must be posted if prepayment was received from customers and items were not shipped in a period that prepayment was received. 
-Respectively, prepayment purchase invoice is received from a vendor in case that company has paid for items that were not received within the same period when the prepayment was.
-
-**In this section:**
-
-
-|Feature|Description  | Release |
-|--|--|--|
-|[Sales prepayments](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-prepayments)  | Shows settings and functionality of sales prepayment posting, prepayment invoices and final invoice for items or services 
-| [Purchase prepayments](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-prepayments)| Shows prepayment functionality regarding purchasing activities
-|[Prepayment credit memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-prepayment-credit-memo)|Information on how to reverse posted prepayment invoice
-
-
-
 ##  🔹 Yea-End Process
 
-
 All No. Series that we have created and that we use for easier tracking of all business changes and processes should be reopened for the next year.
-
-
 
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
