@@ -146,6 +146,54 @@ It is necessary to set the number series in the field **Customer Nos**. This is 
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
 
+## 🔹 PRA - Payables Receivables Accounts
+
+The functionality will not allow apply entries two different posting groups.
+- The Customer Posting Group is added to Detailed  Customer Ledger Entries.
+- The Vendor Posting Group is added to Detailed Vendor Ledger Entries.
+ 
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c20a2b49-6e23-4470-83b5-cdeb722ec110.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-75e22e65-f911-4878-a3bd-12487a26390a.png)
+ 
+Filtering by posting group is enabled on the following reports:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7895283d-a498-45bd-924a-0b50c60c2af2.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a4ac3fa5-1b98-469b-96ec-b8f0efab5d37.png)
+
+## 🔹 Reporting
+
+Every company needs efficient tools to keep track on its assets and obligations and have simple and fast ways to gain those information.
+
+Our reporting functionality provides you with such tools and simplifies your everyday analyzing processes. 
+
+
+**In this section:**
+| Feature                                  | Description | Differences from standard reports |
+|------------------------------------------|-------------|-----------------------------------|
+| [Customer - IOP](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-customer-iop)  |Customer - IOP is a report that shows customer's invoices that are partially paid or not paid.||        |           |         |
+| [Vendor - IOP](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vendor-iop)   |Vendor - IOP is a report that shows vendor's invoices that are partially paid or not paid.|        |           |         |
+|[Purchase Price Calculation](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-price-calculation)|The purchase calculation shows the item charge costs associated with that receipt as well as the unit cost.||
+|[NPS Inventory - Transaction Detail](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-inventory-transaction-detail)|This report shows the value and quantity changes in the condition of items by locations and document numbers.| Added columns |
+|[Stock List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-stock-list)|Stock list is a report that shows the availability of items by location in the quantity expressed in their units of measure.||
+| [NPS Customer - Detail Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-trial-balance) | This report enlists all transactions by document type and date, providing possibility to check and analyse amounts in both local and foreign currencies.         | Customer posting group filter      |
+|[NPS Customer - Summary Aging Simp](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-summary-aging-simp)|This report shows the amounts due by period, for the selected customer during the selected period.| Customer posting group filter, extended customers balances due up to over 360 days|
+| [NPS Customer - Sales list](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-sales-list)           | Valuable report when it comes to getting fast information about sales in one place.| Customer posting group filter|
+|[NPS Customer Balance to Date](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-balance-to-date)|This report helps to inquire information about balance per customer on the specific date. It shows all customers that have open balance.| Customer posting group filter|
+| [NPS Customer - Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-trial-balance)        |  It shows changes in receivables balances over a certain time period, both on credit and debit side, with possibility to filter by customer posting groups.         |     Customer posting group filter    |
+|[NPS Vendor - Balance to Date](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-balance-to-date)|This report helps to inquire information about balance per vendor on the specific date. It shows all vendors that have open balance.| Vendor posting group filter|
+| [NPS Vendor - Detail Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-detail-trial-balance)   |This report enlists all transactions by document type and date, with possibility to check amounts in two currencies.| Vendor posting group filter|
+| [NPS Vendor - Purchase List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-purchase-list)          |   The report pays attention to all the purchases within a certain time period          |Vendor posting group filter  |
+|[NPS Vendor - Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-trial-balance)|This report helps to inquire information about balance per vendor on the specific date. It shows all vendors that have open balance.| Vendor posting group filter|
+|[NPS Vendor - Summary Aging Simp](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-summary-aging-simp)|This report shows the amounts due by period, for the selected vendor during the selected period.| Vendor posting group filter, extended vendors balances due up to over 360 days |
+|[NPS Trial Balance With Start Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-trial-balance-with-start-balance)|This report shows Credit and Debit Balance, Net Charge and Net Charge Balance for each G/L Account, group and class of G/L Accounts on the specific date. |Added options and columns|
+|[Vendor - Detail Trial Bal. in Curr. and LVT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vendor-detail-trial-bal-in-curr-and-lvt)|This report enlists all transactions by document type and date, providing possibility to check and analyse amounts in both local and foreign currencies. ||
+|[Customer - Detail Trial Bal. in Curr. and LVT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-detail-trial-bal-in-curr-and-lvt)|This report enlists all transactions by document type and date, providing possibility to check and analyse amounts in both local and foreign currencies. ||
+|[Commitment Analysis Summary](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis-summary)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.||
+|[Commitment Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.||
+
+
 ## 🔹 Advanced Exchange Rates
 
 Within this functionality, users are allowed to select a separate account for each posting group of customers/vendors, on which the realized and unrealized exchange rate differences will be posted. The need for this functionality arose from the accounting regulations which require that exchange rate differences from relations with Parent, Dependant and related legal entities be recorded in different accounts (about to accounts set in currencies). 
@@ -646,52 +694,6 @@ Respectively, prepayment purchase invoice is received from a vendor in case that
 | [Purchase prepayments](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-prepayments)| Shows prepayment functionality regarding purchasing activities
 |[Prepayment credit memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-prepayment-credit-memo)|Information on how to reverse posted prepayment invoice
 
-## 🔹 Payables Receivables Accounts
-
-The functionality will not allow apply entries two different posting groups.
-- The Customer Posting Group is added to Detailed  Customer Ledger Entries.
-- The Vendor Posting Group is added to Detailed Vendor Ledger Entries.
- 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c20a2b49-6e23-4470-83b5-cdeb722ec110.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-75e22e65-f911-4878-a3bd-12487a26390a.png)
- 
-Filtering by posting group is enabled on the following reports:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7895283d-a498-45bd-924a-0b50c60c2af2.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a4ac3fa5-1b98-469b-96ec-b8f0efab5d37.png)
-
-## 🔹 Reporting
-
-Every company needs efficient tools to keep track on its assets and obligations and have simple and fast ways to gain those information.
-
-Our reporting functionality provides you with such tools and simplifies your everyday analyzing processes. 
-
-
-**In this section:**
-| Feature                                  | Description | Differences from standard reports |
-|------------------------------------------|-------------|-----------------------------------|
-| [Customer - IOP](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-customer-iop)  |Customer - IOP is a report that shows customer's invoices that are partially paid or not paid.||        |           |         |
-| [Vendor - IOP](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vendor-iop)   |Vendor - IOP is a report that shows vendor's invoices that are partially paid or not paid.|        |           |         |
-|[Purchase Price Calculation](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-price-calculation)|The purchase calculation shows the item charge costs associated with that receipt as well as the unit cost.||
-|[NPS Inventory - Transaction Detail](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-inventory-transaction-detail)|This report shows the value and quantity changes in the condition of items by locations and document numbers.| Added columns |
-|[Stock List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-stock-list)|Stock list is a report that shows the availability of items by location in the quantity expressed in their units of measure.||
-| [NPS Customer - Detail Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-trial-balance) | This report enlists all transactions by document type and date, providing possibility to check and analyse amounts in both local and foreign currencies.         | Customer posting group filter      |
-|[NPS Customer - Summary Aging Simp](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-summary-aging-simp)|This report shows the amounts due by period, for the selected customer during the selected period.| Customer posting group filter, extended customers balances due up to over 360 days|
-| [NPS Customer - Sales list](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-sales-list)           | Valuable report when it comes to getting fast information about sales in one place.| Customer posting group filter|
-|[NPS Customer Balance to Date](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-balance-to-date)|This report helps to inquire information about balance per customer on the specific date. It shows all customers that have open balance.| Customer posting group filter|
-| [NPS Customer - Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-customer-trial-balance)        |  It shows changes in receivables balances over a certain time period, both on credit and debit side, with possibility to filter by customer posting groups.         |     Customer posting group filter    |
-|[NPS Vendor - Balance to Date](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-balance-to-date)|This report helps to inquire information about balance per vendor on the specific date. It shows all vendors that have open balance.| Vendor posting group filter|
-| [NPS Vendor - Detail Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-detail-trial-balance)   |This report enlists all transactions by document type and date, with possibility to check amounts in two currencies.| Vendor posting group filter|
-| [NPS Vendor - Purchase List](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-purchase-list)          |   The report pays attention to all the purchases within a certain time period          |Vendor posting group filter  |
-|[NPS Vendor - Trial Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-trial-balance)|This report helps to inquire information about balance per vendor on the specific date. It shows all vendors that have open balance.| Vendor posting group filter|
-|[NPS Vendor - Summary Aging Simp](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-vendor-summary-aging-simp)|This report shows the amounts due by period, for the selected vendor during the selected period.| Vendor posting group filter, extended vendors balances due up to over 360 days |
-|[NPS Trial Balance With Start Balance](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nps-trial-balance-with-start-balance)|This report shows Credit and Debit Balance, Net Charge and Net Charge Balance for each G/L Account, group and class of G/L Accounts on the specific date. |Added options and columns|
-|[Vendor - Detail Trial Bal. in Curr. and LVT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vendor-detail-trial-bal-in-curr-and-lvt)|This report enlists all transactions by document type and date, providing possibility to check and analyse amounts in both local and foreign currencies. ||
-|[Customer - Detail Trial Bal. in Curr. and LVT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-detail-trial-bal-in-curr-and-lvt)|This report enlists all transactions by document type and date, providing possibility to check and analyse amounts in both local and foreign currencies. ||
-|[Commitment Analysis Summary](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis-summary)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.||
-|[Commitment Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.||
 
 ## 🔹 Reverse
 
@@ -744,7 +746,6 @@ This processing should be started if the Customer was first created from the Cus
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8b8ebd48-d4cb-4b83-aba4-914e3cf63a93.png)
 
 Contact with the same number as the Customer is now in the contact list.
-
 
 
 ##  🔹 Create Contacts from Vendors
