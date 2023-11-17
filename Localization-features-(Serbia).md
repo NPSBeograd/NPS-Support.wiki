@@ -1459,6 +1459,30 @@ The following steps precede the creation and posting of this document are:
 
 # 🔶 NBS web service integration
 
+## 🔹 Service setup
+
+There are pre-conditions for this extension to be activated.
+
+- Company's membership in National bank of Serbia web system
+- Installation of digital certificate
+
+Find from the menu or search for _Setup&Extensions_, _Service connections_/_NBS Setup._
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0b41cdd3-9882-4269-bd09-65cecee501c3.png)
+
+Click on NBS Setup, then _Setup_.
+
+Enter _NBS user name_, _NBS password_, _NBS licence ID_. The rest will be automatically filled in by clicking on _Set URLs to default_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b4e15ed0-fcab-417f-8dd6-ee6798749bae.png)
+
+Click on "_Test connection_" action. 
+
+If needed, check "Block customer if bank is blocked" and/or "Block vendor is bank is blocked".
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a47f10ac-a088-4f2d-83fa-c1f8b1077b9d.png)
+
+
 ## 🔹 How to use
 
 Below is the list of all available actions included within this functionality.
@@ -1539,8 +1563,7 @@ It is possible to set up daily jobs, actions that will occur on daily basis, on 
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b1b7d61c-537f-4f59-91c5-4b1a770cdb92.png)
 
-
-## 🔹 NBS web service integration
+## 🔹 Import data from NBS
 
 Importing a list of contacts could be done by invoking these two actions:
 
@@ -1578,29 +1601,6 @@ On the request page button choose will allow us to select the excel document tha
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-eb0d8f60-f94b-4d47-b91d-ee575b1b5725.png)
 
-## 🔹 Service setup
-
-
-There are pre-conditions for this extension to be activated.
-
-- Company's membership in National bank of Serbia web system
-- Installation of digital certificate
-
-Find from the menu or search for _Setup&Extensions_, _Service connections_/_NBS Setup._
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0b41cdd3-9882-4269-bd09-65cecee501c3.png)
-
-Click on NBS Setup, then _Setup_.
-
-Enter _NBS user name_, _NBS password_, _NBS licence ID_. The rest will be automatically filled in by clicking on _Set URLs to default_.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b4e15ed0-fcab-417f-8dd6-ee6798749bae.png)
-
-Click on "_Test connection_" action. 
-
-If needed, check "Block customer if bank is blocked" and/or "Block vendor is bank is blocked".
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a47f10ac-a088-4f2d-83fa-c1f8b1077b9d.png)
 
 # 🔶 Physical inventory posting
 
