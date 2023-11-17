@@ -61,6 +61,29 @@ When you've finished following all the steps to import the package, an additiona
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-976e1556-72d1-4231-8282-35a10be6c42a.png)
 
+## 🔹 NBS web service integration
+
+This extension provides connection to National bank of Serbia service, in purpose of downloading and updating the following information:
+
+_1. Partners data (customers and vendors)_
+
+_2. NBS currency exchange list_
+
+_3. Local banks list_
+
+_4. Industrial activities_
+
+_5. Territory regions/countries_
+
+_6. Customer/vendor bank accounts update_
+
+
+|  Feature| Description | Release |
+|--|--|--|
+| [Service setup](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-setup) | The first steps of adjustment are explained below  |  |
+| [How to use](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-how-to-use) | In further steps, you will be instructed how to use and adjust it |  |
+| [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nbs-web-service-integration-2) | Fast way to enter data |  |
+
 
 ## 🔹 Contact Customer Vendor same No
 
@@ -463,28 +486,7 @@ After entering all the necessary data, in the header and lines of the document i
 
 ## 🔹 Minor assets management
 
-## 🔹 NBS web service integration
 
-This extension provides connection to National bank of Serbia service, in purpose of downloading and updating the following information:
-
-_1. Partners data (customers and vendors)_
-
-_2. NBS currency exchange list_
-
-_3. Local banks list_
-
-_4. Industrial activities_
-
-_5. Territory regions/countries_
-
-_6. Customer/vendor bank accounts update_
-
-
-|  Feature| Description | Release |
-|--|--|--|
-| [Service setup](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-setup) | The first steps of adjustment are explained below  |  |
-| [How to use](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-how-to-use) | In further steps, you will be instructed how to use and adjust it |  |
-| [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nbs-web-service-integration-2) | Fast way to enter data |  |
 
 ## 🔹 Negative Inventory Adjustment Allowance
 
