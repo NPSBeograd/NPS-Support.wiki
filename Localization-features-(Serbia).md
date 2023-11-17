@@ -90,7 +90,7 @@ This functionality is created to help in keeping records of transactions of elec
 
 |  Feature| Description | Release |
 |--|--|--|
-| [No. Series ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-up-bank-accounts) | This functionality requires the creation of a No. Series |
+| [Set up bank accounts](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-up-bank-accounts) | This functionality requires the creation of a No. Series |
 | [Payments suggestions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-suggestions) |  This functionality calls for vendor or employees open entries to make payment suggestions and import payment journal lines|  |
 | [Payment import and export files](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-import-and-export-files) | It is set up to export payment journal lines through the file that is further imported throughout banking application; the same programming serves to import bank statement file in program and post payments and withdrawals |  |
 | [Sales & Receivables Setup ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales--receivables-setup) | The standard code for the reference credit formula will be defined there|
