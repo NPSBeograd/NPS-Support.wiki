@@ -2810,17 +2810,13 @@ VAT“
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e16de340-b172-4617-a609-d40e5df89fad.png)
 
-
 * Check General Ledger Entries for posted Purchase or Sales Invoice. VAT Amount is posted on the Purchase or Sales Postponed VAT Account.
 
 PURCHASE
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a68a7591-8eda-41b5-94f8-bbd6da901320.png)
 
-
 SALES
-
-
 
 * Check VAT Entries for posted Purchase Invoice.
 
@@ -2831,10 +2827,9 @@ SALES
 Realize postponed VAT on Posted Purchase Invoice
 1.	Go to Posted Purchase Invoices. Open document.
 2.	Choose Navigate->Invoice->Functions->Post Postponed VAT and enter VAT Date that should be posted for the Purchase Invoice.
-
 3.	Choose button OK to post realization of VAT to VAT Entries and to General Ledger Entries.
 
-o	Check General Ledger Entries that are posted on realized VAT Date.
+Check General Ledger Entries that are posted on realized VAT Date.
 
 |G/L Account No.|Debit Amount  |Credit Amount  |Posting Date  |
 |--|--|--|--|
@@ -2860,8 +2855,7 @@ Check General Ledger Entries that are posted on realized VAT Date.
 
 VAT Entries must be posted on corrected VAT Date.Additional VAT Entry is created but original entry is updated with Remaining Corrected Base and Remaining Corrected Amount.
 
-
-## 🔹 Reverse-Charge - VAT
+## 🔹 Reverse Charge VAT
 
 Reverse Charge Vat applies to some purchases from abroad. Purchases will be calculated according to Reverse Charge VAT, which is defined by the VAT Law.
 
@@ -2884,7 +2878,6 @@ Following fields need to be set:
 •	Reverse Chrg. VAT Acc.
 
 •	Purchase VAT Account
-
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d7e96ba-c28e-4f7a-8f67-1a60bcd4204c.png)
 
