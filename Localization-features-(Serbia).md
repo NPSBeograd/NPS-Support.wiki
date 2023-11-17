@@ -2291,47 +2291,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2e0efb12-434f-4183-9fa3-8dc4a0397b72.png)
 
 _Differences from standard reports_
-Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
-
-
-## 🔹 Commitent Analysis Summary
-
-This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.
-
-Type in the search bar _Commitent Analysis Summary_. The following options are available on the open page:
-
-- _**Period Length**_
-
-**Filter: G/L Entry**
-
-- _**Posting Date**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
-- _**G/L Account No.**_
-- _**Source Type**_
-- _**Source No.**_
-
-Choose _Print_ or _Preview_ action to print or show a document.
-
-## 🔹 Commitent Analysis
-
-This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.
-
-Type in the search bar _Commitent Analysis_. The following options are available on the open page:
-
-- _**Sum by Doc. No and Doc. Type**_
-- _**Show Description**_
-- _**Show only opened entries**_
-
-**Filter: G/L Entry**
-
-- _**Posting Date**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
-- _**Document No.**_
-- _**G/L Account No.**_
-- _**Source Type**_
-- _**Source No.**_
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5cdbc8c7-7689-47cb-b70e-fbb2b126ed49.png)
-
-Choose _Print_ or _Preview_ action to print or show a document.
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter
 
 ## 🔹 Detail Trial-Bal. in Curr. and LVT.
 
@@ -2578,9 +2538,6 @@ By clicking the button _Preview_ on the request page, the report will be present
 _ Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
 
-
-
-
 ## 🔹 Vendor-Detail Trial Bal. in Curr. and LVT
 
 Shows a detail trial balance in currency and LVT with entries for selected vendors during a selected period. It also comes with enhanced possibility of viewing vendor ledger entries by vendor posting group. 
@@ -2613,6 +2570,23 @@ Type in the search bar _Vendor - Detail Trial Bal. in Curr. and LVT._ The follow
 You can print balance to date for all vendors, by vendor posting groups or you can choose only one.
 
 By clicking the button _Preview_ on the request page, the report will be presented.
+
+## 🔹 Commitent Analysis Summary
+
+This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.
+
+Type in the search bar _Commitent Analysis Summary_. The following options are available on the open page:
+
+- _**Period Length**_
+
+**Filter: G/L Entry**
+
+- _**Posting Date**_: Here you need to enter the date period for the report of your interest. It is necessary step in order to get the report rendered and previewed.
+- _**G/L Account No.**_
+- _**Source Type**_
+- _**Source No.**_
+
+Choose _Print_ or _Preview_ action to print or show a document.
 
 # 🔶 Reverse
 ## 🔹 Inventory reverse preview
