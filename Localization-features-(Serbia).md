@@ -201,12 +201,78 @@ Also, it provides possibility to reclassify items, regarding changing items dime
 
 **In this section:**
 
-
 |  **Feature**|  **Description**|  **Release**|
 |--|--|--|
 | [Physical inventory posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-posting-2) | Physical inventories calculation and comparison to items on hand, posting of surpluses or shortages |  |
 | [Item reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-items-reclassification-journals) | Items reclassification, change of dimensions, tracking codes, variants or location codes |  |
 |[Physical inventory orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-order)|Inventories can be counted multiple times for one order/location, for example when item groups need to be assigned to different employees.||
+
+## 🔹 DPO - Document-Printout
+
+Every company needs efficient tools to keep track on its assets and obligations and have simple and fast ways to gain those information.
+
+Our reporting functionality provides you with such tools and simplifies your everyday analyzing processes.
+
+**In this section:**
+| Feature                       | Description | Differences from standard reports |
+|-------------------------------|-------------|-----------------------------------|
+|[Sales - Quote](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-quote)|   |   |
+|[Sales - Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-invoice)|   |     | 
+|[Sales - Credit Memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-credit-memo)| |
+|[Sales - Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-shipment)|   |   |
+|[Sales Pro Forma Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-pro-forma-invoice)|   |   |
+|[Purchase - Credit Memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-credit-memo)|   |   |
+|[Purchase - Receipt](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-receipt)| | |
+|[Service - Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-invoice)|  |  |                                                                                                       
+|[Service - Credit Memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-credit-memo)|   |   |
+|[Service - Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-shipment)| | |
+|[Warehouse Posted Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-warehouse-posted-shipment)|   |   |
+|[Warehouse Posted Receipt](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-warehouse-posted-receipt)|   |   |
+|[Internal Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-internal-invoice)|   |   
+
+**Set up NPS Report**
+
+A wizard **NPS Report Selection Setup Wizard** has been created that asks if the user wants to use localization reports or standard documents.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/report%20sele-e5776a83-169e-47c9-ad7e-5e4e0aa9b5f2.png)
+
+After you accept warning and privacy notice you are able to step forward on selecting the right package for you. 
+
+There are three options: 
+- **_Empty_**, 
+- _**Standard Report**_ - use standard document prints, 
+- _**Localization Report**_ - use localization document prints
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/tzpe%20od%20package-90c5c5a0-5ec0-4240-a8e8-a15a0f19d9b7.png)
+
+
+After you select desired package data click on _Download_ package first, then after it is downloaded check _Apply Package_ option and then you are ready to proceed forward, click Next.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/down%20package-53f84850-bcf3-4674-aab5-f7eda20422c5.png)
+
+That's it! You have required data. Depending on what the user chooses in the background, the corresponding package will be imported automatically. After you click Finish the package will be applied to your company.
+
+Substitute Document Report
+The following standard reports have been replaced in the _**Localization Report**_ package:
+
+| Standard Report ID | Standard Report Name | New Report ID | New Report Name|
+|--------------------|----------------------|---------------|----------------|
+| 1304  | Standard Sales - Quote          |   49021061     | NPS Standard Sales - Quote|
+| 1306  | Standard Sales - Invoice      |  49021041      | NPS Standard Sales - Invoice|
+| 1307  | Standard Sales - Credit Memo   |   49021046     | NPS Sales - Credit Memo     |
+| 208  | Sales - Shipment          |   49021045     | NPS Sales - Shipment|
+| 1302  | Standard Sales - Pro Forma Inv          |   49021053     | NPS Sales - Pro Forma Invoice|
+| 407  | Purchase - Credit Memo      |  49021054      | NPS Purchase - Credit Memo|
+| 408  | Purchase - Receipt        |  49021050      | NPS Purchase - Receipt |
+| 5911  | Service - Invoice          |   49021048     | NPS Service - Invoice|
+| 5912  | Service - Credit Memo               |   49021055     | NPS Service - Credit Memo     |
+| 5913  | Service - Shipment      |  49021056      | NPS Service - Shipment|
+| 7309  | Whse. - Posted Shipment    |  49021049      | NPS Whse. - Posted Shipment  |
+| 7308  | Whse. - Posted Receipt               |   49021059     | NPS Whse. - Posted Receipt     |
+| 5704| Transfer Shipment               |   49021086     | NPS Transfer Shipment     |
+| 5705| Transfer Receipt      |  49021087      | NPS Transfer Receipt|
+| 5875| Phys. Invt. Order Diff. List    |  49021070      | NPS Phys. Invt. Ord. Diff. Ls.  |
+| 5878| Phys. Invt. Recording               |   49021065     | NPS Phys. Invt. Recording     |
 
 
 
@@ -387,76 +453,6 @@ Now on that G/L entry there must be a new dimension which was entered.
 
 _Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
 
-## 🔹 Document-Printout
-
-Every company needs efficient tools to keep track on its assets and obligations and have simple and fast ways to gain those information.
-
-Our reporting functionality provides you with such tools and simplifies your everyday analyzing processes.
-
-**In this section:**
-| Feature                       | Description | Differences from standard reports |
-|-------------------------------|-------------|-----------------------------------|
-|[Sales - Quote](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-quote)|   |   |
-|[Sales - Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-invoice)|   |     | 
-|[Sales - Credit Memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-credit-memo)| |
-|[Sales - Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-shipment)|   |   |
-|[Sales Pro Forma Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales-pro-forma-invoice)|   |   |
-|[Purchase - Credit Memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-credit-memo)|   |   |
-|[Purchase - Receipt](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-receipt)| | |
-|[Service - Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-invoice)|  |  |                                                                                                       
-|[Service - Credit Memo](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-credit-memo)|   |   |
-|[Service - Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-service-shipment)| | |
-|[Warehouse Posted Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-warehouse-posted-shipment)|   |   |
-|[Warehouse Posted Receipt](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-warehouse-posted-receipt)|   |   |
-|[Internal Invoice](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-internal-invoice)|   |   
-
-
-
-Set up NPS Report
-
-A wizard **NPS Report Selection Setup Wizard** has been created that asks if the user wants to use localization reports or standard documents.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/report%20sele-e5776a83-169e-47c9-ad7e-5e4e0aa9b5f2.png)
-
-After you accept warning and privacy notice you are able to step forward on selecting the right package for you. 
-
-There are three options: 
-- **_Empty_**, 
-- _**Standard Report**_ - use standard document prints, 
-- _**Localization Report**_ - use localization document prints
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/tzpe%20od%20package-90c5c5a0-5ec0-4240-a8e8-a15a0f19d9b7.png)
-
-
-After you select desired package data click on _Download_ package first, then after it is downloaded check _Apply Package_ option and then you are ready to proceed forward, click Next.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/down%20package-53f84850-bcf3-4674-aab5-f7eda20422c5.png)
-
-That's it! You have required data. Depending on what the user chooses in the background, the corresponding package will be imported automatically. After you click Finish the package will be applied to your company.
-
-
-
-Substitute Document Report
-The following standard reports have been replaced in the _**Localization Report**_ package:
-
-| Standard Report ID | Standard Report Name | New Report ID | New Report Name|
-|--------------------|----------------------|---------------|----------------|
-| 1304  | Standard Sales - Quote          |   49021061     | NPS Standard Sales - Quote|
-| 1306  | Standard Sales - Invoice      |  49021041      | NPS Standard Sales - Invoice|
-| 1307  | Standard Sales - Credit Memo   |   49021046     | NPS Sales - Credit Memo     |
-| 208  | Sales - Shipment          |   49021045     | NPS Sales - Shipment|
-| 1302  | Standard Sales - Pro Forma Inv          |   49021053     | NPS Sales - Pro Forma Invoice|
-| 407  | Purchase - Credit Memo      |  49021054      | NPS Purchase - Credit Memo|
-| 408  | Purchase - Receipt        |  49021050      | NPS Purchase - Receipt |
-| 5911  | Service - Invoice          |   49021048     | NPS Service - Invoice|
-| 5912  | Service - Credit Memo               |   49021055     | NPS Service - Credit Memo     |
-| 5913  | Service - Shipment      |  49021056      | NPS Service - Shipment|
-| 7309  | Whse. - Posted Shipment    |  49021049      | NPS Whse. - Posted Shipment  |
-| 7308  | Whse. - Posted Receipt               |   49021059     | NPS Whse. - Posted Receipt     |
-| 5704| Transfer Shipment               |   49021086     | NPS Transfer Shipment     |
-| 5705| Transfer Receipt      |  49021087      | NPS Transfer Receipt|
-| 5875| Phys. Invt. Order Diff. List    |  49021070      | NPS Phys. Invt. Ord. Diff. Ls.  |
-| 5878| Phys. Invt. Recording               |   49021065     | NPS Phys. Invt. Recording     |
 
 ## 🔹 Double Posting
 
