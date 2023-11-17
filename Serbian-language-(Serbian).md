@@ -8,4 +8,4 @@ How to set up and use Serbian language (Serbian) extension:
 5. Verify that all captions on this page are translated to Serbian, which confirms that Base and System Application are well translated. If opposite, please contact us.
 
 
-[Key usage scenario.pdf](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Key%20usage%20scenario-25ab04ad-1d92-471e-8a34-0f2f792e0996.pdf)
+
