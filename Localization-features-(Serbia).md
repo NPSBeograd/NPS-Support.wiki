@@ -116,10 +116,11 @@ After entering all the necessary data, in the header and lines of the document i
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_3-99246eef-6bf4-420f-bb5c-d607763a8d6f.png)
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_4-8f4877c9-8236-4a61-9bc5-d94168816572.png)
 
-## 🔹 Contact Customer Vendor same No
+## 🔹 CCV - Contact Customer Vendor same No
 
 **This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
-1. Setup
+
+**Setup**
 
 New Vendors can be created in two ways: 
 - [From the Contact table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-vendor-from-a-contact-card) 
