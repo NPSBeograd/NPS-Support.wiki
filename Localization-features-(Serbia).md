@@ -1,4 +1,11 @@
 # 🔶 Overview
+
+**Welcome to Microsoft Dynamics 365 Business Central**
+
+Microsoft Dynamics 365 Business Central (BC) is the successor to Microsoft Dynamics NAV (NAV). Base code (this is the layer of which is shipped from Microsoft) is the same for both products. The difference is how customization is handled. As NAV partner we made changes directly to the Base code and ship in a database to our clients. Each new update for Microsoft is a painful upgrade process. BC handles added code in a different way with a focus to be fully upgrade-able each time. It comes with a lot of limitations. It's a challenge both for Microsoft and partners to overcome those limitations and will eventually put aside the painful upgrade process.
+
+On top of the Base Code, we have delivered different extensions. It covers application translations and functionalities that are useful when using Business Central. Help for additional features is described separately.
+
 ## 🔹 Contact Customer Vendor same No
 
 **This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
