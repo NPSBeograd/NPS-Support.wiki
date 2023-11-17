@@ -103,8 +103,8 @@ Setting changes are performed in the Payment Terms table. In search type Payment
 After which a new Action called Installment calculator is initiated, in which you populate the number of installments and period length. In the field length of the period enter duration of periods. For example: one month - 1M, one year - 1Y, needs to be entered.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9cd97bd8-6fc4-4851-a38b-1d2c61c5f5b2)
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4333d032-3f59-4d5f-be6d-69a669a45a6c)
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/966b3256-cb1a-44f3-8a93-aff83cbf38ba)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/0f35c2a4-9009-4a81-8882-4e90f57bc4b4)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/aef9f235-8cd3-4028-8acd-ca9e528ac567)
 
  **How to use Instalments:** 
 
