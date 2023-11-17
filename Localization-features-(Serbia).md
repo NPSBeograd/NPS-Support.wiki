@@ -342,6 +342,44 @@ Item Journal is used to post items to and from locations. When posting Item Jour
 
 The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
 
+## 🔹 DCA - Debit Credit Amounts
+
+## 🔹 COM - Compensation
+
+This functionality is created for planning, contracting and posting obligations fall due by compensating Customers and Vendors, creating related document called _Compensation proposal_.
+
+Pre-requisites for using this functionality is to set contacts relations between linked Customers and Vendors, which are business partners a company has payables and receivables at the same time. 
+
+There are fields, _Balance(DVT) as a vendor_ and _Balance(DVT) as a customer_ on vendors and customers contact cards. According to these amounts, the system recognizes total amount of payables/receivables with certain partner and can create Compensation proposal.
+
+ **How to create Compensation overview:**
+
+Before Compensation proposal is created, you can find Vendors and Customers that have condition for compensation and look for the amount for compensation. This can be done through report called _Customer/Vendor preview_, with possibility to filter Customer/Vendor.
+1.	Go to Search window and type Customer/Vendor preview
+2.	Select No. of contact from Filter-Contact list, if you want overview balances for one or a few partners. 
+3.	You can Filter totals by Date filter, Salesperson filter, Sales cycle filter etc.
+
+
+|**No**.| **Name** |**Cust.balance**  |**Vend.balance**  |**Difference**  | **Possible compensation amount** |
+|--|--|--|--|--|--|
+|  C0050| Dynamic trade doo | 12000 | 22000 | -10000 | 12000 |
+
+
+ **How to create _Compensation proposal_:**
+
+With the list of partners eligible for compensation, next step is to create Compensation proposal. Compensation proposal can be printed as a separate report to send to business partner for confirmation.
+1.	Go to _Payment journal – Process – Suggest compensations_. New page will open, it is necessary to set up fields for Posting date, Document number and Description. It is possible to select certain Vendor/Customer, simply enter Ven./Cust. No.
+2.	Depending on open entries for all or a few Vendors/Customers and payables/receivables due date, the system will create journal lines. You can arrange the journal, having some lines deleted, if not desired to make a compensation for all the payment journal lines.
+3.	You can check Applies to doc. No. and Applies to doc. Due date. These fields are editable, in case you want to choose a different invoice to apply.
+4.	Correct amounts to be applied are related to open Customer/Vendor entries. Payment journal balance is to be 0.
+5. Then go to _Report – Compensation proposal_ to print the report in order to forward it to your business partner for confirmation. 
+
+**How to post compensation:**
+
+If your business partner confirms, the final step is to post compensation journal lines from Payment journal.
+
+New Customer/Vendor entries will occur after Payment journal is posted. As a result, original invoices are applied, having payables and receivables settled.
+
 
 ## 🔹 Item Charge Assignment 
 
@@ -461,44 +499,6 @@ It is necessary to set the number series in the field **Customer Nos**. This is 
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
 
-## 🔹 Compensation
-
-This functionality is created for planning, contracting and posting obligations fall due by compensating Customers and Vendors, creating related document called _Compensation proposal_.
-
-Pre-requisites for using this functionality is to set contacts relations between linked Customers and Vendors, which are business partners a company has payables and receivables at the same time. 
-
-There are fields, _Balance(DVT) as a vendor_ and _Balance(DVT) as a customer_ on vendors and customers contact cards. According to these amounts, the system recognizes total amount of payables/receivables with certain partner and can create Compensation proposal.
-
- **How to create Compensation overview:**
-
-Before Compensation proposal is created, you can find Vendors and Customers that have condition for compensation and look for the amount for compensation. This can be done through report called _Customer/Vendor preview_, with possibility to filter Customer/Vendor.
-1.	Go to Search window and type Customer/Vendor preview
-2.	Select No. of contact from Filter-Contact list, if you want overview balances for one or a few partners. 
-3.	You can Filter totals by Date filter, Salesperson filter, Sales cycle filter etc.
-
-
-|**No**.| **Name** |**Cust.balance**  |**Vend.balance**  |**Difference**  | **Possible compensation amount** |
-|--|--|--|--|--|--|
-|  C0050| Dynamic trade doo | 12000 | 22000 | -10000 | 12000 |
-
-
-
-
- **How to create _Compensation proposal_:**
-
-
-With the list of partners eligible for compensation, next step is to create Compensation proposal. Compensation proposal can be printed as a separate report to send to business partner for confirmation.
-1.	Go to _Payment journal – Process – Suggest compensations_. New page will open, it is necessary to set up fields for Posting date, Document number and Description. It is possible to select certain Vendor/Customer, simply enter Ven./Cust. No.
-2.	Depending on open entries for all or a few Vendors/Customers and payables/receivables due date, the system will create journal lines. You can arrange the journal, having some lines deleted, if not desired to make a compensation for all the payment journal lines.
-3.	You can check Applies to doc. No. and Applies to doc. Due date. These fields are editable, in case you want to choose a different invoice to apply.
-4.	Correct amounts to be applied are related to open Customer/Vendor entries. Payment journal balance is to be 0.
-5. Then go to _Report – Compensation proposal_ to print the report in order to forward it to your business partner for confirmation. 
-
-**How to post compensation:**
-
-If your business partner confirms, the final step is to post compensation journal lines from Payment journal.
-
-New Customer/Vendor entries will occur after Payment journal is posted. As a result, original invoices are applied, having payables and receivables settled.
 
 ## 🔹 Cash-Desk
 
@@ -518,7 +518,6 @@ Cash Desk operations include taking, keeping and issuing cash. Transactions cash
 |[Closed and Post Cash Report](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-closed-and-post-cash-report)| It is the process closed and posting cash report  |
 
 
-## 🔹 Debit Credit Amounts
 
 ## 🔹 Document-Subtypes
 
