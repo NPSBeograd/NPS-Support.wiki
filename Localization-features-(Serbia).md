@@ -665,38 +665,7 @@ Now on that G/L entry there must be a new dimension which was entered.
 
 _Note: If G/L entry, which is modified, has an account schedule (costumer/vendor entries, Fixed Assets entries, etc), modified  dimension will be registered on that entries automatically._
 
-
-## 🔹 Contact Customer Vendor same No
-
-**This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
-1. Setup
-
-New Vendors can be created in two ways: 
-- [From the Contact table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-vendor-from-a-contact-card) 
-- [Directly from the Vendor table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-vendors) 
-
-New Customers can be created in two ways: 
-- [From the Contact table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-creating-a-customer-from-a-contact-card) 
-- [Directly from the Customers table.](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-contacts-from-customers) 
-
-When entering a contact, it is possible to enter additional information, e.g. economic sector of business, type of business relationship, mail groups, addresses. If the Customer/Vendor is created from the contact card, all data that already exists on the contact will be transferred to the Customer/Vendor card, and vice versa, if the contact is created from the Customer/Vendor card, all data that exists on the Customer/Vendor will be transferred to the contact. 
-
-In order to be able to create a new vendor/customer/contact same No, it is necessary to enter the keyword _**Marketing settings**_ in the quick search, then on **_the Numbering tab_** mark the fields **Vendor same No.** and **Customer same No**. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9156270c-738b-4dd1-9022-98d0355a5ebc.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-925d2e86-50be-4e0e-9525-0821d4efe20d.png)
-
-It is necessary to set the number series in the field **Vendor Nos**. This is done from the Purchases & Payables Setup page.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-53feeeb1-f2b1-4b0b-ae5a-427fdfba4470.png)
-
-It is necessary to set the number series in the field **Customer Nos**. This is done from the Sales & Receivables Setup page.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e218078b-9de6-416e-b0a0-eec07d6f5d99.png)
-
-
-##  🔹 Yea-End Process
+##  🔹 YEP - Yea-End Process
 
 All No. Series that we have created and that we use for easier tracking of all business changes and processes should be reopened for the next year.
 
