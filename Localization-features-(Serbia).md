@@ -102,10 +102,9 @@ This functionality has been developed as a result of the need for document archi
 Setting changes are performed in the Payment Terms table. In search type Payment Terms. A new term of payment needs to be created, enter the code in the tab and select in the field Type -Installments. 
 After which a new Action called Installment calculator is initiated, in which you populate the number of installments and period length. In the field length of the period enter duration of periods. For example: one month - 1M, one year - 1Y, needs to be entered.
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_1-707e65f5-5f33-42aa-80ff-6a0521edaf66.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_2-a3332afb-72e5-4b1d-b55e-8f3d7e1b94a4.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1dd95984-6391-4281-8bc9-6e12c9ca21eb.png)
-
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9cd97bd8-6fc4-4851-a38b-1d2c61c5f5b2)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4333d032-3f59-4d5f-be6d-69a669a45a6c)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/966b3256-cb1a-44f3-8a93-aff83cbf38ba)
 
  **How to use Instalments:** 
 
