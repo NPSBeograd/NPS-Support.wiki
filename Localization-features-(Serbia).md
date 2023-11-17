@@ -280,13 +280,67 @@ The following topics provide more information on how to use Fixed asset advanced
 
 **In this section:**
 
-
 |  Feature|Description  | Release |
 |--|--|--|
 | [FA history](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-history)| Information on changes regarding tracking assignment/discharge of fixed assets by location, employee or customer. It also provides valuable report for review or print out and verification|  |
 | [FA preparation posting type](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-preparation-posting-type)| It serves to companies needs to keep track on fixed assets that are purchased but not yet in use |  |
 | [FA details](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fixed-assets-management-1)|Detailed information source on fixed assets posted transactions and changes  |  |
 |[Set up depreciation on FA classes and subclasses](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-set-depreciation-on-fa-classes-and-subclasses)|It makes it easier to fill in all necessary information regarding depreciation by only choosing the right class/subclass, instead of filling out each FA detail card separately|
+
+## 🔹 NIA - Negative Inventory Adjustment Allowance
+
+Negative Inventory Adjustment Allowance
+
+NIA provides that any negative Item Quantity can not be posted on posting date, except in case if on Item Card is set differently (Option “No” on Prevent Negative Inventory on Inventory Tab). This practically means that if a certain Item is on stock today but yesterday was not, the program shows an error when you try to post on that date when that Item was not on stock.
+
+ Inventory Setup
+
+Before posting any Item Ledger Entries there should be a setup which defines how to control negative inventory posting.
+1.	Open Inventory Setup.
+2.	Set field Prevent Negative Inventory on General Tab to enable standard functionality to prevent negative inventory. 
+
+
+ Item Card 
+1.	Open Item Card.
+2.	Choose Prevent Negative Inventory on Inventory Tab from options:
+-	Default (Yes): option is used if you want always to prevent negative posting on the Item.
+-	Yes: option is used if you want always to prevent negative posting on the Item.
+-	No: option is used if you don't want to prevent negative posting on the Item.
+
+
+ Post Sales Order
+
+Sales Order is used to post items to customers. When posting Sales Order program checks if there is any inventory for Item, on a certain location and on posting date.
+1.	Open Sales Order and create a new document.
+2.	Enter Customer No. and all other mandatory data.
+3.	Choose Item No. 
+4.	Choose Location Code and other mandatory data
+5.	Post Sales Order by choosing Posting->Post
+
+The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
+
+ Post Sales Invoice
+
+Sales Invoice is used to post items to customers. When posting Sales Invoice program checks if there is any inventory for Item and on a certain location on specified posting date.
+1.	Open the Sales Invoice and create a new document.
+2.	Enter Customer No. and all other mandatory data.
+3.	Choose Item No.
+4.	Choose Location Code
+5.	Post Sales Invoice by choosing Posting->Post.
+
+The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
+
+ Post Item Journal
+
+Item Journal is used to post items to and from locations. When posting Item Journal program checks if there is any inventory for Item and on a certain location on posting date.
+1.	Open Item Journal and create a new line.
+2. Enter Document No.
+3.	Choose Item No. 
+4.	Choose Entry Type Negative Adjmt. or Sale.
+5.	Choose Location Code 
+6.	Post Journal by choosing Actions->Posting->Post.
+
+The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
 
 
 ## 🔹 Item Charge Assignment 
@@ -550,60 +604,6 @@ It is possible to enter these changes through Double posting settings on Account
 ## 🔹 Minor assets management
 
 
-## 🔹 Negative Inventory Adjustment Allowance
-
-Negative Inventory Adjustment Allowance
-
-NIA provides that any negative Item Quantity can not be posted on posting date, except in case if on Item Card is set differently (Option “No” on Prevent Negative Inventory on Inventory Tab). This practically means that if a certain Item is on stock today but yesterday was not, the program shows an error when you try to post on that date when that Item was not on stock.
-
- Inventory Setup
-
-Before posting any Item Ledger Entries there should be a setup which defines how to control negative inventory posting.
-1.	Open Inventory Setup.
-2.	Set field Prevent Negative Inventory on General Tab to enable standard functionality to prevent negative inventory. 
-
-
- Item Card 
-1.	Open Item Card.
-2.	Choose Prevent Negative Inventory on Inventory Tab from options:
--	Default (Yes): option is used if you want always to prevent negative posting on the Item.
--	Yes: option is used if you want always to prevent negative posting on the Item.
--	No: option is used if you don't want to prevent negative posting on the Item.
-
-
- Post Sales Order
-
-Sales Order is used to post items to customers. When posting Sales Order program checks if there is any inventory for Item, on a certain location and on posting date.
-1.	Open Sales Order and create a new document.
-2.	Enter Customer No. and all other mandatory data.
-3.	Choose Item No. 
-4.	Choose Location Code and other mandatory data
-5.	Post Sales Order by choosing Posting->Post
-
-The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
-
- Post Sales Invoice
-
-Sales Invoice is used to post items to customers. When posting Sales Invoice program checks if there is any inventory for Item and on a certain location on specified posting date.
-1.	Open the Sales Invoice and create a new document.
-2.	Enter Customer No. and all other mandatory data.
-3.	Choose Item No.
-4.	Choose Location Code
-5.	Post Sales Invoice by choosing Posting->Post.
-
-The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
-
- Post Item Journal
-
-Item Journal is used to post items to and from locations. When posting Item Journal program checks if there is any inventory for Item and on a certain location on posting date.
-1.	Open Item Journal and create a new line.
-2. Enter Document No.
-3.	Choose Item No. 
-4.	Choose Entry Type Negative Adjmt. or Sale.
-5.	Choose Location Code 
-6.	Post Journal by choosing Actions->Posting->Post.
-
-The program shows error and prevents the negative posting of Item on Location in case there is no Inventory on Location on specified posting date.
 
 ## 🔹 Inventory (Journal) Posting Groups
 **Items General business posting groups**
