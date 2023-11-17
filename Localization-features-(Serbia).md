@@ -61,7 +61,7 @@ When you've finished following all the steps to import the package, an additiona
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-976e1556-72d1-4231-8282-35a10be6c42a.png)
 
-## 🔹 NBS web service integration
+## 🔹 NBS - NBS web service integration
 
 This extension provides connection to National bank of Serbia service, in purpose of downloading and updating the following information:
 
