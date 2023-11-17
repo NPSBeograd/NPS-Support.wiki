@@ -96,6 +96,26 @@ This functionality is created to help in keeping records of transactions of elec
 | [Payment import and export files](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-payment-import-and-export-files) | It is set up to export payment journal lines through the file that is further imported throughout banking application; the same programming serves to import bank statement file in program and post payments and withdrawals |  |
 | [Sales & Receivables Setup ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-sales--receivables-setup) | The standard code for the reference credit formula will be defined there|
 
+## 🔹 INS - Instalment on Sales and Purchase
+
+This functionality has been developed as a result of the need for document archiving with different dates of arrival.
+ **How to set up Instalment:** 
+Setting changes are performed in the Payment Terms table. In search type Payment Terms. A new term of payment needs to be created, enter the code in the tab and select in the field Type -Installments. 
+After which a new Action called Installment calculator is initiated, in which you populate the number of installments and period length. In the field length of the period enter duration of periods. For example: one month - 1M, one year - 1Y, needs to be entered.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_1-707e65f5-5f33-42aa-80ff-6a0521edaf66.png)
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_2-a3332afb-72e5-4b1d-b55e-8f3d7e1b94a4.png)
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1dd95984-6391-4281-8bc9-6e12c9ca21eb.png)
+
+
+ **How to use Instalments:** 
+
+This functionality is used in the same manner for both sale and purchase.
+After entering all the necessary data, in the header and lines of the document in the Invoicing tab, you need to select the code for the payment terms code that we have created earlier. If is necessary you can change the number of installments, level of installments or the due date in the document by clicking on the statistic; in the Installments tab it is possible to make any required changes before posting document. After posting, the same number of customer-vendor entries is being created as per the number of installments, with different due dates.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_3-99246eef-6bf4-420f-bb5c-d607763a8d6f.png)
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_4-8f4877c9-8236-4a61-9bc5-d94168816572.png)
+
 ## 🔹 Contact Customer Vendor same No
 
 **This** functionality was developed due to the need that when creating a Customer/Vendor from a contact card (existing or newly created), the number series does not increase, that is, that the same number series is used for both the contact and the Customer/Vendor created from that contact, and vice versa, when a Customer/Vendor has created first, the Contact will be created automatically (or through processing Create contacts and will have the same number series as the previously created Customer/Vendor. This refinement enables the need to record the relationship with one business partner as a Customer/Vendor, and also enables an overview of the Balance (outstanding liabilities) of the Customer as a Vendor and vice versa.
@@ -464,28 +484,9 @@ Setup is done in table Reclass items to FA setup. It`s required to set No. serie
 | [Item to FA Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-item-to-fa)|  How to use Item to FA Reclassification |
 |  [FA to Item Reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reclass-fa-to-item)| How to use FA to Item Reclassification |
 
-## 🔹 Instalment on Sales and Purchase
 
-This functionality has been developed as a result of the need for document archiving with different dates of arrival.
- **How to set up Instalment:** 
-Setting changes are performed in the Payment Terms table. In search type Payment Terms. A new term of payment needs to be created, enter the code in the tab and select in the field Type -Installments. 
-After which a new Action called Installment calculator is initiated, in which you populate the number of installments and period length. In the field length of the period enter duration of periods. For example: one month - 1M, one year - 1Y, needs to be entered.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_1-707e65f5-5f33-42aa-80ff-6a0521edaf66.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_2-a3332afb-72e5-4b1d-b55e-8f3d7e1b94a4.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1dd95984-6391-4281-8bc9-6e12c9ca21eb.png)
-
-
- **How to use Instalments:** 
-
-This functionality is used in the same manner for both sale and purchase.
-After entering all the necessary data, in the header and lines of the document in the Invoicing tab, you need to select the code for the payment terms code that we have created earlier. If is necessary you can change the number of installments, level of installments or the due date in the document by clicking on the statistic; in the Installments tab it is possible to make any required changes before posting document. After posting, the same number of customer-vendor entries is being created as per the number of installments, with different due dates.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_3-99246eef-6bf4-420f-bb5c-d607763a8d6f.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_4-8f4877c9-8236-4a61-9bc5-d94168816572.png)
 
 ## 🔹 Minor assets management
-
 
 
 ## 🔹 Negative Inventory Adjustment Allowance
