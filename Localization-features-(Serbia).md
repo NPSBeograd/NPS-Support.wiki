@@ -566,7 +566,7 @@ This can be done through _No. series administration_ – find your standard post
 
 | Feature | Description |  Release|
 |--|--|--|
-| [Purchase document subtype](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home?wikiVersion=GBmaster&_a=edit&pagePath=/Help/Help%20for%20Localization%20features%20(Serbia)/DCT%20%252D%20Document%20Subtypes/Purchase%20document%20subtype&pageId=119) |  New purchase document subtype for returned goods may require updated VAT settings per specific regulations.|  |
+| [Purchase document subtype](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-purchase-document-subtype) |  New purchase document subtype for returned goods may require updated VAT settings per specific regulations.|  |
 |  [Sales document subtype](https://dev.azure.com/npsbeograd/NPS-public/_wiki/wikis/NPS%20Home?wikiVersion=GBmaster&_a=edit&pagePath=/Help/Help%20for%20Localization%20features%20(Serbia)/DCT%20%252D%20Document%20Subtypes/Sales%20document%20subtype&pageId=117)| New sales doc subtype for testing new machine with used items
 
 ## 🔹 PPE - Prepayment
