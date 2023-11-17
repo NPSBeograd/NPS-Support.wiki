@@ -2786,7 +2786,6 @@ Once the POPDV form has been set up, a report review can be run:
 
 ## 🔹 Postponed VAT
 
-** Postponed VAT**
 The Postponed VAT feature is used every time the VAT amount is to be suspended as it is not possible to settle it at a given time. In case when posting purchase invoice is in one accounting period and VAT is in another, it is necessary to postpone the deduction of the VAT amount. 
 
 Postponed VAT is used in sales and purchases.
