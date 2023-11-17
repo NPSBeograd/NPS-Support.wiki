@@ -1980,6 +1980,221 @@ This can be done through Sales order or Sales invoice documents.
 
 # 🔶 Reporting
 
+## 🔹 Customer-IOP
+
+Customer - IOP is a report that shows customer's invoices that are partially paid or not paid.
+
+Type in the search bar Customer - IOP. The following options are available on the open page:
+
+**Options**:
+- _**Show Customers Without Open Entries:**_ show customers without open entries in the report.
+- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
+
+**Filter: Customer** 
+- **_No_:** choose customer no. if needed.
+
+**Filter totals by:**
+- **_Date Filter:_** enter period for a date that entries should be printed.
+- _**Customer Posting Group Filter:**_ choose customer posting groups that you want to filter when printing report.
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-995a2d60-878b-4dc4-990c-a41a8f9f1eeb.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a07565bb-5cec-47b5-b98e-7ce31a6db994.png)
+
+## 🔹 Vendor-IOP
+
+Vendor - IOP is a report that shows vendor's invoices that are partially paid or not paid.
+
+Type in the search bar Vendor - IOP. The following options are available on the open page:
+
+**Options**:
+- _**Show Vendors Without Open Entries:**_ show vendors without open entries in the report.
+- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
+
+**Filter: Vendor** 
+- **_No_:** choose vendor no. if needed.
+
+**Filter totals by:**
+- **_Date Filter:_** enter period for a date that entries should be printed.
+- _**Vendor Posting Group Filter:**_ choose vendor posting groups that you want to filter when printing report.
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-59063f5b-2eb8-43a2-a2c4-37ea9860f663.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6282561c-a28c-4f04-b030-3a288f40b802.png)
+
+## 🔹 Purchase Price Calculation 
+
+The purchase calculation shows the item charge costs associated with that receipt as well as the unit cost
+LVT (domestic currency) and DVT (foreign currency).
+
+This report can be printed from the _**Posted Purchase Receipt Document**_.
+
+Type in the search bar _Posted Purchase Receipt Document_. On the open list click on the _Posted Purchase Receipt Document Number_ to print the report. At the _Actions_ tab select _Purchase Price Calculation_. 
+
+The following options are available on the open page:
+
+- _Show Value Entries_ 
+- _Show amounts in ACY_
+
+**Filter Purch. Rcpt. Line**
+- _Document No._
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+## 🔹 NPS Inventory-Transaction Detail
+
+This report shows the value and quantity changes in the condition of items by locations and document numbers.
+The changes of items can be tracked by their seral numbers / lots.
+
+The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
+
+Type in the search bar _NPS Inventory - Transaction Detail_. The following options are available on the open page:
+
+**Options:**
+
+- _New Page per Item_: 
+- _Sort by Date_: 
+- _Show output at actual prices_: 
+- _Show Summary_:
+- _Hide Transit Location_: 
+- _Show items without entries_:
+
+**Filter: _Item_**
+
+- _No_
+- _Description_
+- _Assembly BOM_
+- _Inventory Posting Group_
+
+**_Filter totals by_:**
+
+- _Date Filter_
+
+**Filter: Item Ledger Entry**
+- _Entry Type_
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+_Differences from standard reports_
+
+Added columns: 
+- _Serial No._
+- _Code_
+- _Client Name_
+- _Location_
+- _Inventory_
+- _Price_
+- _Increases Value_
+- _Decreases Value_ 
+- _Inventory Value_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-18a30a31-f56e-49ab-8a0a-4fc3e6572610.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3c7e50be-22ee-4db8-99da-90ff6661162c.png)
+
+## 🔹 Stock List
+
+Stock list is a report that shows the availability of items by location in the quantity expressed in their units of measure.
+The availability of items can be tracked by their serial numbers / lots.
+
+Type in the search bar _Stock List_. The following options are available on the open page:
+
+**Options:**
+- _On Date:_ choose the date.
+- _Show Items Without Inventory_
+- _Show Item Tracking_
+- _Show Item Variant_
+- _Show Variants And Tracking_
+- _Show Bin Content_
+- _Show Low Details_
+
+**Filter: Item**
+- _No_
+- _Item Category Code_
+
+**Filter totals by:** 
+- Location Filter
+- Bin Filter
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b29d93ec-5144-4c77-b8a9-af50a73bc6ab.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bbb0c1d5-bdc9-4b95-8d7d-919d9ea5f89f.png)
+
+## 🔹 NPS Customer - Detail Trial Balance
+
+Shows a detail trial balance with entries for selected customers for a selected period. This report provides with further details on Customer balance accounts. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. The report can be used at the close of an accounting period, for example, or for an audit.
+
+Type in the search bar _NPS Customer - Detail Trial Balance_. The following options are available on the open page:
+
+**Options:**
+
+**_Show amounts in LCY:_** Place a check mark in the check box if you want amounts in the report to be displayed in LCY.
+
+**_New page per customer:_** Place a check mark in the check box if you want each customer's detail trial balance to be printed on a separate page.
+
+**_Exclude Customers That Have a Balance Only:_** Place a check mark in the check box if you want entries displayed for customers that have a balance but do not have a net change during the selected time period.
+
+**Filter: Customer**
+
+**_No:_** choose customer no. if necessary
+
+**Filter totals by:**
+
+**_Customer Posting Group Filter_**: choose vendor posting groups that you want to filter when printing report
+
+**_Date Filter:_** enter period for a date that entries should be printed
+
+You can print balance to date for all customers, by vendor posting groups or you can choose only one.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-20c526aa-dc03-461e-bbf4-b6a81a63ff60.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-96621847-4172-4904-8327-65e94ed98651.png)
+
+Differences from standard reports
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
+## 🔹 NPS Customer-Summary Aging Simp
+
+This report shows a list of the customers' balances due in LCY divided into seven time periods: not overdue; 0-30 days overdue; 31-60 days overdue; 61-90 days overdue; 91-180 days overdue; 181-360 days overdue; and more than 360 days overdue. 
+
+
+The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
+
+Type in the search bar _NPS Customer - Summary Aging Simp._ The following options are available on the open page:
+
+**Options:**
+
+- **_Starting Date_:** Enter a date to specify the beginning of the period covered by the report.
+
+**Filter: _Customer_**
+
+- _No_
+- _Search name_
+- _Statistics Group_
+- _Payment Terms Code_
+
+**_Filter totals by:_**
+
+- _Customer posting group_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7cabbd73-1025-4807-9c1c-c3d17d7f73b3.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-88fd82bf-bade-4247-b556-4a82210e9247.png)
+
+**Differences from standard reports**
+
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter, additional option to print the amount in LCY, customers' balances due in LCY divided into seven time periods (added 181-360 days overdue; and more than 360 days overdue).
+
 ## 🔹 Commitent Analysis Summary
 
 This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.
@@ -1998,6 +2213,7 @@ Type in the search bar _Commitent Analysis Summary_. The following options are a
 Choose _Print_ or _Preview_ action to print or show a document.
 
 ## 🔹 Commitent Analysis
+
 This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.
 
 Type in the search bar _Commitent Analysis_. The following options are available on the open page:
@@ -2051,29 +2267,6 @@ You can print balance to date for all customers, by customer posting groups or y
 
 By clicking the button _Preview_ on the request page, the report will be presented.
 
-## 🔹 Customer-IOP
-
-Customer - IOP is a report that shows customer's invoices that are partially paid or not paid.
-
-Type in the search bar Customer - IOP. The following options are available on the open page:
-
-**Options**:
-- _**Show Customers Without Open Entries:**_ show customers without open entries in the report.
-- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
-
-**Filter: Customer** 
-- **_No_:** choose customer no. if needed.
-
-**Filter totals by:**
-- **_Date Filter:_** enter period for a date that entries should be printed.
-- _**Customer Posting Group Filter:**_ choose customer posting groups that you want to filter when printing report.
-
-Choose _Print_ or _Preview_ action to print or show a document.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-995a2d60-878b-4dc4-990c-a41a8f9f1eeb.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a07565bb-5cec-47b5-b98e-7ce31a6db994.png)
-
 ## 🔹 NPS-Customer Balance to Date
 
 This report helps to inquire information about balance per customer on the specific date. 
@@ -2110,41 +2303,6 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
-## 🔹 NPS Customer - Detail Trial Balance
-
-Shows a detail trial balance with entries for selected customers for a selected period. This report provides with further details on Customer balance accounts. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. The report can be used at the close of an accounting period, for example, or for an audit.
-
-Type in the search bar _NPS Customer - Detail Trial Balance_. The following options are available on the open page:
-
-**Options:**
-
-**_Show amounts in LCY:_** Place a check mark in the check box if you want amounts in the report to be displayed in LCY.
-
-**_New page per customer:_** Place a check mark in the check box if you want each customer's detail trial balance to be printed on a separate page.
-
-**_Exclude Customers That Have a Balance Only:_** Place a check mark in the check box if you want entries displayed for customers that have a balance but do not have a net change during the selected time period.
-
-**Filter: Customer**
-
-**_No:_** choose customer no. if necessary
-
-**Filter totals by:**
-
-**_Customer Posting Group Filter_**: choose vendor posting groups that you want to filter when printing report
-
-**_Date Filter:_** enter period for a date that entries should be printed
-
-You can print balance to date for all customers, by vendor posting groups or you can choose only one.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-20c526aa-dc03-461e-bbf4-b6a81a63ff60.png)
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-96621847-4172-4904-8327-65e94ed98651.png)
-
-Differences from standard reports
-Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
-
 ## 🔹 NPS Customer-Sales-List
 
 This report shows sales per customer within time period.
@@ -2175,40 +2333,6 @@ By clicking the button _Preview_ on the request page, the report will be present
 
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
-
-## 🔹 NPS Customer-Summary Aging Simp
-
-This report shows a list of the customers' balances due in LCY divided into seven time periods: not overdue; 0-30 days overdue; 31-60 days overdue; 61-90 days overdue; 91-180 days overdue; 181-360 days overdue; and more than 360 days overdue. 
-
-
-The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
-
-Type in the search bar _NPS Customer - Summary Aging Simp._ The following options are available on the open page:
-
-**Options:**
-
-- **_Starting Date_:** Enter a date to specify the beginning of the period covered by the report.
-
-**Filter: _Customer_**
-
-- _No_
-- _Search name_
-- _Statistics Group_
-- _Payment Terms Code_
-
-**_Filter totals by:_**
-
-- _Customer posting group_
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7cabbd73-1025-4807-9c1c-c3d17d7f73b3.png)
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-88fd82bf-bade-4247-b556-4a82210e9247.png)
-
-**Differences from standard reports**
-
-Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter, additional option to print the amount in LCY, customers' balances due in LCY divided into seven time periods (added 181-360 days overdue; and more than 360 days overdue).
 
 ## 🔹 NPS Customer-Trial Balance
 
@@ -2241,56 +2365,6 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
-## 🔹 NPS Inventory-Transaction Detail
-
-This report shows the value and quantity changes in the condition of items by locations and document numbers.
-The changes of items can be tracked by their seral numbers / lots.
-
-The report can be used to manage the issuance of reminders or to prepare liquidity analyses.
-
-Type in the search bar _NPS Inventory - Transaction Detail_. The following options are available on the open page:
-
-**Options:**
-
-- _New Page per Item_: 
-- _Sort by Date_: 
-- _Show output at actual prices_: 
-- _Show Summary_:
-- _Hide Transit Location_: 
-- _Show items without entries_:
-
-**Filter: _Item_**
-
-- _No_
-- _Description_
-- _Assembly BOM_
-- _Inventory Posting Group_
-
-**_Filter totals by_:**
-
-- _Date Filter_
-
-**Filter: Item Ledger Entry**
-- _Entry Type_
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-_Differences from standard reports_
-
-Added columns: 
-- _Serial No._
-- _Code_
-- _Client Name_
-- _Location_
-- _Inventory_
-- _Price_
-- _Increases Value_
-- _Decreases Value_ 
-- _Inventory Value_
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-18a30a31-f56e-49ab-8a0a-4fc3e6572610.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3c7e50be-22ee-4db8-99da-90ff6661162c.png)
 
 ## 🔹 NPS Trial Balance With Start Balance
 
@@ -2469,7 +2543,6 @@ Type in the search bar NPS Vendor - Summary Aging Simp. The following options ar
 By clicking the button _Preview_ on the request page, the report will be presented.
 
 
-
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bc40b7f2-7400-47ba-a2d9-19ce588e3371.png)
 
 _Differences from standard reports_
@@ -2505,55 +2578,7 @@ _ Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
 
 
-## 🔹 Purchase Price Calculation 
 
-The purchase calculation shows the item charge costs associated with that receipt as well as the unit cost
-LVT (domestic currency) and DVT (foreign currency).
-
-This report can be printed from the _**Posted Purchase Receipt Document**_.
-
-Type in the search bar _Posted Purchase Receipt Document_. On the open list click on the _Posted Purchase Receipt Document Number_ to print the report. At the _Actions_ tab select _Purchase Price Calculation_. 
-
-The following options are available on the open page:
-
-- _Show Value Entries_ 
-- _Show amounts in ACY_
-
-**Filter Purch. Rcpt. Line**
-- _Document No._
-
-Choose _Print_ or _Preview_ action to print or show a document.
-
-
-## 🔹 Stock List
-
-Stock list is a report that shows the availability of items by location in the quantity expressed in their units of measure.
-The availability of items can be tracked by their serial numbers / lots.
-
-Type in the search bar _Stock List_. The following options are available on the open page:
-
-**Options:**
-- _On Date:_ choose the date.
-- _Show Items Without Inventory_
-- _Show Item Tracking_
-- _Show Item Variant_
-- _Show Variants And Tracking_
-- _Show Bin Content_
-- _Show Low Details_
-
-**Filter: Item**
-- _No_
-- _Item Category Code_
-
-**Filter totals by:** 
-- Location Filter
-- Bin Filter
-
-Choose _Print_ or _Preview_ action to print or show a document.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b29d93ec-5144-4c77-b8a9-af50a73bc6ab.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bbb0c1d5-bdc9-4b95-8d7d-919d9ea5f89f.png)
 
 ## 🔹 Vendor-Detail Trial Bal. in Curr. and LVT
 
@@ -2588,32 +2613,8 @@ You can print balance to date for all vendors, by vendor posting groups or you c
 
 By clicking the button _Preview_ on the request page, the report will be presented.
 
-## 🔹 Vendor-IOP
-
-Vendor - IOP is a report that shows vendor's invoices that are partially paid or not paid.
-
-Type in the search bar Vendor - IOP. The following options are available on the open page:
-
-**Options**:
-- _**Show Vendors Without Open Entries:**_ show vendors without open entries in the report.
-- **_Show Amounts in LCY:_** set field to print all amounts on a report in LCY. If the field is not set, amounts on reports are shown in foreign currency and in domestic currency, both.
-
-**Filter: Vendor** 
-- **_No_:** choose vendor no. if needed.
-
-**Filter totals by:**
-- **_Date Filter:_** enter period for a date that entries should be printed.
-- _**Vendor Posting Group Filter:**_ choose vendor posting groups that you want to filter when printing report.
-
-Choose _Print_ or _Preview_ action to print or show a document.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-59063f5b-2eb8-43a2-a2c4-37ea9860f663.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6282561c-a28c-4f04-b030-3a288f40b802.png)
-
 # 🔶 Reverse
 ## 🔹 Inventory reverse preview
-
 
 In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
 
