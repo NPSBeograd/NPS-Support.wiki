@@ -1315,27 +1315,6 @@ The Credit Reference No field will also be filled in on the statement. When impo
 
 # 🔶 Fixed Assets Management
 
-## 🔹 FA Details 
-
-Functionality is enabled for overview and analyses of Fixed assets posting transactions types and dates such as: preparation, activation, depreciation, acquisition cost, maintenance, insurance.
-1.	Open Fixed asset details report and set filters:
-
-2. _Options_:
--	_Depreciation book_: choose entries to print
--	_New page per asset_: check if yes
--	_Include reversed entries_: check for reversed entries in report
--	_Starting date, Ending date_: enter to define period for your report
-
-3. _FA filters_: 
--	_No_: if you want to choose one, or a few fixed assets
--	_FA_ class code: FA group listed by class code
--	_FA subclass code_: FA group listed by subclass code
--	_Budgeted asset_: choose whether to show budgeted fixed assets
-
-Some of the additional filters to use for your report optimisation are _Acquisition date, FA posting group, FA posting date filter, Location code, Under maintenance etc_.
-
-The report can be printed, reviewed, or sent to pdf, Word or Excel format for further analyses.
-
 ## 🔹 FA History
 
 Functionality enables tracking of Fixed assets location and responsible employee/customer changes. 
@@ -1405,6 +1384,27 @@ As previously mentioned, it is necessary to post FA purchase differently if your
 1.	For FA activation go to FA list, select the FA for activation and choose button “_Activate Fixed asset_” on the Action ribbon
 2.	The same action is possible within FA card through Actions – “_Activate Fixed asset_”
 3.	This posting creates two FA/GL journal lines, for each fixed asset and two FA and G/L entries accordingly. This amount transfers from FA preparation account to FA Acquisition account, and FA is ready in use
+
+## 🔹 FA Details 
+
+Functionality is enabled for overview and analyses of Fixed assets posting transactions types and dates such as: preparation, activation, depreciation, acquisition cost, maintenance, insurance.
+1.	Open Fixed asset details report and set filters:
+
+2. _Options_:
+-	_Depreciation book_: choose entries to print
+-	_New page per asset_: check if yes
+-	_Include reversed entries_: check for reversed entries in report
+-	_Starting date, Ending date_: enter to define period for your report
+
+3. _FA filters_: 
+-	_No_: if you want to choose one, or a few fixed assets
+-	_FA_ class code: FA group listed by class code
+-	_FA subclass code_: FA group listed by subclass code
+-	_Budgeted asset_: choose whether to show budgeted fixed assets
+
+Some of the additional filters to use for your report optimisation are _Acquisition date, FA posting group, FA posting date filter, Location code, Under maintenance etc_.
+
+The report can be printed, reviewed, or sent to pdf, Word or Excel format for further analyses.
 
 ## 🔹 Set depreciation on FA classes and subclasses
 
