@@ -111,8 +111,8 @@ After which a new Action called Installment calculator is initiated, in which yo
 This functionality is used in the same manner for both sale and purchase.
 After entering all the necessary data, in the header and lines of the document in the Invoicing tab, you need to select the code for the payment terms code that we have created earlier. If is necessary you can change the number of installments, level of installments or the due date in the document by clicking on the statistic; in the Installments tab it is possible to make any required changes before posting document. After posting, the same number of customer-vendor entries is being created as per the number of installments, with different due dates.
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_3-99246eef-6bf4-420f-bb5c-d607763a8d6f.png)
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/Screenshot_4-8f4877c9-8236-4a61-9bc5-d94168816572.png)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/281be75a-8045-4509-adb3-ea5eacba119a)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c818e670-f76b-410d-a6f1-1d1d2f4d3512)
 
 ## 🔹 CCV - Contact Customer Vendor same No
 
