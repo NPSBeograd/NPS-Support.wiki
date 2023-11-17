@@ -1315,6 +1315,7 @@ The Credit Reference No field will also be filled in on the statement. When impo
 
 # 🔶 Fixed Assets Management
 
+## 🔹 FA Details 
 
 Functionality is enabled for overview and analyses of Fixed assets posting transactions types and dates such as: preparation, activation, depreciation, acquisition cost, maintenance, insurance.
 1.	Open Fixed asset details report and set filters:
