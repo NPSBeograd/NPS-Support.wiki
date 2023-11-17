@@ -193,6 +193,22 @@ Our reporting functionality provides you with such tools and simplifies your eve
 |[Commitment Analysis Summary](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis-summary)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: starting balance, debit amount, credit amount, not due and overdue amounts.||
 |[Commitment Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-commitent-analysis)| This report shows the analysis of Customers, Vendors, Bank Accounts, Employees, Fixed Assets distributed by G/L accounts. The report presents the following data: debit amount, credit amount, remaining amount and balance by document numbers.||
 
+## 🔹 PHI - Physical inventory posting
+
+This functionality secures possibility to check for inventories on hand and compare them with real inventories count, with the purpose of posting discovered surplus or shortage.
+
+Also, it provides possibility to reclassify items, regarding changing items dimension, location code, serial no., lot no. or variant.
+
+**In this section:**
+
+
+|  **Feature**|  **Description**|  **Release**|
+|--|--|--|
+| [Physical inventory posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-posting-2) | Physical inventories calculation and comparison to items on hand, posting of surpluses or shortages |  |
+| [Item reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-items-reclassification-journals) | Items reclassification, change of dimensions, tracking codes, variants or location codes |  |
+|[Physical inventory orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-order)|Inventories can be counted multiple times for one order/location, for example when item groups need to be assigned to different employees.||
+
+
 
 ## 🔹 Advanced Exchange Rates
 
@@ -661,20 +677,6 @@ Gen. bus. Posting group is to be created for transfer orders. It can be set up o
 5.	Fill in Transfer order lines, post the shipment and receipt. Two documents will be created: Transfer order shipment and Transfer order receipt
 6.	Item ledger entries will be posted with Transfer gen. bus. posting group, as defined in header of the transfer order document
 
-## 🔹 Physical inventory posting
-
-This functionality secures possibility to check for inventories on hand and compare them with real inventories count, with the purpose of posting discovered surplus or shortage.
-
-Also, it provides possibility to reclassify items, regarding changing items dimension, location code, serial no., lot no. or variant.
-
-**In this section:**
-
-
-|  **Feature**|  **Description**|  **Release**|
-|--|--|--|
-| [Physical inventory posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-posting-2) | Physical inventories calculation and comparison to items on hand, posting of surpluses or shortages |  |
-| [Item reclassification](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-items-reclassification-journals) | Items reclassification, change of dimensions, tracking codes, variants or location codes |  |
-|[Physical inventory orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-physical-inventory-order)|Inventories can be counted multiple times for one order/location, for example when item groups need to be assigned to different employees.||
 
 ## 🔹 Prepayment
 
