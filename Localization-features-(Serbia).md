@@ -2589,25 +2589,6 @@ Type in the search bar _Commitent Analysis Summary_. The following options are a
 Choose _Print_ or _Preview_ action to print or show a document.
 
 # 🔶 Reverse
-## 🔹 Inventory reverse preview
-
-In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c465c6a1-1ff5-4964-8a74-cf42b9228a0b.png)
-
-1. Search for this report and choose filters:
-1. _Options–Print details_: choose "Yes" if needed to print even posted shipment/receipt reverse numbers and lines. If not, it will only show item quantity assigned with the source type
-1. _No_.: number of posted reverse shipment
-1. _Source type_: Employee, Customer or Vendor
-1. _Location code_: choose one of the locations, for employees, customers or vendors
-1. _Item no._: if we want to check for the reverse order details for particular item no.
-1. _Posting date_: it is possible to filter by posting date
-
-Among all filters, Location code is obligatory for report processing. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-af90079f-1c2d-4349-8b76-7bcbf8ebfbe3.png) 
-
-As usual, there is an option to Send to, Print or Preview the report.
 
 ## 🔹 Reverse orders
 
@@ -2618,17 +2599,11 @@ The field „Location for outside goods“ is to be set with the value of source
 
 _Example_: If our location is for Employees, and we want to transfer Minor assets, this item posting group has to be defined as in correlation with Employees location
 
-
-
 |Location code  |  Inventories posting group |Inventory account  |
 |--|--|--|
 |  EMPL_LOC|Minor assets  | 10100 |
 
-
-
-
 ### ▪️ **How to create Reverse order:**
-
 
 Go to search and find Reverse order list and select _New_. There is a set of fields to enter data:
 
@@ -2646,7 +2621,6 @@ Next step is to choose source no – employee, vendor or customer number.
 1. _Posting date_: the date when item release is posted
 _Return date_: the date when item is expected to be returned from employee, customer or vendor
 
-
 With reverse order header completed, next is to add items for transfer in Reverse lines tab:  
 
 1. _Item no_.: choose item
@@ -2654,7 +2628,6 @@ With reverse order header completed, next is to add items for transfer in Revers
 1. _Unit of measure code_: write in unit of measure code 
 
 _Note_: When assigning item with tracing by lot or serial number, it is necessary to fill in tracing lines (_Lines – Item tracking lines – shipment)_
-
 
 ### ▪️ **Releasing items – posted reverse shipment:**
 After you have assigned items to specific source type and location accordingly, the next step is posting on path _Process – Post – Ship._
@@ -2674,6 +2647,26 @@ As a result, our reverse order is being deleted, since the process circle is com
 1. The quantity of items returned from source type _In-transit_ location
 1. "Placing" this quantity to initial _Transfer-from_ location.
 There is an option to print _Posted reverse receipts_, accordingly. 
+
+## 🔹 Inventory reverse preview
+
+In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c465c6a1-1ff5-4964-8a74-cf42b9228a0b.png)
+
+1. Search for this report and choose filters:
+1. _Options–Print details_: choose "Yes" if needed to print even posted shipment/receipt reverse numbers and lines. If not, it will only show item quantity assigned with the source type
+1. _No_.: number of posted reverse shipment
+1. _Source type_: Employee, Customer or Vendor
+1. _Location code_: choose one of the locations, for employees, customers or vendors
+1. _Item no._: if we want to check for the reverse order details for particular item no.
+1. _Posting date_: it is possible to filter by posting date
+
+Among all filters, Location code is obligatory for report processing. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-af90079f-1c2d-4349-8b76-7bcbf8ebfbe3.png) 
+
+As usual, there is an option to Send to, Print or Preview the report.
 
 # 🔶 VAT-Management
 
