@@ -2293,78 +2293,8 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter
 
-## 🔹 Detail Trial-Bal. in Curr. and LVT.
 
-Shows a detail trial balance in currency and LVT with entries for selected customers during a selected period. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. 
-
-Each transaction is shown by the document type such as Payment, Invoice, Credit Memo, Finance Charge Credit Memo.
-
-Type in the search bar _Customer - Detail Trial Bal. in Curr. and LVT._ The following options are available on the open page:
-
-**Options**:
-
-- **_New Page per Customer:_** set a field to print each customer on a separate page in case two or more are included in the report.
-
-- **_Show Foreign Exchange Diff._** 
-
-- **_Show Summary_** 
-
-**Filter: Customer** 
-
-- **_No_:** choose customer no. if necessary
-
-**Filter: Customer Ledger Entry**
-
-- **_Document Type:_** mark document type from list
-- **_Customer Posting Group:_** choose customer posting group
-
-**Filter totals by:**
-
-- **_Date Filter:_** enter period for a date that entries should be printed
-
-You can print balance to date for all customers, by customer posting groups or you can choose only one.
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-
-## 🔹 NPS Trial Balance With Start Balance
-
-This report shows Credit and Debit Balance, Net Charge and Net Charge Balance for each G/L Account, group and class of G/L Accounts on the specific date.
-
-Type in the search bar _NPS Trial Balance With Start Balance_. The following options are available on the open page:
-
-**Options:**
-- _Data Filter_
-- _Rounding Factor_
-- _Skip account without Net Change_
-- _Print to Excel_
-
-**Filter: G/L Account**
-
-- _No_
-- _Account Type_ _(Posting, Heading, Total, Begin-Total, End-Total)_
-
-**Filter totals by:**
-
-- _Dimension_
-- _Budget_ 
-
-Choose _Print_ or _Preview_ action to print or show a document.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8af71057-9143-48ae-9f1e-14eca940e781.png)
-
-_Differences from standard reports_
-
-Added options:
-- _Rounding Factor_
-- _Skip Account without Net Change_
-- _Print to Excel_
-
-Added columns: _Start Balance_, _Net Change Balance_.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4d792b66-a53e-46be-853e-92a7bfcd7cc6.png)
-
-## 🔹 NPS Vendor-Balance to Date
+## 🔹 NPS Vendor - Balance to Date
 
 This report helps to inquire information about balance per vendor on the specific date. It shows all the vendors that have open balance. The report can, for example, be used at the close of an accounting period or fiscal year.
 
@@ -2404,7 +2334,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
 
-## 🔹 NPS Vendor-Detail Trial Balance
+## 🔹 NPS Vendor - Detail Trial Balance
 
 Shows a detail trial balance with entries for selected vendors during a selected period. This report provides further details on vendor balance accounts. It also comes with enhanced possibility of viewing vendor ledger entries by vendor posting group. 
 
@@ -2432,7 +2362,6 @@ Type in the search bar NPS Vendor - Detail Trial Balance. The following options 
 
 - **_Date Filter:_** enter period for a date that entries should be printed
 
-
 You can print balance to date for all vendors, by vendor posting groups or you can choose only one.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4e82e627-c659-44aa-8850-5c04203ec9a5.png)
@@ -2442,7 +2371,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
 
-## 🔹 NPS Vendor-Purchase List
+## 🔹 NPS Vendor - Purchase List
 
 This is a useful report with attention to all the purchases within the certain time period, summarized per vendor.
 
@@ -2477,7 +2406,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
 
-## 🔹 NPS Vendor-Summary Aging Simp
+## 🔹 NPS Vendor - Summary Aging Simp
 
 This report shows a list of the vendors' balances due in LCY divided into seven time periods: not overdue; 0-30 days overdue; 31-60 days overdue; 61-90 days overdue; 91-180 days overdue; 181-360 days overdue; and more than 360 days overdue.
 
@@ -2509,7 +2438,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter, additional option to print the amount in LCY, vendors' balances due in LCY divided into seven time periods (added 181-360 days overdue; and more than 360 days overdue).
 
-## 🔹 NPS Vendor-Trial Balance
+## 🔹 NPS Vendor - Trial Balance
 
 This report shows the balance in the beginning of the selected period, net changes recorded within the period and ending balance. Amounts are shown in LCY. It shows changes on both Debit and Credit side. 
 
@@ -2538,7 +2467,45 @@ By clicking the button _Preview_ on the request page, the report will be present
 _ Differences from standard reports_
 Vendor posting group filtering enabled, the report shows the amount relative to the set of vendor posting group filter.
 
-## 🔹 Vendor-Detail Trial Bal. in Curr. and LVT
+## 🔹 NPS Trial Balance With Start Balance
+
+This report shows Credit and Debit Balance, Net Charge and Net Charge Balance for each G/L Account, group and class of G/L Accounts on the specific date.
+
+Type in the search bar _NPS Trial Balance With Start Balance_. The following options are available on the open page:
+
+**Options:**
+- _Data Filter_
+- _Rounding Factor_
+- _Skip account without Net Change_
+- _Print to Excel_
+
+**Filter: G/L Account**
+
+- _No_
+- _Account Type_ _(Posting, Heading, Total, Begin-Total, End-Total)_
+
+**Filter totals by:**
+
+- _Dimension_
+- _Budget_ 
+
+Choose _Print_ or _Preview_ action to print or show a document.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8af71057-9143-48ae-9f1e-14eca940e781.png)
+
+_Differences from standard reports_
+
+Added options:
+- _Rounding Factor_
+- _Skip Account without Net Change_
+- _Print to Excel_
+
+Added columns: _Start Balance_, _Net Change Balance_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4d792b66-a53e-46be-853e-92a7bfcd7cc6.png)
+
+
+## 🔹 Vendor - Detail Trial Bal. in Curr. and LVT
 
 Shows a detail trial balance in currency and LVT with entries for selected vendors during a selected period. It also comes with enhanced possibility of viewing vendor ledger entries by vendor posting group. 
 
@@ -2568,6 +2535,39 @@ Type in the search bar _Vendor - Detail Trial Bal. in Curr. and LVT._ The follow
 - **_Date Filter:_** enter period for a date that entries should be printed
 
 You can print balance to date for all vendors, by vendor posting groups or you can choose only one.
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+## 🔹 Customer - Detail Trial-Bal. in Curr. and LVT.
+
+Shows a detail trial balance in currency and LVT with entries for selected customers during a selected period. It also comes with enhanced possibility of viewing customer ledger entries by customer posting group. 
+
+Each transaction is shown by the document type such as Payment, Invoice, Credit Memo, Finance Charge Credit Memo.
+
+Type in the search bar _Customer - Detail Trial Bal. in Curr. and LVT._ The following options are available on the open page:
+
+**Options**:
+
+- **_New Page per Customer:_** set a field to print each customer on a separate page in case two or more are included in the report.
+
+- **_Show Foreign Exchange Diff._** 
+
+- **_Show Summary_** 
+
+**Filter: Customer** 
+
+- **_No_:** choose customer no. if necessary
+
+**Filter: Customer Ledger Entry**
+
+- **_Document Type:_** mark document type from list
+- **_Customer Posting Group:_** choose customer posting group
+
+**Filter totals by:**
+
+- **_Date Filter:_** enter period for a date that entries should be printed
+
+You can print balance to date for all customers, by customer posting groups or you can choose only one.
 
 By clicking the button _Preview_ on the request page, the report will be presented.
 
