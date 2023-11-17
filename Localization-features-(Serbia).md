@@ -2226,6 +2226,42 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
+## 🔹 NPS-Customer Balance to Date
+
+This report helps to inquire information about balance per customer on the specific date. 
+It shows all the customers that have open balance. The report can, for example, be used at the close of an accounting period or fiscal year.
+
+Enhancements comes with the option for filtering by _Customer Posting Group_.
+
+Type in the search bar _NPS Customer - Balance to Date_. The following options are available on the open page:
+
+**Options:**
+
+- **_Ending Date:_** Specifies the last date until which information in the report is shown. Choose ending date, this option is required.
+- **_Show amounts in LCY:_** Specifies if amounts in the report are displayed in LCY. Check if needed, if you leave the check box blank, amounts are shown in foreign currencies.
+- **_New page per customer:_** Specifies if each customer balance is printed on a separate page, in case two or more customers are included in the report.
+- **_Include Unapplied Entries:_** Specifies if unapplied entries are included in the report.
+- **_Show Entries with Zero Balance:_** Specifies if the report must include entries with a balance of 0. By default, the report only includes entries with positive or negative balance.
+
+**Filter: Customer**
+
+- _No_
+- _Blocked_
+- _Search name_
+
+**Filter totals by:** 
+- _Customer posting group_
+- _Date_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f740f7c4-c793-4be5-b85f-ec4af0a774df.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-570b5a69-423b-4149-8c64-a44d746b4061.png)
+
+_Differences from standard reports_
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
+
 ## 🔹 NPS Customer - Trial Balance
 
 This report shows a detail balance for selected customers. You can use the report to verify that the balance for a customer posting group is equal to the balance on the corresponding G/L account on a certain date. It shows changes on both Debit and Credit side. It shows the balance at the beginning and the end of the period among with Net changes in between.
@@ -2329,44 +2365,6 @@ Type in the search bar _Customer - Detail Trial Bal. in Curr. and LVT._ The foll
 You can print balance to date for all customers, by customer posting groups or you can choose only one.
 
 By clicking the button _Preview_ on the request page, the report will be presented.
-
-## 🔹 NPS-Customer Balance to Date
-
-This report helps to inquire information about balance per customer on the specific date. 
-It shows all the customers that have open balance. The report can, for example, be used at the close of an accounting period or fiscal year.
-
-Enhancements comes with the option for filtering by _Customer Posting Group_.
-
-Type in the search bar _NPS Customer - Balance to Date_. The following options are available on the open page:
-
-**Options:**
-
-- **_Ending Date:_** Specifies the last date until which information in the report is shown. Choose ending date, this option is required.
-- **_Show amounts in LCY:_** Specifies if amounts in the report are displayed in LCY. Check if needed, if you leave the check box blank, amounts are shown in foreign currencies.
-- **_New page per customer:_** Specifies if each customer balance is printed on a separate page, in case two or more customers are included in the report.
-- **_Include Unapplied Entries:_** Specifies if unapplied entries are included in the report.
-- **_Show Entries with Zero Balance:_** Specifies if the report must include entries with a balance of 0. By default, the report only includes entries with positive or negative balance.
-
-**Filter: Customer**
-
-- _No_
-- _Blocked_
-- _Search name_
-
-**Filter totals by:** 
-- _Customer posting group_
-- _Date_
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f740f7c4-c793-4be5-b85f-ec4af0a774df.png)
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-570b5a69-423b-4149-8c64-a44d746b4061.png)
-
-_Differences from standard reports_
-Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
-
-
 
 
 ## 🔹 NPS Trial Balance With Start Balance
