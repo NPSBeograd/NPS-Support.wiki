@@ -685,8 +685,8 @@ This processing should be started if the Customer was first created from the Cus
 
 Contact with the same number as the Customer is now in the contact list.
 
-
 ##  🔹 Create Contacts from Vendors
+
 This processing should be started if the Vendor was first created from the Vendor table and the Customer/Vendor same No. setting was not active (if the setting is active, the contact would be created automatically). So, the Vendor (which was entered before the setting) should also be in the contact list. To ensure this, it is necessary to make the previously described settings, and then start processing:
 
 1. In the quick search type: Create Contact from Vendors
@@ -746,6 +746,24 @@ Customer/Vendor templates are used to map the data from the contact to the Custo
 ###  ▪️ Setup
 Typically, the system offers templates that are created on **_Contact Conversion Templates_** only when creating a customer from a contact card. In order to be able to use appropriate templates for both Customers and Vendors, it is necessary to enable this functionality first. In the quick search, type _**Feature Management**_, in the newly opened window it is necessary to enable the option _**Feature Update: Conversion templates to convert contacts to vendors and employees**_
 
+### ▪️ Vendor templates
+
+ Setup
+
+1. In the quick search type _**Vendor templates**_
+2. Choose New
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-51bb566d-4c4e-45ae-b1f7-0e606a574e1d.png)
+
+3. On _**the _**General tab**_**_ enter Code, Description, Contact Type
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1c13600d-6ec0-4da0-9b7f-74301b908f68.png)
+
+4. On _**the Invoicing tab**_ enter appropriate posting details (such as Gen.Bus.Posting Group, VAT Bus. Posting Group, Customer Posting Group)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-abfd0455-0087-47c7-9da2-efb3b78988e5.png)
+
+5. On **_the Payments tab_** enter the payment settings.
 
 ### ▪️ Customer templates
 
@@ -767,29 +785,9 @@ Setup
 
 5. On **_the Payments tab_** enter the payment settings.
 
-### ▪️ Vendor templates
-
- Setup
-
-1. In the quick search type _**Vendor templates**_
-2. Choose New
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-51bb566d-4c4e-45ae-b1f7-0e606a574e1d.png)
-
-3. On _**the _**General tab**_**_ enter Code, Description, Contact Type
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1c13600d-6ec0-4da0-9b7f-74301b908f68.png)
-
-4. On _**the Invoicing tab**_ enter appropriate posting details (such as Gen.Bus.Posting Group, VAT Bus. Posting Group, Customer Posting Group)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-abfd0455-0087-47c7-9da2-efb3b78988e5.png)
-
-5. On **_the Payments tab_** enter the payment settings.
-
 #  🔶 Cash-Desk
 
 ##  🔹 Cash desk settings
-
 
 The path is as follows:
 
@@ -853,6 +851,31 @@ In order to print the Receipt Cash payment, it is done on reports.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a2afc73-d2c6-43b3-bf7f-848f34d77b70.png)
 
+
+## 🔹 Correction Select Lines and Reverse
+
+It is necessary to create a new Cash Order, where the correction is made. Select lines gives us lines that you can choose. You choose what needs to be corrected.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f0e3689c-21b1-4342-b210-e0ecaa7c54b0.png)
+
+If you want to Revers the entire cash order, you do it on posted cash orders. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-841828b4-d42f-415e-937c-97a6dc10ef16.png)
+
+
+## 🔹 Closed and Post Cash Report
+
+After entering all transactions, it is necessary to change the status of the Cash Report to "closed".
+When the Receipt/Withdrawal order is posted, the Chas Report can be closed.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e8d891d3-1461-4e1f-ab42-de4f8281a43a.png)
+
+If some corrections are needed, the Chas Report can be reopen via the Reopen function. 
+
+The Cash Report can be printed by clicking on the print function.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b7a2a681-4bcd-4b22-a81a-5a40d322a17f.png)
+
 ## 🔹 Cash Withdrawal List
 
 Go to search bar and enter Cash Withdrawal List there and click on New.
@@ -874,31 +897,75 @@ When the receipt and withdrawal transactions are made, they can be seen on the C
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-26423b40-5280-49d2-9fd6-49f2b6a28de2.png)
 
 
-
-## 🔹 Closed and Post Cash Report
-
-After entering all transactions, it is necessary to change the status of the Cash Report to "closed".
-When the Receipt/Withdrawal order is posted, the Chas Report can be closed.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e8d891d3-1461-4e1f-ab42-de4f8281a43a.png)
-
-If some corrections are needed, the Chas Report can be reopen via the Reopen function. 
-
-The Cash Report can be printed by clicking on the print function.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b7a2a681-4bcd-4b22-a81a-5a40d322a17f.png)
-
-## 🔹 Correction Select Lines and Reverse
-
-It is necessary to create a new Cash Order, where the correction is made. Select lines gives us lines that you can choose. You choose what needs to be corrected.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f0e3689c-21b1-4342-b210-e0ecaa7c54b0.png)
-
-If you want to Revers the entire cash order, you do it on posted cash orders. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-841828b4-d42f-415e-937c-97a6dc10ef16.png)
-
 # 🔶 Debit Credit Amounts
+
+## 🔹 Change debit credit side
+
+This functionality allows you to change posting side of transactions.
+It is provided to change in Customer ledger entries, Vendor ledger entries, Bank account ledger entries and FA ledger entries.
+
+### ▪️ **How to change debit credit side:**
+
+1. Go to G/L ledger entries
+2. Choose entry you want to change
+3. Go to Actions - Functions - Change debit/credit
+4. It will automatically change side of your entry.
+
+_Example:_
+
+1. Find posted purchase invoice
+2. Choose entries to change side, for example vendor ledger entry
+3. Check if it is adjusted in Vendor ledger entries
+
+## 🔹 Red reversal posting
+
+Sometimes a user wants to _Undo_ shipment or a receipt. In these cases, it is more suitable to post this undo as **red reversal**, causing opposite sign transaction on the same side, instead of making new net change entry on the related account.
+
+**General Ledger Setup**
+
+To use this functionality, you need to set up some fields on table General Ledger Setup.
+
+1.	Open General Ledger Setup.
+2.	On field Show Amounts on General tab choose the option All Amounts.
+
+To simplify, in a standard transaction posting, take Purchase credit memo as an example. Without this option, posting entries would show:
+
+|**G/L account**| **Debit amount** |  **Credit amount**|
+|--|--|--|
+| 53100 | -100,00 |  -|
+|43500| 100,00 | -|
+
+If you choose and activate _Correction_ on the Purchase credit memo general tab, posting will change:
+
+|**G/L account**| **Debit amount** |  **Credit amount**|
+|--|--|--|
+| 53100 | -100,00 |  -|
+| 43500 | - |-100,00  |
+
+It posts correction of vendor balance account on the same credit side, with minus as an opposite sign of the original invoicing posting.
+
+_Note_: In this example assumption is that our cost account 53100 has already set up posting only on debit side, as cost account usually have. 
+
+**Example with inventories**
+
+The same functionality will correct posting on the same side, without creating new net change.
+Bellow you will find the example for Purchase credit memo.
+
+_Purchase credit memo (inventories)_
+
+
+|**Account number**|  **Debit amount**| **Credit amount** |
+|--|--|--|
+| 43500 | - | -1200 |
+|27000|-200|-|
+|13200|-|1000|
+|13009|1000|
+|13000|-1000|-|
+
+_13200 - Inventory account;
+13009 - Inventory adjustment account;
+13000 - Purchase account_
+
 
 ## 🔹 "One-side"-posting
 
@@ -946,12 +1013,10 @@ Let’s set up one example by choosing G/L account that has a set up to post onl
 |51201	  |-	 | 100,00	 |70000  |
 
 
-
 **Check Ledger Entries**
 
 1.	Open General Ledger Entries.
 2.	Check if the amount is posted on Debit Amount (as a negative amount), which was set on G/L Account Card as default posting.
-
 
 |**G/L Account**  | **Debit Amount** | **Credit Amount** |
 |--|--|--|
@@ -1000,80 +1065,6 @@ If your Purchase credit memo account is set to have posting only on debit side, 
 |--|--|--|
 |53100| -100,00 | - |
 | 43500 | 100,00 |  -|
-
-## 🔹 Change debit credit side
-
-This functionality allows you to change posting side of transactions.
-It is provided to change in Customer ledger entries, Vendor ledger entries, Bank account ledger entries and FA ledger entries.
-
-### ▪️ **How to change debit credit side:**
-
-1. Go to G/L ledger entries
-2. Choose entry you want to change
-3. Go to Actions - Functions - Change debit/credit
-4. It will automatically change side of your entry.
-
-_Example:_
-
-1. Find posted purchase invoice
-2. Choose entries to change side, for example vendor ledger entry
-3. Check if it is adjusted in Vendor ledger entries
-
-## 🔹 Red reversal posting
-
-Sometimes a user wants to _Undo_ shipment or a receipt. In these cases, it is more suitable to post this undo as **red reversal**, causing opposite sign transaction on the same side, instead of making new net change entry on the related account.
-
-**General Ledger Setup**
-
-To use this functionality, you need to set up some fields on table General Ledger Setup.
-
-1.	Open General Ledger Setup.
-2.	On field Show Amounts on General tab choose the option All Amounts.
-
-To simplify, in a standard transaction posting, take Purchase credit memo as an example. Without this option, posting entries would show:
-
-
-|**G/L account**| **Debit amount** |  **Credit amount**|
-|--|--|--|
-| 53100 | -100,00 |  -|
-|43500| 100,00 | -|
-
-
-If you choose and activate _Correction_ on the Purchase credit memo general tab, posting will change:
-
-
-|**G/L account**| **Debit amount** |  **Credit amount**|
-|--|--|--|
-| 53100 | -100,00 |  -|
-| 43500 | - |-100,00  |
-
-
-
-
-It posts correction of vendor balance account on the same credit side, with minus as an opposite sign of the original invoicing posting.
-
-_Note_: In this example assumption is that our cost account 53100 has already set up posting only on debit side, as cost account usually have. 
-
-
-**Example with inventories**
-
-The same functionality will correct posting on the same side, without creating new net change.
-Bellow you will find the example for Purchase credit memo.
-
-_Purchase credit memo (inventories)_
-
-
-|**Account number**|  **Debit amount**| **Credit amount** |
-|--|--|--|
-| 43500 | - | -1200 |
-|27000|-200|-|
-|13200|-|1000|
-|13009|1000|
-|13000|-1000|-|
-
-_13200 - Inventory account;
-13009 - Inventory adjustment account;
-13000 - Purchase account_
 
 
 # 🔶 Document Subtypes
