@@ -2161,7 +2161,7 @@ By clicking the button _Preview_ on the request page, the report will be present
 Differences from standard reports
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
-## 🔹 NPS Customer-Summary Aging Simp
+## 🔹 NPS Customer - Summary Aging Simp
 
 This report shows a list of the customers' balances due in LCY divided into seven time periods: not overdue; 0-30 days overdue; 31-60 days overdue; 61-90 days overdue; 91-180 days overdue; 181-360 days overdue; and more than 360 days overdue. 
 
@@ -2194,6 +2194,37 @@ By clicking the button _Preview_ on the request page, the report will be present
 **Differences from standard reports**
 
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter, additional option to print the amount in LCY, customers' balances due in LCY divided into seven time periods (added 181-360 days overdue; and more than 360 days overdue).
+
+## 🔹 NPS Customer - Sales List
+
+This report shows sales per customer within time period.
+
+Enhancements comes with the option for filtering by Customer Posting Group.
+
+Type in the search bar NPS Customer - Sales List. The following options are available on the open page:
+
+**_Options_**:
+
+- **_Amounts (LCY) Greater Than:_** Specifies an amount so that the report will only include those customers to which you have sold more than this amount within the specified dates.
+- _**Hide Address Detail:**_ Place a check mark in the check box if you do not want the report to show address details for each customer.
+
+**Filter: Customer**
+- _**No:**_ enter customer number if desired
+
+**Filter totals by:** 
+- _**Date Filter:**_  to select a time period
+- _**Customer posting group:**_ to select specific customer posting group
+
+It can be processed and previewed without filters. It will show even Customers with 0 LCY balance.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-752e2305-92ca-4f75-bcd9-f3202ecacf81.png)
+
+By clicking the button _Preview_ on the request page, the report will be presented.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d50d149-98cf-467a-b5b2-8b09a0ea540f.png)
+
+_Differences from standard reports_
+Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
 ## 🔹 Commitent Analysis Summary
 
@@ -2303,36 +2334,6 @@ By clicking the button _Preview_ on the request page, the report will be present
 _Differences from standard reports_
 Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
-## 🔹 NPS Customer-Sales-List
-
-This report shows sales per customer within time period.
-
-Enhancements comes with the option for filtering by Customer Posting Group.
-
-Type in the search bar NPS Customer - Sales List. The following options are available on the open page:
-
-**_Options_**:
-
-- **_Amounts (LCY) Greater Than:_** Specifies an amount so that the report will only include those customers to which you have sold more than this amount within the specified dates.
-- _**Hide Address Detail:**_ Place a check mark in the check box if you do not want the report to show address details for each customer.
-
-**Filter: Customer**
-- _**No:**_ enter customer number if desired
-
-**Filter totals by:** 
-- _**Date Filter:**_  to select a time period
-- _**Customer posting group:**_ to select specific customer posting group
-
-It can be processed and previewed without filters. It will show even Customers with 0 LCY balance.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-752e2305-92ca-4f75-bcd9-f3202ecacf81.png)
-
-By clicking the button _Preview_ on the request page, the report will be presented.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d50d149-98cf-467a-b5b2-8b09a0ea540f.png)
-
-_Differences from standard reports_
-Customer posting group filtering enabled, the report shows the amount relative to the set of customer posting group filter.
 
 ## 🔹 NPS Customer-Trial Balance
 
