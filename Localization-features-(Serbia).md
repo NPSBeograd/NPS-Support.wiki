@@ -84,7 +84,7 @@ _6. Customer/vendor bank accounts update_
 | [How to use](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-how-to-use) | In further steps, you will be instructed how to use and adjust it |  |
 | [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-nbs-web-service-integration-2) | Fast way to enter data |  |
 
-## 🔹 Banking and Electronic Payment
+## 🔹 EPE - Banking and Electronic Payment
 
 This functionality is created to help in keeping records of transactions of electronic payments, cash balance and bank account balances. 
 
