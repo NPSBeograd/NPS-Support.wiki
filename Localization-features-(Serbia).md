@@ -1159,7 +1159,7 @@ In cases similar to this one, when one additional cost account is required, it i
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9a1c3627-08d0-407b-869f-df3f11a66803.png)
 
-## 🔹 Double-posting through dimension group values
+## 🔹 Double posting through dimension group values
 
 Double posting accounts can depend on a dimension (Cost centre department or any other dimension). 
 
