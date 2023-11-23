@@ -2028,7 +2028,7 @@ In addition, by local law and regulations, companies are obliged to keep records
 2.	**Search for FA subclasess**: with subclasses there is a possibility to set equal depreciation method and percentage for different FA sublasses within the company. 
 There by selecting the subclass, you automatically define depreciation details for your fixed asset
 
-# 🔶 Debit Credit Amounts
+# 🔶 DCA - Debit Credit Amounts
 
 ## 🔹 Change debit credit side
 
