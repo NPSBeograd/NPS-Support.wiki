@@ -2484,6 +2484,36 @@ Among all filters, Location code is obligatory for report processing.
 
 As usual, there is an option to Send to, Print or Preview the report.
 
+# 🔶 DPS - Double-Posting
+
+## 🔹 Direct double posting on account
+
+Double posting should be active if one transaction (ex. Cost of materials) is to be recorded both on class 5 and class 9, by defining two additional accounts: _Double posting – account and Double posting – balance account_.
+
+In cases similar to this one, when one additional cost account is required, it is easy to define two additional double posting accounts (Double posting-account and Double posting-balance account). As a result, we will have regular G/L entries and additionally, class 9 entries. 
+1.	Go to Chart of accounts and find Account number for double-posting.  Edit Account card, and on the _Posting tab_ activate _Double posting_ option 
+2.	Define _Double posting – account_ and _Double posting – balance account_
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9a1c3627-08d0-407b-869f-df3f11a66803.png)
+
+## 🔹 Double posting through dimension group values
+
+Double posting accounts can depend on a dimension (Cost centre department or any other dimension). 
+
+You can select dimensions to be obligatory for double posting and to set up dimension groups codes for dimensions selected for double posting. Groups are related to dimension values. 
+Needed is to define specific accounts for double posting (class 9) for each dimension group code (warehouse, purchase, sales etc).
+
+If, for example, dimension for obligatory double posting was Cost centre dimension, as a result of this setting every posting on cost accounts brings related posting on debit side of class 9, depending on dimension group value for Cost centre that is used on a document. 
+
+With dimension group value selection, we practically pre-define posting result, meaning to which account will our transaction double-post after we select certain group dimension value.
+It is necessary to adjust dimension settings in order to respect this dependence. 
+
+1.	Go to Dimensions and select dimensions for obligatory double-posting
+2.	Next search for _Dimensions_ page, select _Dimension – Dimension values_ from the ribbon, for dimensions previously selected for double posting
+3.	New page with dimension values will open. On the page, define _Group dimension codes_
+4.	Go to G/L account card – _Navigation – Double posting setup_ and write down account numbers for each group dimension codes 
+
+_Note_: For cost accounts, it is necessary to set dimension posting as required for cost centre.
 
 #  🔶 Cash-Desk
 
@@ -2678,41 +2708,6 @@ As we post our invoice and choose subtype POTZPM in general tab on our sales inv
 
 ## 🔹 Warehouse-Posted-Shipment
 
-# 🔶 Double-Posting
-
-## 🔹 Direct double posting on account
-
-Double posting should be active if one transaction (ex. Cost of materials) is to be recorded both on class 5 and class 9, by defining two additional accounts: _Double posting – account and Double posting – balance account_.
-
-In cases similar to this one, when one additional cost account is required, it is easy to define two additional double posting accounts (Double posting-account and Double posting-balance account). As a result, we will have regular G/L entries and additionally, class 9 entries. 
-1.	Go to Chart of accounts and find Account number for double-posting.  Edit Account card, and on the _Posting tab_ activate _Double posting_ option 
-2.	Define _Double posting – account_ and _Double posting – balance account_
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9a1c3627-08d0-407b-869f-df3f11a66803.png)
-
-## 🔹 Double posting through dimension group values
-
-Double posting accounts can depend on a dimension (Cost centre department or any other dimension). 
-
-You can select dimensions to be obligatory for double posting and to set up dimension groups codes for dimensions selected for double posting. Groups are related to dimension values. 
-Needed is to define specific accounts for double posting (class 9) for each dimension group code (warehouse, purchase, sales etc).
-
-If, for example, dimension for obligatory double posting was Cost centre dimension, as a result of this setting every posting on cost accounts brings related posting on debit side of class 9, depending on dimension group value for Cost centre that is used on a document. 
-
-With dimension group value selection, we practically pre-define posting result, meaning to which account will our transaction double-post after we select certain group dimension value.
-It is necessary to adjust dimension settings in order to respect this dependence. 
-
-1.	Go to Dimensions and select dimensions for obligatory double-posting
-2.	Next search for _Dimensions_ page, select _Dimension – Dimension values_ from the ribbon, for dimensions previously selected for double posting
-3.	New page with dimension values will open. On the page, define _Group dimension codes_
-4.	Go to G/L account card – _Navigation – Double posting setup_ and write down account numbers for each group dimension codes 
-
-
-_Note_: For cost accounts, it is necessary to set dimension posting as required for cost centre.
-
-
-
-
 # 🔶 Item FA Reclassification
 
 ## 🔹 Reclass FA to Item
@@ -2727,7 +2722,6 @@ The following steps precede the creation and posting of this document are:
 7.	Clicking on Post a new document is created – Posted Reclass Item to FA journal
 8.	It is possible to print necessary report from the registered document
 
-
 ## 🔹 Reclass Item to FA
 
 The following steps precede the creation and posting of this document are:
@@ -2739,7 +2733,6 @@ The following steps precede the creation and posting of this document are:
 6.	Entered and checked data document must be posted
 7.	Clicking on Post a new document is created – Posted Reclass Item to FA journal
 8.	It is possible to print necessary report from the registered document
-
 
 # 🔶 Prepayment
 
