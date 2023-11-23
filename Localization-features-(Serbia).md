@@ -955,7 +955,7 @@ Posted sales invoice - Invoice Detailes
 The Credit Reference No field will also be filled in on the statement. When importing txt format.
 
 
-# 🔶  Contact Customer Vendor same No
+# 🔶  CCV - Contact Customer Vendor same No
 
 ##  🔹 Create Contacts from Customers
 
