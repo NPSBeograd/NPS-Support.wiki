@@ -2224,7 +2224,6 @@ When the lines of a VAT Book Groups are defined, it is necessary to state the VA
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-bdf237d2-8324-4dee-a47d-3d7e70c80159.png)
 
-
 ## 🔹 VAT Identifiers 
 
 VAT Identifiers
@@ -2263,7 +2262,6 @@ For each VAT book, it is necessary to set:
 3. In the _Description_ field enter the name of that book. 
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3212c8d2-05f9-404f-92e8-bef9bdd9c507.png)
-
 
 After entering the new VAT book, as one unit of the POPDV form, it is necessary to set the appropriate columns:
 
@@ -2405,6 +2403,86 @@ When you make this setup, you can post a purchase invoice. Two VAT entries will 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4c743804-ed04-4c99-9872-3013ea67cfd9.png)
 
 ## 🔹 Reverse Charge VAT - LCY
+
+# 🔶 RVE - Reverse
+
+## 🔹 Reverse orders
+
+### ▪️ **How to set up reverse order functionality:**
+1.	First step is to set Locations for source type – Vendor, Customer or Employee. Search Locations and add a new one.
+The field „Location for outside goods“ is to be set with the value of source type and „Use as transit location“ needs to be checked. 
+2.	It is necessary to adjust _Inventory posting setup_. New locations/items combination is to be created fot posting items you want to enable transfering from/to.
+
+_Example_: If our location is for Employees, and we want to transfer Minor assets, this item posting group has to be defined as in correlation with Employees location
+
+|Location code  |  Inventories posting group |Inventory account  |
+|--|--|--|
+|  EMPL_LOC|Minor assets  | 10100 |
+
+### ▪️ **How to create Reverse order:**
+
+Go to search and find Reverse order list and select _New_. There is a set of fields to enter data:
+
+1. 	_No_: revers order number
+1. 	_Transfer-from code_: specifies the code of the location items are transfered from
+1. 	_Transfer-to code_: specifies the code of the location items are transferred to after items is returned from source type(employee, customer or vendor).  
+1. _In-transit code_: specifies the transit location where the item is located by the assignment, according to source type, this location correlates with the source type.
+
+By choosing In-transit code, the field source type is automatically filled in.
+Next step is to choose source no – employee, vendor or customer number. 
+
+5. 	_Source type_: It will be employee, customer or vendor
+1. 	_Source no_: Choose employee, customer or vendor number
+1. _General business posting group:_ choose business posting group for reverse orders
+1. _Posting date_: the date when item release is posted
+_Return date_: the date when item is expected to be returned from employee, customer or vendor
+
+With reverse order header completed, next is to add items for transfer in Reverse lines tab:  
+
+1. _Item no_.: choose item
+1. _Quantity_: choose quantity
+1. _Unit of measure code_: write in unit of measure code 
+
+_Note_: When assigning item with tracing by lot or serial number, it is necessary to fill in tracing lines (_Lines – Item tracking lines – shipment)_
+
+### ▪️ **Releasing items – posted reverse shipment:**
+After you have assigned items to specific source type and location accordingly, the next step is posting on path _Process – Post – Ship._
+
+It will create posted reverse shipment, assigning this item to the source type. The following status change changes _to_ _Released_ and field _Quantity shipped_ is changed in Reverse lines. 
+
+With posted shipment reverse, two item ledger entries are posted:
+1. Taking off quantity from _Transfer-from_ location
+1. "Placing" that quantity in _In-transit_ location
+
+Posted reverse shipment can be found from reverse order, through menu _Navigate – Documents – Shipments_ and it is possible to print out the document.
+
+### ▪️ **Return of items – posted reverse receipt**
+When the source type (customer, employee or vendor) returns the item, it is necessary to post reverse receipt and return items to original _From-to_ location. The steps for this action are from _Reverse order – Process – Post - Receive_.
+
+As a result, our reverse order is being deleted, since the process circle is completed, and we have two additional item ledger entries showing:
+1. The quantity of items returned from source type _In-transit_ location
+1. "Placing" this quantity to initial _Transfer-from_ location.
+There is an option to print _Posted reverse receipts_, accordingly. 
+
+## 🔹 Inventory reverse preview
+
+In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c465c6a1-1ff5-4964-8a74-cf42b9228a0b.png)
+
+1. Search for this report and choose filters:
+1. _Options–Print details_: choose "Yes" if needed to print even posted shipment/receipt reverse numbers and lines. If not, it will only show item quantity assigned with the source type
+1. _No_.: number of posted reverse shipment
+1. _Source type_: Employee, Customer or Vendor
+1. _Location code_: choose one of the locations, for employees, customers or vendors
+1. _Item no._: if we want to check for the reverse order details for particular item no.
+1. _Posting date_: it is possible to filter by posting date
+
+Among all filters, Location code is obligatory for report processing. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-af90079f-1c2d-4349-8b76-7bcbf8ebfbe3.png) 
+
+As usual, there is an option to Send to, Print or Preview the report.
 
 
 #  🔶 Cash-Desk
@@ -2806,87 +2884,6 @@ This can be done through Sales order or Sales invoice documents.
 5.	Go back to original document and Post Sales order/Invoice
 6.	Check Customer ledger entries
 
-
-# 🔶 Reverse
-
-## 🔹 Reverse orders
-
-### ▪️ **How to set up reverse order functionality:**
-1.	First step is to set Locations for source type – Vendor, Customer or Employee. Search Locations and add a new one.
-The field „Location for outside goods“ is to be set with the value of source type and „Use as transit location“ needs to be checked. 
-2.	It is necessary to adjust _Inventory posting setup_. New locations/items combination is to be created fot posting items you want to enable transfering from/to.
-
-_Example_: If our location is for Employees, and we want to transfer Minor assets, this item posting group has to be defined as in correlation with Employees location
-
-|Location code  |  Inventories posting group |Inventory account  |
-|--|--|--|
-|  EMPL_LOC|Minor assets  | 10100 |
-
-### ▪️ **How to create Reverse order:**
-
-Go to search and find Reverse order list and select _New_. There is a set of fields to enter data:
-
-1. 	_No_: revers order number
-1. 	_Transfer-from code_: specifies the code of the location items are transfered from
-1. 	_Transfer-to code_: specifies the code of the location items are transferred to after items is returned from source type(employee, customer or vendor).  
-1. _In-transit code_: specifies the transit location where the item is located by the assignment, according to source type, this location correlates with the source type.
-
-By choosing In-transit code, the field source type is automatically filled in.
-Next step is to choose source no – employee, vendor or customer number. 
-
-5. 	_Source type_: It will be employee, customer or vendor
-1. 	_Source no_: Choose employee, customer or vendor number
-1. _General business posting group:_ choose business posting group for reverse orders
-1. _Posting date_: the date when item release is posted
-_Return date_: the date when item is expected to be returned from employee, customer or vendor
-
-With reverse order header completed, next is to add items for transfer in Reverse lines tab:  
-
-1. _Item no_.: choose item
-1. _Quantity_: choose quantity
-1. _Unit of measure code_: write in unit of measure code 
-
-_Note_: When assigning item with tracing by lot or serial number, it is necessary to fill in tracing lines (_Lines – Item tracking lines – shipment)_
-
-### ▪️ **Releasing items – posted reverse shipment:**
-After you have assigned items to specific source type and location accordingly, the next step is posting on path _Process – Post – Ship._
-
-It will create posted reverse shipment, assigning this item to the source type. The following status change changes _to_ _Released_ and field _Quantity shipped_ is changed in Reverse lines. 
-
-With posted shipment reverse, two item ledger entries are posted:
-1. Taking off quantity from _Transfer-from_ location
-1. "Placing" that quantity in _In-transit_ location
-
-Posted reverse shipment can be found from reverse order, through menu _Navigate – Documents – Shipments_ and it is possible to print out the document.
-
-### ▪️ **Return of items – posted reverse receipt**
-When the source type (customer, employee or vendor) returns the item, it is necessary to post reverse receipt and return items to original _From-to_ location. The steps for this action are from _Reverse order – Process – Post - Receive_.
-
-As a result, our reverse order is being deleted, since the process circle is completed, and we have two additional item ledger entries showing:
-1. The quantity of items returned from source type _In-transit_ location
-1. "Placing" this quantity to initial _Transfer-from_ location.
-There is an option to print _Posted reverse receipts_, accordingly. 
-
-## 🔹 Inventory reverse preview
-
-In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c465c6a1-1ff5-4964-8a74-cf42b9228a0b.png)
-
-1. Search for this report and choose filters:
-1. _Options–Print details_: choose "Yes" if needed to print even posted shipment/receipt reverse numbers and lines. If not, it will only show item quantity assigned with the source type
-1. _No_.: number of posted reverse shipment
-1. _Source type_: Employee, Customer or Vendor
-1. _Location code_: choose one of the locations, for employees, customers or vendors
-1. _Item no._: if we want to check for the reverse order details for particular item no.
-1. _Posting date_: it is possible to filter by posting date
-
-Among all filters, Location code is obligatory for report processing. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-af90079f-1c2d-4349-8b76-7bcbf8ebfbe3.png) 
-
-As usual, there is an option to Send to, Print or Preview the report.
-
 # 🔶 Year-end Process
 
 ## 🔹 Create No. Series Line
@@ -2894,17 +2891,13 @@ As usual, there is an option to Send to, Print or Preview the report.
 This functionality allows you to automatically create new No. series lines for the new business year.
 In quick search type "No. series" and start Create No. Series line function. 
 
-
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d2833a81-8203-4d07-9f18-1383222e6af9.png)
 
 On the question form enter the year for which it should be created No. series, then enter the no series code we want to create on the filter tab, then clik "Ok". The system will create new no. series. You can check it on Navigate-Lines as in the pictures below
 
-
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-73b39ce5-5827-46db-adb8-4d5da170adf1.png)
 
-
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-58b82851-4d9a-43eb-898a-13575ea4adca.png)
-
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-937edd2b-c0e4-4092-bd9f-fd1d17126e84.png)
 
