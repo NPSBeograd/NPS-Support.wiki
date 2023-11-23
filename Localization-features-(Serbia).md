@@ -676,6 +676,285 @@ All No. Series that we have created and that we use for easier tracking of all 
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
 | [Create No. Series Line](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-no-series-line)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
+
+# 🔶 NBS web service integration
+
+## 🔹 Service setup
+
+There are pre-conditions for this extension to be activated.
+
+- Company's membership in National bank of Serbia web system
+- Installation of digital certificate
+
+Find from the menu or search for _Setup&Extensions_, _Service connections_/_NBS Setup._
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0b41cdd3-9882-4269-bd09-65cecee501c3.png)
+
+Click on NBS Setup, then _Setup_.
+
+Enter _NBS user name_, _NBS password_, _NBS licence ID_. The rest will be automatically filled in by clicking on _Set URLs to default_.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b4e15ed0-fcab-417f-8dd6-ee6798749bae.png)
+
+Click on "_Test connection_" action. 
+
+If needed, check "Block customer if bank is blocked" and/or "Block vendor is bank is blocked".
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a47f10ac-a088-4f2d-83fa-c1f8b1077b9d.png)
+
+
+## 🔹 How to use
+
+Below is the list of all available actions included within this functionality.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a2fbf2c-947c-482e-b111-5bf766ffa336.png)
+
+**Local banks**
+
+This action will import all the information about state registered banks - name, address, contact info, homepage.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2cb4e417-1154-4196-9c33-26d2ae6e3ef3.png)
+
+**Currencies**
+
+This action provide complete exchange currency list. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d7d5ec3c-b31c-42e2-84de-7bea101b71f9.png)
+
+It also provides NBS exchange rates import - through daily job, or action when needed. 
+Daily jobs settings are placed within Job queue entry, where parameters can be edited if necessary. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a64a14bc-1724-41ae-a13a-99e646b19f61.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fbca2187-78ec-4670-b099-ed2afb61958b.png)
+
+**Activities**
+
+Provides info of designated industry groups. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-586304f8-5c16-4848-a0f1-5bbad73f51ff.png)
+
+**Territory regions**
+
+Updates information about state regions:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b9ee9757-9c75-4093-b9be-857dcd55212d.png)
+
+**Countries**
+
+It downloads countries database.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1d25ee03-b7bd-41b9-89af-c57a675bf3f3.png)
+
+
+**Partner data**
+
+This action can be called through customers/vendors cards:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-132daba1-a8fa-4b1c-898d-844d41cccedd.png)
+
+It updates partner's data information - name, address, region, registration date, activity ...It is necessary to have Registration no. recorded on Customer/Vendor card in order for this action to work. It can also help to create new contact - by adding only registration no., the rest of data will be inserted.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-120f9134-f91b-48fa-a21b-8cebc6dcb3fa.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3536f95-a525-4d0e-973a-580f310fed1f.png)
+
+It also serves to link industry activity to contacts and can be used further for marketing segmentation for different industry activities. 
+New contact can be also created from the Contact list:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f856d4b2-ca9a-4938-9462-5cb78eb5ef69.png)
+
+New window will open, to type either Registration no, or VAT registration no. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-daf44b76-6b8a-4739-ab3f-ad75afac8657.png)
+
+With confirmation, company data will show, and with confirmation, new contact is created.
+
+
+**Customer/Vendor bank accounts**
+
+It is enabled to insert and update partner's bank accounts. This action can be initiated for all customers and vendors, or for particular ones, through customer/vendor cards. 
+It works only if VAT registration number is familiar. 
+
+
+**Daily jobs for currencies and bank list update**
+
+It is possible to set up daily jobs, actions that will occur on daily basis, on the exact time, to update the last published exchange currency list and bank list.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b1b7d61c-537f-4f59-91c5-4b1a770cdb92.png)
+
+## 🔹 Import data from NBS
+
+Importing a list of contacts could be done by invoking these two actions:
+
+1. Download Excel template 
+
+2. Customer/Vendor from Excel 
+ 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ae3e5529-0250-4523-b5c3-45c4524dc909.png)
+
+_**1.Download Excel template**_ -  Excel contains all important data for creating a contact card (customer and vendor)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e76fbe1a-9082-4f87-96e8-759881271639.png)
+
+The following fields should be filled in:
+- VAT Registration No.
+- Registration No.
+- Customer Templates 
+- Vendor Templates
+- Old customer No - if you transfer data from the previous software
+- Old customer name if you transfer data from the previous software
+- Old vendor No - if you transfer data from previous software
+- Old vendor name - if you transfer data from the previous software
+
+Mandatory fields that need to be filled in are VAT Registration No. or Registration No., Customer Templates and Vendor Templates. If there isn't  such data, contact, customer and vendor won't be created . Other fields from the table should be  filled in if you need that data.
+
+
+**_2.Customer/Vendor from Excel_** -  Invoking this action the data will be imported from Excel
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c00ca2e9-3058-434d-b163-52173861aafa.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d8cd3694-f996-402c-b37f-0f44be42c5fd.png)
+
+On the request page button choose will allow us to select the excel document that we want to import. If any vat registration number is not correct, you will receive error message.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-eb0d8f60-f94b-4d47-b91d-ee575b1b5725.png)
+
+# 🔶 EPE - Banking and Electronic Payment
+
+## 🔹 Set up bank accounts
+
+The first setting when creating a bank account is the number series. Entering the search  bar No. Series.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5c30694b-49d8-414d-ab97-0c2d6bd7b1a1.png)
+
+After that enter in the search Electronic Payment menu. Action New will open a new bank card.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5469d6b3-c04d-4831-993b-ac3d700c2b53.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d5c3e55-4a5b-4a6d-a7fc-f46725a63c8e.png)
+
+**How to set up bank accounts**
+
+It is necessary to set up bank accounts – posting groups, currency, account number, no. series, source codes. For each bank you can set up **General journal template**, defining type – Electronic payment, Bal. Account type – Bank account, No. series, and Source code.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-42d60968-ee34-423e-9377-56c2cc02a7bf.png)
+
+You can set up _General journal batches_ for each bank: 
+- _Copy VAT setup to journal lines_ (whether the program calculates VAT for accounts and balancing accounts on the journal lines of the selected journal batch)
+- _Insert XML data ports_ requires to complete setup, depending on bank client, both for file imports and exports
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f57f2548-a530-4f5b-b77b-a2929a47b035.png)
+
+No series and XMPL port need to be entered on General Journal Batch.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-41f42cd1-aa94-4e77-9d6e-d37ca94381bf.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3a2ce683-5ea3-44a1-8026-cf33a7386f74.png)
+
+
+## 🔹 Payment suggestions
+
+**How to create vendors payment suggestion**
+
+Go to _Electronic payment menu_. Select bank you want to work with. Next step is to choose Preparation - El. payment journal will open. Choose option _Prepare/Suggest_ _vendor payments_. In new window, define important filters: 
+
+- _Last payment date_: Last invoice date that will be included in payment suggestions; all entries before that date and on the date will be included
+- _Use vendor priority_: if there are limited payment funds, type in Available amount LCY and along with this filed the system will suggest lines by priority until this limit is entirely used
+- _Posting date_
+- _Summarize per vendor_: activate this option if all vendor entries need to show as summarized in one line
+-  _New doc. no. per line_ - type manually if no. series are not set up
+If there are already suggested lines in other journal batch, the system will show warning, escaping the possibility to have duplicated payments:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-36743dc0-ab18-4f5b-94e1-23c8ef7b936b.png)
+
+**Vendor payments confirmation**
+   
+Next step is to select and confirm lines for payment. If all the lines need to be selected, choose _Related/Payments/Confirmation_:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-aa4b5efb-13da-4061-8bac-3ebfaaab325d.png)
+
+Payment lines will be found in _Confirmation_ at the Electronic payment menu:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-cbf8f88c-de97-4002-a1d8-700a2e109763.png)
+
+**How to create employee payment suggestion**
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c30bec29-2ec4-4a79-a5d1-71a988be407d.png)
+
+
+Similar to Vendor payment suggestion, go to Electronic payment menu, choose Preparation :
+
+1. Suggest Vendor Payments.
+
+2. Suggest Employee Payments.
+
+Next thing to fill in is the request page
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d1a785a7-1d7b-4510-98b7-98fc6245bbda.png)
+
+## 🔹 Payment import and export files
+
+**How to export payment journal lines file**
+
+After the payment lines for vendors and/or employees are confirmed, these can be exported as txt. file, ready for import within the electronic payment app.
+
+To export this file, go to _Confirmation/Related/Payments/E-Payment export_:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ad47fcbd-125d-4563-8582-d5475136063f.png)
+
+
+**How to import bank statement**
+
+From Electronic payment menu select _Statement_:
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-518a276a-51c3-4c0e-99ac-653c78f046b8.png)
+
+Next, go to _Related/Payments/E-payment import_
+
+New window will appear, choose file for import (previously exported from el. payment app).
+During importing process, the system searches for customers/vendors by bank account. If there is no bank account on customer/vendor card, there will be a notification warning.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ea5d9778-f75f-49b7-ac66-1c153d3c4eb7.png)
+
+Even though some customer/vendors have not been found, all the transaction will be imported. Depending on side (Debit/Credit), the system will choose Account type (Vendor or Customer) leaving account no. empty if those lines have not been found. 
+
+If payment needs to post as prepayment, there is a filed _Prepayment_ that has to be checked.
+
+Vendor and customer ledger entries that are found by credit reference no. will be selected for application in "Applies to doc. no". If desired, further entries application can be completed through this journal. 
+
+After regular control of the statement, it can be posted through "Post" action on header.
+
+
+## 🔹 Sales & Receivables Setup
+
+On the Sales & Receivables Setup page there is a field Def. Credit Ref. Formula Code. The field is adjusted and the formula is defined for further recognition. The field will be filled in on sales invoices and on posted sales invoices.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-856fe800-a28f-430f-96ec-7c1dfdb5bb51.png)
+
+To create a code, choose select from full list.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7a61bda3-1953-4965-a2ee-584e3b134a0d.png)
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-901db977-fe3b-49f3-8ec0-01fda55cb7df.png)
+
+1. Code name is entered
+2. Enter the description for the code
+3. Model - it can be filled in, it is not a mandatory field
+4. Formula - gives us a list where we can choose parameters
+5. The maximum number of parameters allowed to be selected
+
+
+Sales invoices - Invoice Detailes
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-92aa0fc9-7589-4b9d-86c6-3a1261287799.png)
+
+Posted sales invoice - Invoice Detailes
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b5d02bde-9982-40ba-888c-1bcb8b28e8f7.png)
+
+The Credit Reference No field will also be filled in on the statement. When importing txt format.
+
+
 # 🔶  Contact Customer Vendor same No
 
 ##  🔹 Create Contacts from Customers
@@ -1321,282 +1600,7 @@ The following steps precede the creation and posting of this document are:
 7.	Clicking on Post a new document is created – Posted Reclass Item to FA journal
 8.	It is possible to print necessary report from the registered document
 
-# 🔶 NBS web service integration
 
-## 🔹 Service setup
-
-There are pre-conditions for this extension to be activated.
-
-- Company's membership in National bank of Serbia web system
-- Installation of digital certificate
-
-Find from the menu or search for _Setup&Extensions_, _Service connections_/_NBS Setup._
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0b41cdd3-9882-4269-bd09-65cecee501c3.png)
-
-Click on NBS Setup, then _Setup_.
-
-Enter _NBS user name_, _NBS password_, _NBS licence ID_. The rest will be automatically filled in by clicking on _Set URLs to default_.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b4e15ed0-fcab-417f-8dd6-ee6798749bae.png)
-
-Click on "_Test connection_" action. 
-
-If needed, check "Block customer if bank is blocked" and/or "Block vendor is bank is blocked".
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a47f10ac-a088-4f2d-83fa-c1f8b1077b9d.png)
-
-
-## 🔹 How to use
-
-Below is the list of all available actions included within this functionality.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a2fbf2c-947c-482e-b111-5bf766ffa336.png)
-
-**Local banks**
-
-This action will import all the information about state registered banks - name, address, contact info, homepage.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-2cb4e417-1154-4196-9c33-26d2ae6e3ef3.png)
-
-**Currencies**
-
-This action provide complete exchange currency list. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d7d5ec3c-b31c-42e2-84de-7bea101b71f9.png)
-
-It also provides NBS exchange rates import - through daily job, or action when needed. 
-Daily jobs settings are placed within Job queue entry, where parameters can be edited if necessary. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a64a14bc-1724-41ae-a13a-99e646b19f61.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fbca2187-78ec-4670-b099-ed2afb61958b.png)
-
-**Activities**
-
-Provides info of designated industry groups. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-586304f8-5c16-4848-a0f1-5bbad73f51ff.png)
-
-**Territory regions**
-
-Updates information about state regions:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b9ee9757-9c75-4093-b9be-857dcd55212d.png)
-
-**Countries**
-
-It downloads countries database.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1d25ee03-b7bd-41b9-89af-c57a675bf3f3.png)
-
-
-**Partner data**
-
-This action can be called through customers/vendors cards:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-132daba1-a8fa-4b1c-898d-844d41cccedd.png)
-
-It updates partner's data information - name, address, region, registration date, activity ...It is necessary to have Registration no. recorded on Customer/Vendor card in order for this action to work. It can also help to create new contact - by adding only registration no., the rest of data will be inserted.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-120f9134-f91b-48fa-a21b-8cebc6dcb3fa.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3536f95-a525-4d0e-973a-580f310fed1f.png)
-
-It also serves to link industry activity to contacts and can be used further for marketing segmentation for different industry activities. 
-New contact can be also created from the Contact list:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f856d4b2-ca9a-4938-9462-5cb78eb5ef69.png)
-
-New window will open, to type either Registration no, or VAT registration no. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-daf44b76-6b8a-4739-ab3f-ad75afac8657.png)
-
-With confirmation, company data will show, and with confirmation, new contact is created.
-
-
-**Customer/Vendor bank accounts**
-
-It is enabled to insert and update partner's bank accounts. This action can be initiated for all customers and vendors, or for particular ones, through customer/vendor cards. 
-It works only if VAT registration number is familiar. 
-
-
-**Daily jobs for currencies and bank list update**
-
-It is possible to set up daily jobs, actions that will occur on daily basis, on the exact time, to update the last published exchange currency list and bank list.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b1b7d61c-537f-4f59-91c5-4b1a770cdb92.png)
-
-## 🔹 Import data from NBS
-
-Importing a list of contacts could be done by invoking these two actions:
-
-1. Download Excel template 
-
-2. Customer/Vendor from Excel 
- 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ae3e5529-0250-4523-b5c3-45c4524dc909.png)
-
-_**1.Download Excel template**_ -  Excel contains all important data for creating a contact card (customer and vendor)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e76fbe1a-9082-4f87-96e8-759881271639.png)
-
-The following fields should be filled in:
-- VAT Registration No.
-- Registration No.
-- Customer Templates 
-- Vendor Templates
-- Old customer No - if you transfer data from the previous software
-- Old customer name if you transfer data from the previous software
-- Old vendor No - if you transfer data from previous software
-- Old vendor name - if you transfer data from the previous software
-
-Mandatory fields that need to be filled in are VAT Registration No. or Registration No., Customer Templates and Vendor Templates. If there isn't  such data, contact, customer and vendor won't be created . Other fields from the table should be  filled in if you need that data.
-
-
-**_2.Customer/Vendor from Excel_** -  Invoking this action the data will be imported from Excel
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c00ca2e9-3058-434d-b163-52173861aafa.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d8cd3694-f996-402c-b37f-0f44be42c5fd.png)
-
-On the request page button choose will allow us to select the excel document that we want to import. If any vat registration number is not correct, you will receive error message.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-eb0d8f60-f94b-4d47-b91d-ee575b1b5725.png)
-
-# 🔶 EPE - Banking and Electronic Payment
-
-## 🔹 Set up bank accounts
-
-The first setting when creating a bank account is the number series. Entering the search  bar No. Series.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5c30694b-49d8-414d-ab97-0c2d6bd7b1a1.png)
-
-After that enter in the search Electronic Payment menu. Action New will open a new bank card.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5469d6b3-c04d-4831-993b-ac3d700c2b53.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5d5c3e55-4a5b-4a6d-a7fc-f46725a63c8e.png)
-
-**How to set up bank accounts**
-
-It is necessary to set up bank accounts – posting groups, currency, account number, no. series, source codes. For each bank you can set up **General journal template**, defining type – Electronic payment, Bal. Account type – Bank account, No. series, and Source code.
-
-![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-42d60968-ee34-423e-9377-56c2cc02a7bf.png)
-
-You can set up _General journal batches_ for each bank: 
-- _Copy VAT setup to journal lines_ (whether the program calculates VAT for accounts and balancing accounts on the journal lines of the selected journal batch)
-- _Insert XML data ports_ requires to complete setup, depending on bank client, both for file imports and exports
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f57f2548-a530-4f5b-b77b-a2929a47b035.png)
-
-No series and XMPL port need to be entered on General Journal Batch.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-41f42cd1-aa94-4e77-9d6e-d37ca94381bf.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-3a2ce683-5ea3-44a1-8026-cf33a7386f74.png)
-
-
-## 🔹 Payment suggestions
-
-**How to create vendors payment suggestion**
-
-Go to _Electronic payment menu_. Select bank you want to work with. Next step is to choose Preparation - El. payment journal will open. Choose option _Prepare/Suggest_ _vendor payments_. In new window, define important filters: 
-
-- _Last payment date_: Last invoice date that will be included in payment suggestions; all entries before that date and on the date will be included
-- _Use vendor priority_: if there are limited payment funds, type in Available amount LCY and along with this filed the system will suggest lines by priority until this limit is entirely used
-- _Posting date_
-- _Summarize per vendor_: activate this option if all vendor entries need to show as summarized in one line
--  _New doc. no. per line_ - type manually if no. series are not set up
-If there are already suggested lines in other journal batch, the system will show warning, escaping the possibility to have duplicated payments:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-36743dc0-ab18-4f5b-94e1-23c8ef7b936b.png)
-
-**Vendor payments confirmation**
-   
-Next step is to select and confirm lines for payment. If all the lines need to be selected, choose _Related/Payments/Confirmation_:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-aa4b5efb-13da-4061-8bac-3ebfaaab325d.png)
-
-Payment lines will be found in _Confirmation_ at the Electronic payment menu:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-cbf8f88c-de97-4002-a1d8-700a2e109763.png)
-
-**How to create employee payment suggestion**
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c30bec29-2ec4-4a79-a5d1-71a988be407d.png)
-
-
-Similar to Vendor payment suggestion, go to Electronic payment menu, choose Preparation :
-
-1. Suggest Vendor Payments.
-
-2. Suggest Employee Payments.
-
-Next thing to fill in is the request page
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d1a785a7-1d7b-4510-98b7-98fc6245bbda.png)
-
-## 🔹 Payment import and export files
-
-**How to export payment journal lines file**
-
-After the payment lines for vendors and/or employees are confirmed, these can be exported as txt. file, ready for import within the electronic payment app.
-
-To export this file, go to _Confirmation/Related/Payments/E-Payment export_:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ad47fcbd-125d-4563-8582-d5475136063f.png)
-
-
-**How to import bank statement**
-
-From Electronic payment menu select _Statement_:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-518a276a-51c3-4c0e-99ac-653c78f046b8.png)
-
-Next, go to _Related/Payments/E-payment import_
-
-New window will appear, choose file for import (previously exported from el. payment app).
-During importing process, the system searches for customers/vendors by bank account. If there is no bank account on customer/vendor card, there will be a notification warning.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ea5d9778-f75f-49b7-ac66-1c153d3c4eb7.png)
-
-Even though some customer/vendors have not been found, all the transaction will be imported. Depending on side (Debit/Credit), the system will choose Account type (Vendor or Customer) leaving account no. empty if those lines have not been found. 
-
-If payment needs to post as prepayment, there is a filed _Prepayment_ that has to be checked.
-
-Vendor and customer ledger entries that are found by credit reference no. will be selected for application in "Applies to doc. no". If desired, further entries application can be completed through this journal. 
-
-After regular control of the statement, it can be posted through "Post" action on header.
-
-
-## 🔹 Sales & Receivables Setup
-
-On the Sales & Receivables Setup page there is a field Def. Credit Ref. Formula Code. The field is adjusted and the formula is defined for further recognition. The field will be filled in on sales invoices and on posted sales invoices.
-
-![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-856fe800-a28f-430f-96ec-7c1dfdb5bb51.png)
-
-To create a code, choose select from full list.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-7a61bda3-1953-4965-a2ee-584e3b134a0d.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-901db977-fe3b-49f3-8ec0-01fda55cb7df.png)
-
-1. Code name is entered
-2. Enter the description for the code
-3. Model - it can be filled in, it is not a mandatory field
-4. Formula - gives us a list where we can choose parameters
-5. The maximum number of parameters allowed to be selected
-
-
-Sales invoices - Invoice Detailes
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-92aa0fc9-7589-4b9d-86c6-3a1261287799.png)
-
-Posted sales invoice - Invoice Detailes
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b5d02bde-9982-40ba-888c-1bcb8b28e8f7.png)
-
-The Credit Reference No field will also be filled in on the statement. When importing txt format.
 
 
 # 🔶 Physical inventory posting
