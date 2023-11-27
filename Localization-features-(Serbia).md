@@ -2812,9 +2812,9 @@ When the receipt and withdrawal transactions are made, they can be seen on the C
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-26423b40-5280-49d2-9fd6-49f2b6a28de2.png)
 
 
-# 🔶 Document-Printout
+# 🔶 Document Printout
 
-## 🔹 Internal-Invoice
+## 🔹 Internal Invoice
 
 Within the Posted Purchase Invoice, you can access the internal calculation, review it, forward, or print the internal calculation. This is facilitated through a request page that offers a selection of multiple options.
 
@@ -2822,11 +2822,24 @@ Within the Posted Purchase Invoice, you can access the internal calculation, rev
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c87ea75c-fb6c-45ab-af93-f9fc61b713fc)
 
-## 🔹 Purchase-Credit Memo
+## 🔹 Purchase Credit Memo
 
-## 🔹 Purchase-Receipt
+Within the Posted Purchase Credit Memo, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
-## 🔹 Sales-Quote
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/360a538c-9e77-4182-897a-38616ebe112c)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/ec7fce9d-3b6e-4f58-a705-3da54142c888)
+
+
+## 🔹 Purchase Receipt
+
+Within the Posted Purchase Receipt, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/bb1e9f6f-7916-4749-9d3e-5912e0da6f1c)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/92b0bbcd-2b56-4068-a5a9-8e3afe673042)
+
+## 🔹 Sales Quote
 
 When you want to print Sales Quote, you will receive a data entry and configuration page. The page features several options that can be reviewed and printed.
 
@@ -2844,7 +2857,7 @@ When you want to print Sales Quote, you will receive a data entry and configurat
 3. Print
 4. Preview
 
-## 🔹 Sales-Credit Memo
+## 🔹 Sales Credit Memo
 
 Within the Posted Sales Credit Memo, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
@@ -2852,10 +2865,15 @@ Within the Posted Sales Credit Memo, you can review, forward, or print the docum
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b81ca993-4163-4ed7-aea4-23c996b3cf67)
 
+## 🔹 Sales Invoice
 
-## 🔹 Sales-Invoice
+Within the Posted Sales Invoices, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
-## 🔹 Sales-Shipment
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3f2bec28-904a-46cd-b1d5-d7c2be6a2d1b)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7858f5ca-9330-475d-b928-11e488d9cc0e)
+
+## 🔹 Sales Shipment
 
 On a Posted Sales Shipment, you can initiate printing with the following options based on your specific needs.
 
@@ -2871,11 +2889,17 @@ Using the Sales Invoice, you have the option to print a Pro Forma invoice. After
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/27ef89fc-570e-4e03-ac96-c47c75874567)
 
-## 🔹 Service-Shipment
+## 🔹 Service Shipment
 
-## 🔹 Service-Credit Memo
+## 🔹 Service Credit Memo
 
-## 🔹 Service-Invoice
+Within the Posted Services Credit Memo, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/38659a56-719d-49ce-ac94-e053a3ba00aa)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/d3ba666a-c710-436b-b65d-231de99b15fb)
+
+## 🔹 Service Invoice
 
 Within the Posted Sales Invoices, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
@@ -2883,14 +2907,25 @@ Within the Posted Sales Invoices, you can review, forward, or print the document
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/df556bf8-4cc6-4e5e-824b-ee1250a3b847)
 
+## 🔹 Warehouse Posted-Receipt
 
-## 🔹 Warehouse-Posted-Receipt
+Within the Posted Warehouse Receipt, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
-## 🔹 Warehouse-Posted-Shipment
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/ce05aa80-98f2-41df-a400-ef50775527a9)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3f3c3966-b81f-4609-abdd-87f968f15375)
+
+
+## 🔹 Warehouse Posted-Shipment
+
+Within the Posted Warehouse Shipment, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3721d9a5-5d0a-4a79-862d-4daad1104a4a)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4f44180d-e925-4b87-a2ac-73cc61ee7a76)
+
 
 # 🔶 Item FA Reclassification
-
-
 
 ## 🔹 Reclass FA to Item
 
