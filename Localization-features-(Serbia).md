@@ -2863,9 +2863,13 @@ On a Posted Sales Shipment, you can initiate printing with the following options
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/eadab24e-e3db-43bc-a797-001919c2b0d6)
 
-
 ## 🔹 Sales Pro Forma Invoice
 
+Using the Sales Invoice, you have the option to print a Pro Forma invoice. After creating the Sales Invoices, you can easily generate a Pro Forma invoice directly from the document.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/16008631-8256-4189-943f-7ce7d7075dd7)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/27ef89fc-570e-4e03-ac96-c47c75874567)
 
 ## 🔹 Service-Shipment
 
