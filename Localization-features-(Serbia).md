@@ -2818,9 +2818,9 @@ When the receipt and withdrawal transactions are made, they can be seen on the C
 
 Within the Posted Purchase Invoice, you can access the internal calculation, review it, forward, or print the internal calculation. This is facilitated through a request page that offers a selection of multiple options.
 
-![image.png](/.attachments/image-ebe28bbd-ac22-4835-a8cc-7639a2cfdcd7.png)
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3132ba3f-e40b-462c-aa64-612b01c2a128)
 
-![image.png](/.attachments/image-2d73087a-21f9-44a9-8748-a4d0d5080d6f.png)
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c87ea75c-fb6c-45ab-af93-f9fc61b713fc)
 
 ## 🔹 Purchase-Credit Memo
 
