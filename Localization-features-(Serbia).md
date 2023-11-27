@@ -2811,7 +2811,6 @@ When the receipt and withdrawal transactions are made, they can be seen on the C
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-26423b40-5280-49d2-9fd6-49f2b6a28de2.png)
 
-
 # 🔶 Document Printout
 
 ## 🔹 Internal Invoice
@@ -2829,7 +2828,6 @@ Within the Posted Purchase Credit Memo, you can review, forward, or print the do
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/360a538c-9e77-4182-897a-38616ebe112c)
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/ec7fce9d-3b6e-4f58-a705-3da54142c888)
-
 
 ## 🔹 Purchase Receipt
 
@@ -2907,7 +2905,7 @@ Within the Posted Sales Invoices, you can review, forward, or print the document
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/df556bf8-4cc6-4e5e-824b-ee1250a3b847)
 
-## 🔹 Warehouse Posted-Receipt
+## 🔹 Warehouse Posted Receipt
 
 Within the Posted Warehouse Receipt, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
@@ -2915,15 +2913,13 @@ Within the Posted Warehouse Receipt, you can review, forward, or print the docum
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3f3c3966-b81f-4609-abdd-87f968f15375)
 
-
-## 🔹 Warehouse Posted-Shipment
+## 🔹 Warehouse Posted Shipment
 
 Within the Posted Warehouse Shipment, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3721d9a5-5d0a-4a79-862d-4daad1104a4a)
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4f44180d-e925-4b87-a2ac-73cc61ee7a76)
-
 
 # 🔶 Item FA Reclassification
 
