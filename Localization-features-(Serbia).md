@@ -2866,11 +2866,20 @@ Within the Posted Sales Credit Memo, you can review, forward, or print the docum
 
 ## 🔹 Service-Invoice
 
+Within the Posted Sales Invoices, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/40557320-4d9b-4299-8dfb-df47aebec4d8)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/df556bf8-4cc6-4e5e-824b-ee1250a3b847)
+
+
 ## 🔹 Warehouse-Posted-Receipt
 
 ## 🔹 Warehouse-Posted-Shipment
 
 # 🔶 Item FA Reclassification
+
+
 
 ## 🔹 Reclass FA to Item
 
