@@ -2844,8 +2844,14 @@ When you want to print Sales Quote, you will receive a data entry and configurat
 3. Print
 4. Preview
 
-
 ## 🔹 Sales-Credit Memo
+
+Within the Posted Sales Credit Memo, you can review, forward, or print the document. This is facilitated through a request page that offers a selection of multiple options.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/077ba862-ec96-4d06-918a-cf0bac84be6e)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b81ca993-4163-4ed7-aea4-23c996b3cf67)
+
 
 ## 🔹 Sales-Invoice
 
