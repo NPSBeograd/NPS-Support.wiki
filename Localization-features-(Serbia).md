@@ -2828,6 +2828,23 @@ Within the Posted Purchase Invoice, you can access the internal calculation, rev
 
 ## 🔹 Sales-Quote
 
+When you want to print Sales Quote, you will receive a data entry and configuration page. The page features several options that can be reviewed and printed.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b565b429-8ac4-45b3-9e0f-3f5541fa33df)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/fb3801f4-3704-4fcc-9351-0de5796908c1)
+
+1. Archive Document - To place the document in the Sales Quote Archives, it is necessary to make adjustments on the page Sales & Receivables Setup in the Archiving section.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2a2af823-1c97-49f9-b1d2-ae6f504e0cf0)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c36b8411-fe5f-485c-b835-a856fe4760a3)
+
+2. Proinvoice will be printed on the document.
+3. Print
+4. Preview
+
+
 ## 🔹 Sales-Credit Memo
 
 ## 🔹 Sales-Invoice
@@ -2835,6 +2852,7 @@ Within the Posted Purchase Invoice, you can access the internal calculation, rev
 ## 🔹 Sales-Shipment
 
 ## 🔹 Sales Pro Forma Invoice
+
 
 ## 🔹 Service-Shipment
 
