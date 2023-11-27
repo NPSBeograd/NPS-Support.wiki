@@ -2857,6 +2857,13 @@ Within the Posted Sales Credit Memo, you can review, forward, or print the docum
 
 ## 🔹 Sales-Shipment
 
+On a Posted Sales Shipment, you can initiate printing with the following options based on your specific needs.
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/02c34734-6029-4513-aac3-7f1bba40b19f)
+
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/eadab24e-e3db-43bc-a797-001919c2b0d6)
+
+
 ## 🔹 Sales Pro Forma Invoice
 
 
