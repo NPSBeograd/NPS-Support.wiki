@@ -139,16 +139,10 @@ Module ID| Module Name | Range from |Range to|
 **Registered and planned AppSource Apps**
 
 | Prefix | App Name | Dependencies | Available On-prem | App Store |
-|--|--|--|--|--|--|--|
+|--|--|--|--|--|
 | - |Serbian language (Serbia) |- | +| +|
 | npsLoc |Localization features (Serbia) |- | +| +|
 | npsEIN |E-Invoice API Integration (Serbia)| - | +| +|
 | npsPyR |HRM and Payroll (Serbia) | - | +| +|
 | npsTRO |Travel Orders (Serbia) | - | +| -|
 | npsMFM |Manufacturing Capacity Cost Allocations| - | +| +|
-
-
-
-
-
-
