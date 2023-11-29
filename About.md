@@ -30,7 +30,7 @@ Please read General Terms and Conditions. By downloading and installing an app y
 
 Please read Privacy Policy .
 
-**[Registration](https://github.com/NPSBeograd/NPS-Support/wiki/Registration)**
+**[Registration](https://github.com/NPSBeograd/NPS-Support/wiki/About#-privacy-policy)**
 
 Registration notes.
 
@@ -49,6 +49,7 @@ Check our timetable that NPS has to offer in Support Product Life cycle. Our goa
 # 🔶 Privacy Policy
 
 NPS d.o.o. Privacy Statement
+
 [Updated 3.07.2020]
 
 **Introduction**
