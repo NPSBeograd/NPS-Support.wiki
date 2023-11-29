@@ -50,11 +50,13 @@ Check our timetable that NPS has to offer in Support Product Life cycle. Our goa
 [Updated 3.07.2020]
 
 **Introduction**
+
 NPS d.o.o. (We, Us) is intending to respect and protect your privacy. This privacy statement describes how NPS d.o.o. collects, uses, protects and shares personal information of users.
 
 This privacy statement shall be subject to, governed by and construed in accordance with laws and Regulations of Republic of Serbia and the EU General Data Protection Regulation (“GDPR”).
 
 **Data We Collect**
+
 NPS d.o.o. collects data that is needed to operate the cooperation with you. We collect information in several ways:
 - Information You give us. Personal identifiers such as First name, Last name, company, country; Contact details such as e-mail, Phone number and other information required for business between You and NPS d.o.o..
 - Information third parties provide. NPS d.o.o. may get information from other parties and sources about you and your company.
@@ -62,6 +64,7 @@ NPS d.o.o. collects data that is needed to operate the cooperation with you. We 
 - Information logged using "Cookies". NPS d.o.o. sites uses "cookies" - small text files that are placed on your computer. In general, cookies are used to retain user preferences and provide anonymous tracking data to third party applications "Cookies" will make your browsing experience better.
 
 **How We Use Personal Data**
+
 NPS d.o.o. uses personal information for following reasons:
 - to prepare offers for our products, solutions and services,
 - to prepare such agreements as licensing, non-disclosure agreement or any other agreements, appendices to agreements that sets the rights and obligations between You and NPS d.o.o.,
@@ -73,6 +76,7 @@ NPS d.o.o. uses personal information for following reasons:
 - to operate, maintain, and improve our sites, products, and services.
 
 **How We Protect Your Data**
+
 NPS d.o.o. respects the individual's rights to privacy and makes all reasonable efforts to ensure the security and confidentiality of personal data and other information.
 
 All data in electronic format (emails, documents, uploaded batches of data, etc.) are stored either on the servers of the NPS d.o.o. or of its contractors, operation of which must abide local regulation of data protection of Republic of Serbia and the EU General Data Protection Regulation (“GDPR”).
@@ -80,6 +84,7 @@ All data in electronic format (emails, documents, uploaded batches of data, etc.
 Non-disclosure agreements with our employees and contractors ensure safe record keeping.
 
 **Sharing Personal Data**
+
 NPS d.o.o. may share personal information to complete any transaction or fulfill any commitment related to our products and/ or services you have requested from us. We share information:
 - with your consent to third parties,
 - to authorized employees of NPS d.o.o. and our contractors based on their direct responsibilities and involvement,
@@ -89,6 +94,7 @@ NPS d.o.o. may share personal information to complete any transaction or fulfill
 - anonymized data with social media, advertising and analytics partners.
 
 **What are your rights**
+
 You may access and control your personal data that NPS d.o.o. has obtained by contacting as described below. You may:
 - request access to, erasure of, and updated to your personal data,
 - withdraw your consent at any time, if you have given it,
@@ -96,10 +102,13 @@ You may access and control your personal data that NPS d.o.o. has obtained by co
 - where NPS d.o.o. performs a task in the public interest or pursues legitimate interests or those of a third party.
 Replies to any questions or issues raised by You are to be provided within time of ordinary business processing.
 
+
 **Privacy Statement Changes**
+
 NPS d.o.o. reserves the rights to change the regulations of this privacy policy at any time. We will provide you with the date when the privacy statement has been revised.
 
 **Contact information**
+
 If you have any queries about our Privacy Statement, please contact us:
 
 Country| Address | Telephone | E-mail | Webpage |
