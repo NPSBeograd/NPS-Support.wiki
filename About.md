@@ -2,7 +2,6 @@
 
 **Localization features (Serbia)**
 
-
 This product is fully compliant with local laws and regulations for Serbia and includes:
 
 - Compliance with local laws and regulations.
@@ -38,13 +37,13 @@ Registration notes.
 
 In the first place, our goal is to achieve a high quality of functionalities. Please check out the product Roadmap.
 
-**[Support Link](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Link)**
-
-Check how to create a [ New Issue ](https://github.com/NPSBeograd/NPS-Support/issues/new/choose) or check all reported  [ Issues ](https://github.com/orgs/NPSBeograd/projects/19)  regarding Localization features.
-
 **[Support product Life Cycle](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Product-Life-Cycle)**
 
 Check our timetable that NPS has to offer in Support Product Life cycle. Our goal is to maintain regulatory features up to date.
+
+**[Support Link](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Link)**
+
+Check how to create a [ New Issue ](https://github.com/NPSBeograd/NPS-Support/issues/new/choose) or check all reported  [ Issues ](https://github.com/orgs/NPSBeograd/projects/19)  regarding Localization features.
 
 # 🔶 Privacy Policy
 
