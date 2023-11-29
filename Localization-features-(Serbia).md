@@ -406,9 +406,9 @@ It goes with an option for print out shipments and receipts of reverse transfers
 
 Minor assets allows the transfer into use after purchasing of minor assets. When put into use, it can then be issued in reverse. To perform entries for minor inventory in use, it's necessary to set up Item Journal Template. Create a new form, and on that form, you will define:
 
-No. Series
-Source Code
-Subtype
+* * * 1. * No. Series
+* * * 1. * Source Code
+* * * 1. * Subtype
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4e462605-6b5b-4610-bf78-7584c181cafe)
 
