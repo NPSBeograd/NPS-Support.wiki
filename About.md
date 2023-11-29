@@ -41,7 +41,7 @@ In the first place, our goal is to achieve a high quality of functionalities. Pl
 
 Check our timetable that NPS has to offer in Support Product Life cycle. Our goal is to maintain regulatory features up to date.
 
-**[Support Link](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Link)**
+**[Support Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-support-link)**
 
 Check how to create a [ New Issue ](https://github.com/NPSBeograd/NPS-Support/issues/new/choose) or check all reported  [ Issues ](https://github.com/orgs/NPSBeograd/projects/19)  regarding Localization features.
 
