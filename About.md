@@ -37,7 +37,7 @@ Registration notes.
 
 In the first place, our goal is to achieve a high quality of functionalities. Please check out the product Roadmap.
 
-**[Support product Life Cycle](https://github.com/NPSBeograd/NPS-Support/wiki/Support-Product-Life-Cycle)**
+**[Support product Life Cycle](https://github.com/NPSBeograd/NPS-Support/wiki/About#-support-product-life-cycle)**
 
 Check our timetable that NPS has to offer in Support Product Life cycle. Our goal is to maintain regulatory features up to date.
 
