@@ -203,7 +203,7 @@ Our reporting functionality provides you with such tools and simplifies your eve
 
 A wizard **NPS Report Selection Setup Wizard** has been created that asks if the user wants to use localization reports or standard documents.
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/report%20sele-e5776a83-169e-47c9-ad7e-5e4e0aa9b5f2.png)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/41e93695-b6e7-4311-b482-8c281cf2e6f4)
 
 After you accept warning and privacy notice you are able to step forward on selecting the right package for you. 
 
