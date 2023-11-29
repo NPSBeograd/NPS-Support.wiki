@@ -34,7 +34,7 @@ Please read Privacy Policy .
 
 Registration notes.
 
-**[Roadmap](https://github.com/NPSBeograd/NPS-Support/wiki/Roadmap)**
+**[Roadmap](https://github.com/NPSBeograd/NPS-Support/wiki/About#-roadmap)**
 
 In the first place, our goal is to achieve a high quality of functionalities. Please check out the product Roadmap.
 
