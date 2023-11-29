@@ -30,7 +30,7 @@ Please read General Terms and Conditions. By downloading and installing an app y
 
 Please read Privacy Policy .
 
-**[Registration](https://github.com/NPSBeograd/NPS-Support/wiki/About#-privacy-policy)**
+**[Registration](https://github.com/NPSBeograd/NPS-Support/wiki/About#-registration)**
 
 Registration notes.
 
