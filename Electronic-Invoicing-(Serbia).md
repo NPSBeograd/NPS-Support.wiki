@@ -308,7 +308,8 @@ The process of creating a prepayment invoice remains unchanged. The header of th
 
 The creation of a credit memo also remains unchanged. If the memo is created by copying the sales invoice, in the credit memo header, the field called "Applies-to Doc. No” is filled out with the invoice number to be reversed/accepted. The same number that is filled in Applies-to Doc. No will be filled in independently in the Electronic Invoicing section in the Source Invoice No field.
 
-![image.png](/.attachments/image-0bb0167a-ad43-4f1f-80c7-b0f68c10e6d8.png)
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1d140520-5747-45cd-9ff6-f46992380be0)
+
 
 Date Period - enter the date or previous (months). Date Period will be filled in if we do not have filled in Source Invoice No. When we have the Invoice Source field filled in, we don't need to fill in the Date Period field.
 
