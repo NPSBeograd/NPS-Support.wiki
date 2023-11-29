@@ -59,7 +59,7 @@ On top of Base Code, we have delivered multiple extensions.
 |Serbian Language (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-serbian-language-serbia-general-terms-and-conditions) |
 |Localization features (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-localization-features-serbia) |
 |HRM and Payroll (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-hrm-and-payroll-serbia) |
-|Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-advanced-manufacturing-cost-calculation) |
+|Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-advanced-manufacturing-cost-calculation) |
 |Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-travel-expenses) |
 |Electronic Invoices (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-electronic-invoices-serbia) |
 
