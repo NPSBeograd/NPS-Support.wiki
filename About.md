@@ -21,7 +21,7 @@ This product is fully compliant with local laws and regulations for Serbia and i
 You can find our contact information in the footer.
 
 
-**[General Terms and Conditions](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions)**
+**[General Terms and Conditions](https://github.com/NPSBeograd/NPS-Support/wiki/About#-general-terms-and-conditions)**
 
 Please read General Terms and Conditions. By downloading and installing an app you agree to terms and conditions that are set in General Terms and Conditions.
 
