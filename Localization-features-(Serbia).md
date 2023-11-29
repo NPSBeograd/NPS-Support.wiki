@@ -406,13 +406,13 @@ It goes with an option for print out shipments and receipts of reverse transfers
 
 Minor assets allows the transfer into use after purchasing of minor assets. When put into use, it can then be issued in reverse. To perform entries for minor inventory in use, it's necessary to set up Item Journal Template. Create a new form, and on that form, you will define:
 
-* * * 1. * No. Series
-* * * 1. * Source Code
-* * * 1. * Subtype
+1. No. Series
+2. Source Code
+3. Subtype
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4e462605-6b5b-4610-bf78-7584c181cafe)
 
-The next step is to set up the Batches
+The next step is to set up the Batches.
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/aea732eb-728c-4e91-8a43-ce768927080a)
 
@@ -420,7 +420,7 @@ Adjust the General Posting Group and Location Code for Minor Assets in the Item 
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2fb90bbf-8a22-496b-8b60-49d65376ea68)
 
-General Posting Setup
+General Posting Setup.
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/da004fc2-7640-439f-9ed6-c74eb05d0539)
 
@@ -438,7 +438,7 @@ In the Item Journal, Enter Type - Negative Adjustment is entered, and Item No, L
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9c77cd60-0552-4c1f-b3a3-47fd75be6976)
 
-Item Ledger Entries Preview
+Item Ledger Entries Preview.
 
 ![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/83d1a7a4-04ae-4da0-bf25-0018369c0b16)
 
