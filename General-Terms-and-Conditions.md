@@ -17,7 +17,7 @@ On top of Base Code, we have delivered multiple extensions.
 |Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-travel-expenses) |
 |Electronic Invoices (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/General-Terms-and-Conditions#-electronic-invoices-serbia) |
 
-# 🔶 Serbian Language (Serbia) General Terms and Conditions
+##  🔹 Serbian Language (Serbia) General Terms and Conditions
 
 **NPS’s Microsoft Dynamics 365 Business Central Serbian language (Serbia)**
 
@@ -125,7 +125,7 @@ Date and place: ________________________
 Stamp and signature: ______________________________
 
 
-# 🔶 Localization features (Serbia)
+##  🔹 Localization features (Serbia)
 
 **NPS’s Microsoft Dynamics 365 Business Central Localization & Functional Enhancements**
 
@@ -256,7 +256,7 @@ Date and place: ________________________
 Stamp and signature: ______________________________
 
 
-# 🔶 HRM and Payroll (Serbia)  
+##  🔹 HRM and Payroll (Serbia)  
 
 **NPS's Microsoft Dynamics 365 Business Central HRM and Payroll (Serbia) extension**
 
@@ -408,7 +408,7 @@ Date and place: ________________________
 
 Stamp and signature: ______________________________
 
-# 🔶 Advanced Manufacturing Cost Calculation
+##  🔹 Advanced Manufacturing Cost Calculation
 
 **NPS's Microsoft Dynamics 365 Business Central Advanced Manufacturing Cost Calculation extension**
 
@@ -515,7 +515,7 @@ Date and place: ________________________
 Stamp and signature: ______________________________
 
 
-# 🔶 Travel Expenses
+##  🔹 Travel Expenses
 
 **NPS's Microsoft Dynamics 365 Business Central Travel Expenses extension**
 
@@ -621,7 +621,7 @@ Date and place: ________________________
 
 Stamp and signature: ______________________________
 
-# 🔶 Electronic Invoices (Serbia)
+##  🔹 Electronic Invoices (Serbia)
 
 **NPS's Microsoft Dynamics 365 Business Central Electronic Invoicing (Serbia) extension**
 
