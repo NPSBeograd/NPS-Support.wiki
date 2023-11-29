@@ -212,12 +212,12 @@ There are three options:
 - _**Standard Report**_ - use standard document prints, 
 - _**Localization Report**_ - use localization document prints
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/tzpe%20od%20package-90c5c5a0-5ec0-4240-a8e8-a15a0f19d9b7.png)
-
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f879e376-0afc-46e9-bda6-24ef00a030f6)
 
 After you select desired package data click on _Download_ package first, then after it is downloaded check _Apply Package_ option and then you are ready to proceed forward, click Next.
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/down%20package-53f84850-bcf3-4674-aab5-f7eda20422c5.png)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f96c78bf-8f6f-4f7c-b5c7-e0ff79a4fcf4)
+
 
 That's it! You have required data. Depending on what the user chooses in the background, the corresponding package will be imported automatically. After you click Finish the package will be applied to your company.
 
