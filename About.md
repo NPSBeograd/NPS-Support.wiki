@@ -146,3 +146,32 @@ Module ID| Module Name | Range from |Range to|
 | npsPyR |HRM and Payroll (Serbia) | - | +| +|
 | npsTRO |Travel Orders (Serbia) | - | +| -|
 | npsMFM |Manufacturing Capacity Cost Allocations| - | +| +|
+
+# 🔶 Roadmap
+
+Feature| App | On-prem | On-line | Notes | Help |
+|--|--|--|--|--|--|
+Serbian Language (Serbia)|Yes|Yes|Yes|Min. update once per released version of Business Central|Link|
+
+Feature| App | On-prem | On-line | Notes | Help |
+|--|--|--|--|--|--|
+Serbian Localization (Serbia)|Yes|Yes|Yes|Min. update once per released version of Business Central|Link|
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
