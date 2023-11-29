@@ -190,3 +190,16 @@ Mainstream Support for Business and Developer products will be provided for 5 ye
 **Extended Support**
 
 The organization will also provide Extended Support for the 5 years following Mainstream support or for 2 years after the second successor product, N+2 is released, whichever is longer.
+
+# 🔶 Support Link
+
+**New Issue**
+
+Create [ New Issue ](https://github.com/NPSBeograd/NPS-Support/issues/new/choose)  if you find a bug or you have feature suggestion.
+
+**All Issues**
+
+Check all reported [ Issues ](https://github.com/orgs/NPSBeograd/projects/19)  that are already solved or are in progress.
+
+
+Please contact us if you need any additional information and we will reply within 1-2 business days.
