@@ -46,7 +46,7 @@ Check how to create a [ New Issue ](https://github.com/NPSBeograd/NPS-Support/is
 
 Check our timetable that NPS has to offer in Support Product Life cycle. Our goal is to maintain regulatory features up to date.
 
-## 🔹 NPS d.o.o. Privacy Statement
+ # 🔶 NPS d.o.o. Privacy Statement
 [Updated 3.07.2020]
 
 **Introduction**
