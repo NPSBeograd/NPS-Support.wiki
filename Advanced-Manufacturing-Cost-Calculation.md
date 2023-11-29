@@ -39,7 +39,7 @@ In the search bar enter Assisted Setup.
 
 3.	Select demo.
 
-![image.png](/.attachments/image-204432fa-b897-44cb-a257-fbe3d49b12bd.png)
+![Items](https://github.com/NPSBeograd/NPS-Support/assets/141014255/58c41170-972c-4204-b180-da66a8eb015b)
 
 4.	Download package.
 
