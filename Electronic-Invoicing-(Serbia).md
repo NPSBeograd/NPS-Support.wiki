@@ -291,7 +291,7 @@ We always select the invoice related to the charge memo, the invoice whose value
 
 The further steps of filling out and posting the document are identical to regular invoices.
 
- **4. Prepayment inviices**
+ **4. Prepayment invoices**
 
 
 When it comes to working with the prepayment invoices given to the customers, it is necessary to set the tax category in the VAT Posting Setup field, as shown in the picture. Enter the VAT posting setup in the search section and when you find a line with the customer VAT Bus Posting Group (in the example, KDOM) as well as the VAT Product Posting Group (in the example A10 and A20), in the Tax Category, it is necessary to enter category S.
