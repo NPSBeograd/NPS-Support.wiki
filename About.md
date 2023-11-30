@@ -951,10 +951,10 @@ Check all reported [ Issues ](https://github.com/orgs/NPSBeograd/projects/19)  t
 
 Please contact us if you need any additional information and we will reply within 1-2 business days.
 
-- **NPS rang objekata TOTAL**: 49021040 - 49022039
 
 # 🔶 Objects rang
 
+- **NPS rang objekata TOTAL**: 49021040 - 49022039
 - **NPS rang objekata za Localization Feature**: 49021040 - 49021239
 - **Podela opsega po doradama**:
 
