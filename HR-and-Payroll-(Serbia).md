@@ -83,6 +83,33 @@ The employee card is divided into the following tabs, ie certain segments with g
 
  **1.1. General tab**
 
+On the Human Resources Setup page, the Employee Numbers are configured. This is the first field that will auto-populate on the General tab if Employee Numbers are configured.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/46e365fa-9a2a-49b4-a29d-c8ca6a871f2f)
+
+The General tab contains the following basic information fields: First Name, Last Name, Address, Community Name, Post Code/City, City, Date of Birth, Employee ID, Gender, Employee Group,Foreigner,Invalid, External ID.
+
+**1.2. Communication**
+
+The Communication tab includes fields for entering an employee's contact details. This typically covers email addresses, phone numbers, and emergency contact information.
+
+**1.5. Personal**
+ 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b3ddc9b9-7484-400c-b8f9-81146c1fd689)
+
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e96e145a-f727-4323-a76a-d59c7bec551b)
+
+**1.6. Organization**
+
+Data about the organization is transferred from position to position once all necessary data is entered at the position.
+
+**1.7. Transportation**
+
+The Transport tab defines the transportation options for the employee. This includes details about the employee's commuting arrangements and any company-provided transportation services.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e942496e-3ad9-4ff2-ae7c-6e18bb36a594)
+
 
 
 
