@@ -93,24 +93,32 @@ The General tab contains the following basic information fields: First Name, Las
 
 The Communication tab includes fields for entering an employee's contact details. This typically covers email addresses, phone numbers, and emergency contact information.
 
-**1.5. Personal**
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/bec966b7-edfb-4f29-b901-764f94f66b41)
+
+**1.3. Employment
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/25f83dc3-894c-4c46-bc92-a0315d3d8fa4)
+
+**1.4. Personal**
  
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b3ddc9b9-7484-400c-b8f9-81146c1fd689)
 
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e96e145a-f727-4323-a76a-d59c7bec551b)
-
-**1.6. Organization**
+**1.5. Organization**
 
 Data about the organization is transferred from position to position once all necessary data is entered at the position.
 
-**1.7. Transportation**
+**1.6. Transportation**
 
 The Transport tab defines the transportation options for the employee. This includes details about the employee's commuting arrangements and any company-provided transportation services.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e942496e-3ad9-4ff2-ae7c-6e18bb36a594)
 
+**1.8. Bank Accounts**
 
+Enter data about the employee's bank account.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2daacb59-2722-4b9e-baad-dc00934f1309)
 
 
 # 🔶 Entering Calculation Parameters
