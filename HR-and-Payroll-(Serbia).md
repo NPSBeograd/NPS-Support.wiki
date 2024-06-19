@@ -57,7 +57,7 @@ The goal is to make the process simple and clear, so let us know how we can help
 
 Clicking on the **Employee List** menu opens the employee list.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/a03182fd-ec10-402d-9f11-cfdbf0e3dedd)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/36a792d3-d164-4e66-9e58-92044c71523a)
 
 Clicking on the **New** icon opens a tab for entering a New Employee.
 
