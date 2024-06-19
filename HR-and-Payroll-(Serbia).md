@@ -97,6 +97,8 @@ The Communication tab includes fields for entering an employee's contact details
 
 **1.3. Employment**
 
+The Employment tab encompasses details about the employee such as status, job title, and work hours. Some data is transferred from the employee's position, while other information is entered manually, and additional details are transferred from the Employee Past Labor page
+
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/25f83dc3-894c-4c46-bc92-a0315d3d8fa4)
 
 **1.4. Personal**
