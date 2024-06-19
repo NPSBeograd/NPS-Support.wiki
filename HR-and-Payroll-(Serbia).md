@@ -95,12 +95,13 @@ The Communication tab includes fields for entering an employee's contact details
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/bec966b7-edfb-4f29-b901-764f94f66b41)
 
-**1.3. Employment
+**1.3. Employment**
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/25f83dc3-894c-4c46-bc92-a0315d3d8fa4)
 
 **1.4. Personal**
  
+The Persona tab pertains to additional employee details that are not included in the general tab, such as Religious Holidays, Celebration Dates, Citizenship, Passport Number, Driver's License Category, and so forth.
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b3ddc9b9-7484-400c-b8f9-81146c1fd689)
 
 
