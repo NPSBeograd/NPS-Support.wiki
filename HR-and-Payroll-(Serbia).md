@@ -57,7 +57,11 @@ The goal is to make the process simple and clear, so let us know how we can help
 
 Clicking on the **Employee List** menu opens the employee list.
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/a03182fd-ec10-402d-9f11-cfdbf0e3dedd)
+
 Clicking on the **New** icon opens a tab for entering a New Employee.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/89c73c3a-8a10-4e56-bb14-8ded90fb40c3)
 
 On the New **Employee Profile**, fields marked with a red asterisk indicate that data entry for the same fields is **required**. If they are not filled in, activation of the employee is not possible.
 
