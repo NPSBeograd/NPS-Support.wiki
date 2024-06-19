@@ -63,7 +63,9 @@ Clicking on the **New** icon opens a tab for entering a New Employee.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/89c73c3a-8a10-4e56-bb14-8ded90fb40c3)
 
-On the New **Employee Profile**, fields marked with a red asterisk indicate that data entry for the same fields is **required**. If they are not filled in, activation of the employee is not possible.
+On the New **HR Employee Card**, fields marked with a red asterisk indicate that data entry for the same fields is **required**. If they are not filled in, activation of the employee is not possible.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/cdcf0269-6dec-475d-828f-f5eb9224ee91)
 
 The employee card is divided into the following tabs, ie certain segments with grouped related information:
 
@@ -77,7 +79,11 @@ The employee card is divided into the following tabs, ie certain segments with g
 - Education
 - Bank Accounts
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1dcde5c7-c490-4f1e-8230-6ee1f680927a)
+
  **1.1. General tab**
+
+
 
 
 # 🔶 Entering Calculation Parameters
