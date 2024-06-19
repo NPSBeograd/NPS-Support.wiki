@@ -65,7 +65,7 @@ Clicking on the **New** icon opens a tab for entering a New Employee.
 
 On the New **HR Employee Card**, fields marked with a red asterisk indicate that data entry for the same fields is **required**. If they are not filled in, activation of the employee is not possible.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/cdcf0269-6dec-475d-828f-f5eb9224ee91)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/443fdb09-fd73-456b-a50c-02d61c959cb5)
 
 The employee card is divided into the following tabs, ie certain segments with grouped related information:
 
