@@ -111,6 +111,8 @@ The Persona tab pertains to additional employee details that are not included in
 
 Data about the organization is transferred from position to position once all necessary data is entered at the position.
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/65c7129c-04d2-4a35-86ee-4b85a0ae440f)
+
 **1.6. Transportation**
 
 The Transport tab defines the transportation options for the employee. This includes details about the employee's commuting arrangements and any company-provided transportation services.
