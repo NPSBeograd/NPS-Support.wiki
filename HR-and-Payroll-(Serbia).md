@@ -119,6 +119,12 @@ The Transport tab defines the transportation options for the employee. This incl
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e942496e-3ad9-4ff2-ae7c-6e18bb36a594)
 
+**1.7. Education**
+
+Tab education enables tracking of employee education, as well as expiration of certificates and licenses.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e9dd8ab7-861f-4276-a816-d676443ed40c)
+
 **1.8. Bank Accounts**
 
 Enter data about the employee's bank account.
