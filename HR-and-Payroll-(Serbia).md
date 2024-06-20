@@ -63,7 +63,7 @@ When the start and end dates are entered, it is necessary to run Read Work Hours
 
 The next step is Transfer to Calculation, where the carnet is transferred for processing.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2124b96b-f77f-4d28-925a-fd298f1814dc)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b7def02b-d030-4c23-ad9d-1a73454d6714)
 
 
 # 🔶 Employee Card Structure
