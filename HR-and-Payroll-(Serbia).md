@@ -175,12 +175,17 @@ Enter data about the employee's bank account.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2daacb59-2722-4b9e-baad-dc00934f1309)
 
+# 🔶 Record of Absence
+
+# 🔶 HR-Reports
+
+# 🔶 Payroll Module
 
 # 🔶 Adjusting the Payroll Module
 
+# 🔶 Suspensions
 
 # 🔶 Calculation Management
-
 
 # 🔶 Calculation of the Advance Payment of Regular Work
 
@@ -202,27 +207,14 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b7def02b-d030-4c23-ad9d-1a73454d6714)
 
-
-
 # 🔶 Entering Calculation Parameters
 
 # 🔶 Final Calculation of Regular Work
 
-# 🔶 HR-Reports
-
-
-# 🔶 Payroll Module
-
-# 🔶 Record of Absence
-
 # 🔶 Reports and Analysis
-
-
 
 # 🔶 Starting Calculations
 
-
-# 🔶 Suspensions
 
 
 
