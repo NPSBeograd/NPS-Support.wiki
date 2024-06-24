@@ -96,8 +96,13 @@ On the **Numbering** tab, we set numerical series for employees, for trainings a
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/209f48fa-090a-4659-8d43-8bcc2671e6cc)
 
+On the **Course** tab
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/24c803ff-cdb6-473b-9214-14cc087f4cd6)
 
+On the **Resdources**
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3fee376f-bf8f-48c9-996b-598746438cb9)
 
 
 # 🔶 Employee Card Structure
