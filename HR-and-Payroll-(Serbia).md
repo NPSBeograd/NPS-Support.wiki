@@ -73,41 +73,38 @@ The Employee List can be exported to Excel by clicking the **Open in Excel** ico
 
  **1. Setting up Human Resources**
 
-The Human Resources module is initially set up by NPS and any subsequent change in the settings should be made with confirmation from the members of the NPS HRM team in order to maintain data integrity.
-
 Clicking on the **Human Resources Setup** menu in the Actions section opens the HR Setup by tabs.
 
-On the General tab:
-- **Synchronize Resources**, if disabled, the modules can function independently. Every change of synchronization is recorded, on-off, you adjust the extension for the Word document and whether you want an automatic change of employee status.
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7e93ef15-7fb9-481c-af80-476e4af434b2)
 
-- **Unique Employee ID** - if enabled, the system will not allow you to open multiple cards for an employee with the same JMBG.
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/42f0ce9b-5850-465d-b910-c6ab75714798)
 
-- **Version Tracking Jobs** - if enabled, the history of the organizational chart and the history of jobs is tracked, and in connection with that, it is obligatory to enter the validity date in the code list of the Organization and the code list of Jobs.
 
-On the **Calculation** tab, you set the calendar that is used, which is the calendar for salaries, the calculation of the price of labor (in the case when the contracted salary is defined by the coefficient) and whether it is calculated per hour or per month, and you enter the default number of working hours.
+On the **General tab**, we set up the following:
 
-On the **Numbering** tab, we set numerical series for employees, for trainings and documents (Employment contract, Professional development contract, Holiday solutions and internal documents for employees).
+Unique Employee ID – if checked, the system will not allow us to create multiple records for an employee with the same ID, Version Tracking Organization – if checked, we have a history of the organizational structure and job positions, and accordingly, the entries of validity dates in the Organization and Job Positions directories are mandatory, Max. Labor Days – Determines the maximum number of vacation days, No. of Years for Labour Days Calculation – Determines the number of years for calculating years of service.
 
-On the **Safety at Work** tab you define the person responsible for Safety at Work.
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1c453412-d0f6-45cf-ba3b-c61feb9cb5a0)
 
- **2. Reductions**
+On the **Word Settings**, we set up the following:
 
-In this section, you adjust the data for the reductions prescribed by law. For each reduction, we enter the years of duration or months of duration. You find this setting by typing **Reductions** in the **Search** option.
+The default categories for setting annual leave are set here.
 
- **3. Work Types**
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c80485a0-c8cd-4849-acad-546c39cbb34a)
 
-In the Work Types table, you set the types of work experience that you use to track to track work experience. You can find this setting typing **Work Types** in the **Search** option.
+On the **Calculation**, we set up the following:
 
- **4. Pension setup**
+On the Calculation tab, we set up the calendar that is used, which is the payroll calendar (in cases where the agreed salary is defined by a coefficient) and whether it is hourly or monthly, and we enter the default number of working hours.
 
-In the **Pension Setup** table, you set the parameters for calculating the retirement date. You can find this setting by typing **Pension Setup** in the **Search** option.
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/0c3cacdd-8472-47a5-9edf-4984d361e10b)
 
- **5. Territories**
+On the **Numbering** tab, we set numerical series for employees, for trainings and documents (Employment contract, Decision Nos. for Labor Days, Professional development contract, Applicant Nos., Course Nos, Evaluation Nos., Holiday solutions and internal documents for employees).
 
-In this section you can find:
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/209f48fa-090a-4659-8d43-8bcc2671e6cc)
 
-- **Postal/zip codes**
-- **Municipalities**
+
+
+
 
 # 🔶 Employee Card Structure
 
