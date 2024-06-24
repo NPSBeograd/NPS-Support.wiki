@@ -54,7 +54,7 @@ The Home Page of the Role Center consists of the Activities section which contai
 
 Clicking on the **Employee List** in the menu opens a list of active employees.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/eb591923-2704-42c3-980a-6dc088e00f49)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/a3a318e6-01a8-4a00-8179-190a16195ccd)
 
 On the List itself, you can change the appearance of the employee cards by clicking on the **List Arrangement** icon.
 
@@ -63,7 +63,7 @@ List arrangement options:
 - Tall Tiles 
 - Tiles 
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/515fc9c8-095b-4f68-baec-5f59cd2aba80)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2e9f84af-450e-481c-a893-574c54a48ad1)
 
 The Employee List can be exported to Excel by clicking the **Open in Excel** icon.
 
