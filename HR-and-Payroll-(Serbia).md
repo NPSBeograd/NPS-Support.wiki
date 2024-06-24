@@ -77,24 +77,18 @@ Clicking on the **Human Resources Setup** menu in the Actions section opens the 
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7e93ef15-7fb9-481c-af80-476e4af434b2)
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/42f0ce9b-5850-465d-b910-c6ab75714798)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1c8b27f1-1347-403e-9760-3a93ca034fe9)
 
 
-On the **General tab**, we set up the following:
-
-Unique Employee ID – if checked, the system will not allow us to create multiple records for an employee with the same ID, Version Tracking Organization – if checked, we have a history of the organizational structure and job positions, and accordingly, the entries of validity dates in the Organization and Job Positions directories are mandatory, Max. Labor Days – Determines the maximum number of vacation days, No. of Years for Labour Days Calculation – Determines the number of years for calculating years of service.
+On the **General tab**, we set up the following: Unique Employee ID – if checked, the system will not allow us to create multiple records for an employee with the same ID, Version Tracking Organization – if checked, we have a history of the organizational structure and job positions, and accordingly, the entries of validity dates in the Organization and Job Positions directories are mandatory, Max. Labor Days – Determines the maximum number of vacation days, No. of Years for Labour Days Calculation – Determines the number of years for calculating years of service.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1c453412-d0f6-45cf-ba3b-c61feb9cb5a0)
 
-On the **Word Settings**, we set up the following:
-
-The default categories for setting annual leave are set here.
+On the **Word Settings**, the default categories for setting annual leave are set here.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c80485a0-c8cd-4849-acad-546c39cbb34a)
 
-On the **Calculation**, we set up the following:
-
-On the Calculation tab, we set up the calendar that is used, which is the payroll calendar (in cases where the agreed salary is defined by a coefficient) and whether it is hourly or monthly, and we enter the default number of working hours.
+On the **Calculation tab**, we set up the calendar that is used, which is the payroll calendar (in cases where the agreed salary is defined by a coefficient) and whether it is hourly or monthly, and we enter the default number of working hours.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/0c3cacdd-8472-47a5-9edf-4984d361e10b)
 
