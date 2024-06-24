@@ -39,6 +39,13 @@ The goal is to make the process simple and clear, so let us know how we can help
 
 # 🔶 Human Resource Management
 
+When you log in to BC, simply click on the HR Manager Profile after accessing My Settings in the top right corner of the screen. From there, clicking on the three dots will open the role selection page.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/532c9775-6a38-43b9-89c0-1c684311f89e)
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/add24593-395b-401d-a2ae-416f78d570a2)
+
+
  **HR Role Center**
 
 When the user logs in to Business Central, the HR Center Home Page opens.
