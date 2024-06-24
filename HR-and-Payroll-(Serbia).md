@@ -39,7 +39,7 @@ The goal is to make the process simple and clear, so let us know how we can help
 
 # 🔶 Human Resource Management
 
-When you log in to BC, simply click on the HR Manager Profile after accessing My Settings in the top right corner of the screen. From there, clicking on the three dots will open the role selection page.
+When you log in to BC, simply click on the **HR Manager Profile** after accessing My Settings in the top right corner of the screen. From there, clicking on the three dots will open the role selection page.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/532c9775-6a38-43b9-89c0-1c684311f89e)
 
@@ -48,19 +48,26 @@ When you log in to BC, simply click on the HR Manager Profile after accessing My
 
  **HR Role Center**
 
-When the user logs in to Business Central, the HR Center Home Page opens.
-
 The Home Page of the Role Center consists of the Activities section which contains filtered groups of employees grouped on the basis of engagement (Employment based on Employment Contract and Engagement based on Outside Employment) and by status (In Preparation, Active, Inactive, Terminated).
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/8e96ab51-5006-47da-9223-198cc568e908)
+
 Clicking on the **Employee List** in the menu opens a list of active employees.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/eb591923-2704-42c3-980a-6dc088e00f49)
+
 On the List itself, you can change the appearance of the employee cards by clicking on the **List Arrangement** icon.
 
 List arrangement options:
-- List Option
-- Upright Tile Option
-- Horizontal Tile Option
+- List 
+- Tall Tiles 
+- Tiles 
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/515fc9c8-095b-4f68-baec-5f59cd2aba80)
 
 The Employee List can be exported to Excel by clicking the **Open in Excel** icon.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/a4ddd754-69ff-4460-bd06-a3e548c8fd77)
 
 # 🔶 Setting up the HRM Module
 
