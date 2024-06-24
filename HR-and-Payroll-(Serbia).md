@@ -37,6 +37,24 @@ If you want to report a bug please click [here](https://github.com/NPSBeograd/NP
 
 The goal is to make the process simple and clear, so let us know how we can help you to achieve that.
 
+# 🔶 Human Resource Management
+
+ **HR Role Center**
+
+When the user logs in to Business Central, the HR Center Home Page opens.
+
+The Home Page of the Role Center consists of the Activities section which contains filtered groups of employees grouped on the basis of engagement (Employment based on Employment Contract and Engagement based on Outside Employment) and by status (In Preparation, Active, Inactive, Terminated).
+
+Clicking on the **Employee List** in the menu opens a list of active employees.
+On the List itself, you can change the appearance of the employee cards by clicking on the **List Arrangement** icon.
+
+List arrangement options:
+- List Option
+- Upright Tile Option
+- Horizontal Tile Option
+
+The Employee List can be exported to Excel by clicking the **Open in Excel** icon.
+
 
 
 # 🔶 Adjusting the Payroll Module
@@ -152,24 +170,6 @@ Enter data about the employee's bank account.
 # 🔶 Final Calculation of Regular Work
 
 # 🔶 HR-Reports
-
-# 🔶 Human Resource Management
-
- **HR Role Center**
-
-When the user logs in to Business Central, the HR Center Home Page opens.
-
-The Home Page of the Role Center consists of the Activities section which contains filtered groups of employees grouped on the basis of engagement (Employment based on Employment Contract and Engagement based on Outside Employment) and by status (In Preparation, Active, Inactive, Terminated).
-
-Clicking on the **Employee List** in the menu opens a list of active employees.
-On the List itself, you can change the appearance of the employee cards by clicking on the **List Arrangement** icon.
-
-List arrangement options:
-- List Option
-- Upright Tile Option
-- Horizontal Tile Option
-
-The Employee List can be exported to Excel by clicking the **Open in Excel** icon.
 
 
 # 🔶 Payroll Module
