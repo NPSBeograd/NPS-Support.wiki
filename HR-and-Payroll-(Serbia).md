@@ -95,34 +95,6 @@ In this section you can find:
 - **Postal/zip codes**
 - **Municipalities**
 
-
-# 🔶 Adjusting the Payroll Module
-
-
-# 🔶 Calculation Management
-
-
-# 🔶 Calculation of the Advance Payment of Regular Work
-
-# 🔶 Carnet Lists
-
-Carnet in Business Central is used for recording employee attendance and absence. It allows easy tracking of working hours, sick leave, annual leave, and other types of absences. The automation of data entry reduces the risk of errors.
-
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f18fe061-4b2b-44ea-938b-2beea8e4cdf1)
-
-You will get a list of carnets and by clicking on New, a new carnet will open for further entry.
-
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/edf2d26e-b8a3-40f0-939a-71ac713f2e03)
-
-When the start and end dates are entered, it is necessary to run Read Work Hours.
-
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/ad57238d-e3ed-42c1-b955-3e7393348351)
-
-The next step is Transfer to Calculation, where the carnet is transferred for processing.
-
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b7def02b-d030-4c23-ad9d-1a73454d6714)
-
-
 # 🔶 Employee Card Structure
 
  **1. Employee profile**
@@ -202,6 +174,34 @@ Tab education enables tracking of employee education, as well as expiration of c
 Enter data about the employee's bank account.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2daacb59-2722-4b9e-baad-dc00934f1309)
+
+
+# 🔶 Adjusting the Payroll Module
+
+
+# 🔶 Calculation Management
+
+
+# 🔶 Calculation of the Advance Payment of Regular Work
+
+# 🔶 Carnet Lists
+
+Carnet in Business Central is used for recording employee attendance and absence. It allows easy tracking of working hours, sick leave, annual leave, and other types of absences. The automation of data entry reduces the risk of errors.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f18fe061-4b2b-44ea-938b-2beea8e4cdf1)
+
+You will get a list of carnets and by clicking on New, a new carnet will open for further entry.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/edf2d26e-b8a3-40f0-939a-71ac713f2e03)
+
+When the start and end dates are entered, it is necessary to run Read Work Hours.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/ad57238d-e3ed-42c1-b955-3e7393348351)
+
+The next step is Transfer to Calculation, where the carnet is transferred for processing.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b7def02b-d030-4c23-ad9d-1a73454d6714)
+
 
 
 # 🔶 Entering Calculation Parameters
