@@ -55,6 +55,45 @@ List arrangement options:
 
 The Employee List can be exported to Excel by clicking the **Open in Excel** icon.
 
+# 🔶 Setting up the HRM Module
+
+ **1. Setting up Human Resources**
+
+The Human Resources module is initially set up by NPS and any subsequent change in the settings should be made with confirmation from the members of the NPS HRM team in order to maintain data integrity.
+
+Clicking on the **Human Resources Setup** menu in the Actions section opens the HR Setup by tabs.
+
+On the General tab:
+- **Synchronize Resources**, if disabled, the modules can function independently. Every change of synchronization is recorded, on-off, you adjust the extension for the Word document and whether you want an automatic change of employee status.
+
+- **Unique Employee ID** - if enabled, the system will not allow you to open multiple cards for an employee with the same JMBG.
+
+- **Version Tracking Jobs** - if enabled, the history of the organizational chart and the history of jobs is tracked, and in connection with that, it is obligatory to enter the validity date in the code list of the Organization and the code list of Jobs.
+
+On the **Calculation** tab, you set the calendar that is used, which is the calendar for salaries, the calculation of the price of labor (in the case when the contracted salary is defined by the coefficient) and whether it is calculated per hour or per month, and you enter the default number of working hours.
+
+On the **Numbering** tab, we set numerical series for employees, for trainings and documents (Employment contract, Professional development contract, Holiday solutions and internal documents for employees).
+
+On the **Safety at Work** tab you define the person responsible for Safety at Work.
+
+ **2. Reductions**
+
+In this section, you adjust the data for the reductions prescribed by law. For each reduction, we enter the years of duration or months of duration. You find this setting by typing **Reductions** in the **Search** option.
+
+ **3. Work Types**
+
+In the Work Types table, you set the types of work experience that you use to track to track work experience. You can find this setting typing **Work Types** in the **Search** option.
+
+ **4. Pension setup**
+
+In the **Pension Setup** table, you set the parameters for calculating the retirement date. You can find this setting by typing **Pension Setup** in the **Search** option.
+
+ **5. Territories**
+
+In this section you can find:
+
+- **Postal/zip codes**
+- **Municipalities**
 
 
 # 🔶 Adjusting the Payroll Module
@@ -178,45 +217,6 @@ Enter data about the employee's bank account.
 
 # 🔶 Reports and Analysis
 
-# 🔶 Setting up the HRM Module
-
- **1. Setting up Human Resources**
-
-The Human Resources module is initially set up by NPS and any subsequent change in the settings should be made with confirmation from the members of the NPS HRM team in order to maintain data integrity.
-
-Clicking on the **Human Resources Setup** menu in the Actions section opens the HR Setup by tabs.
-
-On the General tab:
-- **Synchronize Resources**, if disabled, the modules can function independently. Every change of synchronization is recorded, on-off, you adjust the extension for the Word document and whether you want an automatic change of employee status.
-
-- **Unique Employee ID** - if enabled, the system will not allow you to open multiple cards for an employee with the same JMBG.
-
-- **Version Tracking Jobs** - if enabled, the history of the organizational chart and the history of jobs is tracked, and in connection with that, it is obligatory to enter the validity date in the code list of the Organization and the code list of Jobs.
-
-On the **Calculation** tab, you set the calendar that is used, which is the calendar for salaries, the calculation of the price of labor (in the case when the contracted salary is defined by the coefficient) and whether it is calculated per hour or per month, and you enter the default number of working hours.
-
-On the **Numbering** tab, we set numerical series for employees, for trainings and documents (Employment contract, Professional development contract, Holiday solutions and internal documents for employees).
-
-On the **Safety at Work** tab you define the person responsible for Safety at Work.
-
- **2. Reductions**
-
-In this section, you adjust the data for the reductions prescribed by law. For each reduction, we enter the years of duration or months of duration. You find this setting by typing **Reductions** in the **Search** option.
-
- **3. Work Types**
-
-In the Work Types table, you set the types of work experience that you use to track to track work experience. You can find this setting typing **Work Types** in the **Search** option.
-
- **4. Pension setup**
-
-In the **Pension Setup** table, you set the parameters for calculating the retirement date. You can find this setting by typing **Pension Setup** in the **Search** option.
-
- **5. Territories**
-
-In this section you can find:
-
-- **Postal/zip codes**
-- **Municipalities**
 
 
 # 🔶 Starting Calculations
