@@ -187,6 +187,38 @@ Enter data about the employee's bank account.
 
 # 🔶 Record of Absence
 
+In the Role Center, under the Work evidence section, the total number of vacation days is defined, and absences are recorded for each employee.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/0d2a64fd-ed36-4308-9d0f-e6b950be137c)
+
+Each category is mapped to one of the work categories in the Payroll Calculation to facilitate the import of work hours. New - create a new category.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/44cc384e-2bd0-4065-b720-472bee8dc6af)
+
+All criteria prescribed by the Employment Regulations or Collective Agreement, based on which employee labor days are allocated within a company, are defined. Enter **Work Settings** into the search.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/5506ad39-4e35-40b1-bcee-a6125644c9cd)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 🔶 HR-Reports
 
 # 🔶 Payroll Module
