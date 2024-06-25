@@ -207,6 +207,20 @@ By clicking on the Work Sheet List and the New icon, a form for filling out the 
 
 The form requires filling out the following fields:
 
+* Employee Code: Enter the employee code for whom the leave is being created.
+* First Name: Automatically populated by selecting the employee code.
+* Last Name: Automatically populated by selecting the employee code.
+* Work Code: Select from the dropdown menu for the type of leave (annual leave, paid leave, sick leave up to 30 days).
+* From Date: Enter the start date of the leave.
+* Days: Enter the number of days of leave.
+* Year: Automatically filled by the system.
+* Hours and Days: Fields are automatically populated based on the start and end dates.
+* Resolution Number: Enter the resolution number.
+* Resolution Type: Select the type of document (Annual Leave Resolution, Paid Leave Resolution).
+
+The default status of the record is Planned. Once the fields are filled, the leave needs to be marked as Realized by clicking the Realize function (the status does not change manually).
+
+
 
 # 🔶 HR-Reports
 
