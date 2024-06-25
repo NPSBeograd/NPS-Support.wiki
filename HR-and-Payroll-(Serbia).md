@@ -193,11 +193,14 @@ In the Role Center, under the Work evidence section, the total number of vacatio
 
 Each category is mapped to one of the work categories in the Payroll Calculation to facilitate the import of work hours. New - create a new category.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/44cc384e-2bd0-4065-b720-472bee8dc6af)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/ad779962-6ac4-4d43-a2d9-791301347b9b)
 
 All criteria prescribed by the Employment Regulations or Collective Agreement, based on which employee labor days are allocated within a company, are defined. Enter **Work Settings** into the search.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/5506ad39-4e35-40b1-bcee-a6125644c9cd)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3efbb4d9-6cac-42ac-9d61-635df645633f)
+
+Work Sheet List:
+
 
 
 
