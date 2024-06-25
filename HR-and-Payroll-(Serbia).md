@@ -199,27 +199,13 @@ All criteria prescribed by the Employment Regulations or Collective Agreement, b
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3efbb4d9-6cac-42ac-9d61-635df645633f)
 
-Work Sheet List:
+## Work Sheet List
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/a561a4d3-c02c-49a7-80c2-30ea27d41961)
 
+By clicking on the Work Sheet List and the New icon, a form for filling out the absence opens up.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The form requires filling out the following fields:
 
 
 # 🔶 HR-Reports
