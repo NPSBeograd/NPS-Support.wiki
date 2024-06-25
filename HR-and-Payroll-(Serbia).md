@@ -84,7 +84,7 @@ On the **General tab**, we set up the following: Unique Employee ID – if check
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1c453412-d0f6-45cf-ba3b-c61feb9cb5a0)
 
-On the **Word Settings**, the default categories for setting annual leave are set here.
+On the **Word Settings**, the default categories for setting employee Labor are set here.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c80485a0-c8cd-4849-acad-546c39cbb34a)
 
@@ -233,7 +233,7 @@ All criteria prescribed by the Employment Regulations or Collective Agreement, b
 
 # 🔶 Carnet Lists
 
-Carnet in Business Central is used for recording employee attendance and absence. It allows easy tracking of working hours, sick leave, annual leave, and other types of absences. The automation of data entry reduces the risk of errors.
+Carnet in Business Central is used for recording employee attendance and absence. It allows easy tracking of working hours, sick leave, employee labor, and other types of absences. The automation of data entry reduces the risk of errors.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f18fe061-4b2b-44ea-938b-2beea8e4cdf1)
 
