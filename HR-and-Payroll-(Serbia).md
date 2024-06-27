@@ -199,15 +199,19 @@ All criteria prescribed by the Employment Regulations or Collective Agreement, b
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3efbb4d9-6cac-42ac-9d61-635df645633f)
 
-## Work Sheet List
+## Work Evidence List
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/a561a4d3-c02c-49a7-80c2-30ea27d41961)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/078613fc-d75a-4617-81cb-39cacfa4ab08)
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/5d1cb826-b2a2-4f0a-846e-5aff6a70285a)
 
 By clicking on the Work Sheet List and the New icon, a form for filling out the absence opens up.
 
 The form requires filling out the following fields:
 
-* Employee Code: Enter the employee code for whom the leave is being created.
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/60cebd6d-4c86-40aa-aeff-bd7fc85a6615)
+
+* Employee No: Enter the employee code for whom the leave is being created.
 * First Name: Automatically populated by selecting the employee code.
 * Last Name: Automatically populated by selecting the employee code.
 * Work Code: Select from the dropdown menu for the type of leave (annual leave, paid leave, sick leave up to 30 days).
@@ -215,11 +219,10 @@ The form requires filling out the following fields:
 * Days: Enter the number of days of leave.
 * Year: Automatically filled by the system.
 * Hours and Days: Fields are automatically populated based on the start and end dates.
-* Resolution Number: Enter the resolution number.
-* Resolution Type: Select the type of document (Annual Leave Resolution, Paid Leave Resolution).
+* Decison No: Enter the resolution number.
+* Decision Type: Select the type of document (Annual Leave Resolution, Paid Leave Resolution).
 
 The default status of the record is Planned. Once the fields are filled, the leave needs to be marked as Realized by clicking the Realize function (the status does not change manually).
-
 
 
 # 🔶 HR-Reports
