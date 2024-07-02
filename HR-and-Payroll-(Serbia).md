@@ -251,7 +251,7 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 # 🔶 Calculation Management
 
-# 🔶 Calculation of the Advance Payment of Regular Work
+# 🔶 Entering Calculation Parameters
 
 # 🔶 Carnet Lists
 
@@ -271,13 +271,13 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b7def02b-d030-4c23-ad9d-1a73454d6714)
 
-# 🔶 Entering Calculation Parameters
+# 🔶 Starting Calculations
+
+# 🔶 Calculation of the Advance Payment of Regular Work
 
 # 🔶 Final Calculation of Regular Work
 
 # 🔶 Reports and Analysis
-
-# 🔶 Starting Calculations
 
 
 
