@@ -245,6 +245,19 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 # 🔶 Payroll Module
 
+To allow a user who utilizes BC for payroll processing to access the home screen with actions and paths tailored for payroll tasks, they must first set up their role in BC. Role setup is done via the gear icon in the top right corner of the screen, as shown in the image.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b8babdd7-2401-4e53-98a6-eb13ace34aa9)
+
+In the role field, select Payroll Manager Profile.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/0a16a7c7-99ee-4069-bd85-9ddca3b64afd)
+
+After selecting the role, you will receive a different home screen tailored to the chosen Payroll Manager Profile role. The home page consists of an Activities section, which includes filtered payroll processes by status (preparation, calculation, confirmed), employees (active, inactive), and work records.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4157c2a5-201a-4564-bf9f-f55468a5c65c)
+
+
 # 🔶 Adjusting the Payroll Module
 
 # 🔶 Suspensions
