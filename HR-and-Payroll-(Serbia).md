@@ -280,15 +280,19 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 # 🔶 Reports and Analysis
 
 
+
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7baeb05c-8a76-4ed4-b4ea-4bc64b14b714)
 
 Current
+
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f542aaf1-7b70-431f-92c7-de72f1f3d9f4)
 
 General
+
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7e21d864-4fa3-4716-989c-efe793e05ce3)
 
 Legal
+
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/79604734-9d4c-4e7c-a02b-b46ad892c7e2)
 
 
