@@ -160,7 +160,6 @@ The Employment tab encompasses details about the employee such as status, job ti
 The Persona tab pertains to additional employee details that are not included in the general tab, such as Religious Holidays, Celebration Dates, Citizenship, Passport Number, Driver's License Category, and so forth.
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b3ddc9b9-7484-400c-b8f9-81146c1fd689)
 
-
 **1.5. Organization**
 
 Data about the organization is transferred from position to position once all necessary data is entered at the position.
@@ -226,15 +225,22 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 # 🔶 HR-Reports
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f4e459e0-dab1-4837-866e-a20997f90217)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/72f58892-c6fb-40a4-82ab-c2bd7853d520)
 
 **Definite Employee With Expiring Contract Date Preview** - term contracts whose contracts are expiring - This report provides an overview of employees whose contracts are expiring within the selected period.
+
 **Staff Turnover - New/Leave ** - arrivals and departures - A statistical report that provides an overview of employee arrivals and departures within a specified period.
+
 **Organizational Scheme** - A report that displays employees by organizational affiliation and systematized by job positions within those organizational units. The report shows data for the selected date.
+
 **Employee birthdays **- For the selected month, the report provides a list of employees born in that month and the number of years they are turning in the current year.
+
 **Gift list** - For a selected child age group (for example, all children up to 12 years old), the report displays the child's name and surname, parent's name and surname, gender, and the number of years the child is turning in the current year.
+
 **Used Days Overview by period **- Displays all types of employee absences and absence categories (sick leave, paid leave, annual leave) for the selected period.
+
 **Employee work experience **- Displays the current tenure in the company and total work experience for employees, for the selected date.
+
 **Parish Register** - Total number of active persons for the selected date. The report can be exported to Excel.
 
 # 🔶 Payroll Module
