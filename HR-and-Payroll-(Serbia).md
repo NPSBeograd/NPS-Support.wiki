@@ -225,7 +225,7 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 # 🔶 HR-Reports
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/72f58892-c6fb-40a4-82ab-c2bd7853d520)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f60ae13a-4bfe-4d49-a3ca-1b7907062aae)
 
 **Definite Employee With Expiring Contract Date Preview** - term contracts whose contracts are expiring - This report provides an overview of employees whose contracts are expiring within the selected period.
 
