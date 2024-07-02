@@ -258,7 +258,10 @@ After selecting the role, you will receive a different home screen tailored to t
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/4157c2a5-201a-4564-bf9f-f55468a5c65c)
 
 
-# 🔶 Adjusting the Payroll Module
+# 🔶 Salary Setup
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/b84aa85f-3da3-4e7a-b3c3-14b1da9fd9f3)
+
 
 # 🔶 Suspensions
 
