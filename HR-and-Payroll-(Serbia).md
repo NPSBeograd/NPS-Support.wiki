@@ -233,7 +233,7 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 **Organizational Scheme** (Empl. List by JobOrgDivison)- A report that displays employees by organizational affiliation and systematized by job positions within those organizational units. The report shows data for the selected date.
 
-**Employee birthdays **- For the selected month, the report provides a list of employees born in that month and the number of years they are turning in the current year.
+**Employee birthdays**- For the selected month, the report provides a list of employees born in that month and the number of years they are turning in the current year.
 
 **Gift list** - For a selected child age group (for example, all children up to 12 years old), the report displays the child's name and surname, parent's name and surname, gender, and the number of years the child is turning in the current year.
 
@@ -241,7 +241,7 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 **Employee Labor**- Displays the current tenure in the company and total work experience for employees, for the selected date.
 
-**Parish Register** - Total number of active persons for the selected date. The report can be exported to Excel.
+**Employee Retirement** - Total number of active persons for the selected date. The report can be exported to Excel.
 
 # 🔶 Payroll Module
 
