@@ -277,8 +277,7 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 
 # 🔶 Final Calculation of Regular Work
 
-# 🔶 Reports and Analysis
-
+# 🔶 Reports 
 
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7baeb05c-8a76-4ed4-b4ea-4bc64b14b714)
