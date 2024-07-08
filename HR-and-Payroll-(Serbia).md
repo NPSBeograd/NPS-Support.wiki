@@ -273,8 +273,23 @@ You will get a list of deductions by clicking on New, which opens a new deductio
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9bc8f839-cc2b-43d5-bc82-c66a0df57dda)
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/6aae3819-6082-4af8-968c-c7e525868df7)
 
+If the deduction is active and should be considered in the next payroll calculation, the Active field must be checked. This field is visible both on the deduction page and in the deduction list.
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/edb3e0d2-6d02-4348-8e23-4f83559ddf88)
+
+The Priority field is always assigned the number 1 when creating deductions. This indicates the highest or first priority. If the employee has multiple deductions, the system will determine priorities based on the entered deductions. The priority can be changed.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/06facd19-20e2-44b2-b9d6-0beb0a0cf67b)
+
+The creditor is created on the vendor card and receives funds according to the deduction order. Please enter the deduction document number and start date; the end date is filled for Percentage, periodic amount, and amount calculations.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/60de29c0-b758-44bd-badc-ae7db4e5dfc5)
+
+Enter the calculation type (Rate, Percentage, Periodic Amount, Amount). Percentage can be calculated from gross or net, amount can be in local or foreign currency, while rate implies a fixed deduction amount.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9743dcb6-357e-4ffa-88c8-ad142eaa053a)
 
 
 # 🔶 Calculation Management
