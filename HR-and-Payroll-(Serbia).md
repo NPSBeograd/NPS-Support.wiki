@@ -263,9 +263,19 @@ To configure all the necessary parameters for payroll, you need to access the Pa
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1fede828-2683-408c-b876-c410d1d9c28e)
 
+# 🔶 Deductions
+
+The entry and update of deductions are enabled through the menu Calculation -> Deductions.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1d47c9df-8c89-4c60-9ad8-fbd9ba7d87d6)
+
+You will get a list of deductions by clicking on New, which opens a new deduction form for further data entry. It is mandatory to specify the type of deduction from the dropdown list, as shown in the image:
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9bc8f839-cc2b-43d5-bc82-c66a0df57dda)
 
 
-# 🔶 Suspensions
+
+
 
 # 🔶 Calculation Management
 
