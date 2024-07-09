@@ -315,6 +315,11 @@ When salaries are posted, they transition to the Posted status. By entering Post
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/6d6fa743-a4e6-4ae9-8fc2-2064af888df0)
 
+**Tab Structures** - is defined individually for each calculation, determining whether deductions will be calculated and at what percentage, and whether personal contributions, past labor, and tax reductions are taken into account in the calculation or not.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/861515e7-30a8-4a62-b914-2c2290bac97b)
+
+
 # 🔶 Entering Calculation Parameters
 
 # 🔶 Carnet Lists
