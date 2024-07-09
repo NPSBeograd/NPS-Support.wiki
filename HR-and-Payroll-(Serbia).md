@@ -283,7 +283,7 @@ The Priority field is always assigned the number 1 when creating deductions. Thi
 
 The creditor is created on the vendor card and receives funds according to the deduction order. Please enter the deduction document number and start date; the end date is filled for Percentage, periodic amount, and amount calculations.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/59bd6d0c-01a9-4966-9ddd-b37316142222)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/0b5b2042-86e8-482d-a05b-59f65a8164ec)
 
 Enter the calculation type (Rate, Percentage, Periodic Amount, Amount). Percentage can be calculated from gross or net, amount can be in local or foreign currency, while rate implies a fixed deduction amount.
 
