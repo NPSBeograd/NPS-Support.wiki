@@ -301,7 +301,7 @@ By clicking on the New option, a new Calculation is created.
 
 **Tab General** – is the header of the calculation where the date is selected by clicking on three dots, thereby pulling data created in the calculation period. The user creates it every January 1st, once a year.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/90488c19-b300-44a9-8982-199ea854c720)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/5e792abf-7645-46c3-a206-ab2de566964c)
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e598b650-4878-4ba6-8cd6-73538f81312d)
 
