@@ -307,7 +307,7 @@ By clicking on the New option, a new Calculation is created.
 
 **Tab Calculation** - shows calculations that have not yet been posted for the calculation period entered in the calculation header. It shows all open calculations in the current month with statuses Preparation, Calculation, and Confirmed.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/05bba900-05f0-446c-8ee7-c7eb69affbdc)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/6353e965-f51a-4f96-8231-e58afa5975fe)
 
 When salaries are posted, they transition to the Posted status. By entering Posted calculations in the search, you will get a list of posted calculations.
 
