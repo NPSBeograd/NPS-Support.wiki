@@ -301,6 +301,22 @@ By clicking on the New option, a new Calculation is created.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2b70d503-d4bc-4ee4-9f06-6bcac62b49b4)
 
+**Tab General** – is the header of the calculation where the date is selected by clicking on three dots, thereby pulling data created in the calculation period. The user creates it every January 1st, once a year.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/90488c19-b300-44a9-8982-199ea854c720)
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e598b650-4878-4ba6-8cd6-73538f81312d)
+
+**Tab Calculation**- shows calculations that have not yet been posted for the calculation period entered in the calculation header. It shows all open calculations in the current month with statuses Preparation, Calculation, and Confirmed.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f1bb479d-f373-4cef-9e71-8f039156ae7e)
+
+When salaries are posted, they transition to the Posted status. By entering Posted calculations in the search, you will get a list of posted calculations.
+
+**Tab Posted Calculations**- shows all calculations that have been posted for the calculation period entered in the calculation header. When the calculation is posted, we will get rows with the status Posted.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/70c29d56-1299-4230-9ce6-c6e30660ff97)
+
 
 # 🔶 Entering Calculation Parameters
 
