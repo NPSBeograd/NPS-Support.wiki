@@ -239,7 +239,7 @@ The default status of the record is Planned. Once the fields are filled, the lea
 
 **Used Days Overview by period** (Overview By Period) - Displays all types of employee absences and absence categories (sick leave, paid leave, annual leave) for the selected period.
 
-**Employee Labor**- Displays the current tenure in the company and total work experience for employees, for the selected date.
+**Employee Labor** - Displays the current tenure in the company and total work experience for employees, for the selected date.
 
 **Employee Retirement** - Total number of active persons for the selected date. The report can be exported to Excel.
 
@@ -307,16 +307,15 @@ By clicking on the New option, a new Calculation is created.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e598b650-4878-4ba6-8cd6-73538f81312d)
 
-**Tab Calculation**- shows calculations that have not yet been posted for the calculation period entered in the calculation header. It shows all open calculations in the current month with statuses Preparation, Calculation, and Confirmed.
+**Tab Calculation** - shows calculations that have not yet been posted for the calculation period entered in the calculation header. It shows all open calculations in the current month with statuses Preparation, Calculation, and Confirmed.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f1bb479d-f373-4cef-9e71-8f039156ae7e)
 
 When salaries are posted, they transition to the Posted status. By entering Posted calculations in the search, you will get a list of posted calculations.
 
-**Tab Posted Calculations**- shows all calculations that have been posted for the calculation period entered in the calculation header. When the calculation is posted, we will get rows with the status Posted.
+**Tab Posted Calculations** - shows all calculations that have been posted for the calculation period entered in the calculation header. When the calculation is posted, we will get rows with the status Posted.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/70c29d56-1299-4230-9ce6-c6e30660ff97)
-
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/6d6fa743-a4e6-4ae9-8fc2-2064af888df0)
 
 # 🔶 Entering Calculation Parameters
 
