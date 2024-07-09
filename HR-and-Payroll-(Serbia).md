@@ -281,11 +281,11 @@ If the deduction is active and should be considered in the next payroll calculat
 
 The Priority field is always assigned the number 1 when creating deductions. This indicates the highest or first priority. If the employee has multiple deductions, the system will determine priorities based on the entered deductions. The priority can be changed.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/06facd19-20e2-44b2-b9d6-0beb0a0cf67b)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/52ccbe62-619d-4de7-8754-406ef8ecd8fe)
 
 The creditor is created on the vendor card and receives funds according to the deduction order. Please enter the deduction document number and start date; the end date is filled for Percentage, periodic amount, and amount calculations.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/60de29c0-b758-44bd-badc-ae7db4e5dfc5)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/bd28dc24-5a97-4e91-a370-e2f7fbc84488)
 
 Enter the calculation type (Rate, Percentage, Periodic Amount, Amount). Percentage can be calculated from gross or net, amount can be in local or foreign currency, while rate implies a fixed deduction amount.
 
