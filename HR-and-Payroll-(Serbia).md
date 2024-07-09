@@ -79,7 +79,6 @@ Clicking on the **Human Resources Setup** menu in the Actions section opens the 
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1c8b27f1-1347-403e-9760-3a93ca034fe9)
 
-
 On the **General tab**, we set up the following: Unique Employee ID – if checked, the system will not allow us to create multiple records for an employee with the same ID, Version Tracking Organization – if checked, we have a history of the organizational structure and job positions, and accordingly, the entries of validity dates in the Organization and Job Positions directories are mandatory, Max. Labor Days – Determines the maximum number of vacation days, No. of Years for Labour Days Calculation – Determines the number of years for calculating years of service.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1c453412-d0f6-45cf-ba3b-c61feb9cb5a0)
@@ -103,7 +102,6 @@ On the **Course** tab
 On the **Resdources**
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/3fee376f-bf8f-48c9-996b-598746438cb9)
-
 
 # 🔶 Employee Card Structure
 
@@ -309,7 +307,7 @@ By clicking on the New option, a new Calculation is created.
 
 **Tab Calculation** - shows calculations that have not yet been posted for the calculation period entered in the calculation header. It shows all open calculations in the current month with statuses Preparation, Calculation, and Confirmed.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/f1bb479d-f373-4cef-9e71-8f039156ae7e)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/05bba900-05f0-446c-8ee7-c7eb69affbdc)
 
 When salaries are posted, they transition to the Posted status. By entering Posted calculations in the search, you will get a list of posted calculations.
 
