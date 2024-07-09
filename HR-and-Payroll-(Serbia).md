@@ -265,7 +265,7 @@ To configure all the necessary parameters for payroll, you need to access the Pa
 
 # 🔶 Deductions
 
-The entry and update of deductions are enabled through the menu Calculation -> Deductions.
+Deductions from salaries serve to withhold a portion of an employee's earnings for specific purposes mandated by law. These deductions ensure that necessary payments are made directly from the employee's earnings, simplifying financial obligations and compliance with legal requirements. The entry and update of deductions are enabled through the menu Calculation -> Deductions.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1d47c9df-8c89-4c60-9ad8-fbd9ba7d87d6)
 
@@ -291,8 +291,16 @@ Enter the calculation type (Rate, Percentage, Periodic Amount, Amount). Percenta
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/9743dcb6-357e-4ffa-88c8-ad142eaa053a)
 
-
 # 🔶 Calculation Management
+
+To open a new Calculation for payroll, simply click on the Calculation List option.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/e86c81b2-1e89-49fd-b912-aee0669a519e)
+
+By clicking on the New option, a new Calculation is created.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2b70d503-d4bc-4ee4-9f06-6bcac62b49b4)
+
 
 # 🔶 Entering Calculation Parameters
 
