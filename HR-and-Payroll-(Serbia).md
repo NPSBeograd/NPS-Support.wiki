@@ -137,7 +137,7 @@ The employee card is divided into the following tabs, ie certain segments with g
 
 On the Human Resources Setup page, the Employee Numbers are configured. This is the first field that will auto-populate on the General tab if Employee Numbers are configured.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/46e365fa-9a2a-49b4-a29d-c8ca6a871f2f)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/48435877-9d6f-4420-a381-ea0a39fca600)
 
 The General tab contains the following basic information fields: First Name, Last Name, Address, Community Name, Post Code/City, City, Date of Birth, Employee ID, Gender, Employee Group,Foreigner,Invalid, External ID.
 
