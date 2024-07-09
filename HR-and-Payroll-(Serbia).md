@@ -299,7 +299,7 @@ To open a new Calculation for payroll, simply click on the Calculation List opti
 
 By clicking on the New option, a new Calculation is created.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/2b70d503-d4bc-4ee4-9f06-6bcac62b49b4)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/78dd29eb-f0e0-443e-8df5-a859b5f9074d)
 
 **Tab General** – is the header of the calculation where the date is selected by clicking on three dots, thereby pulling data created in the calculation period. The user creates it every January 1st, once a year.
 
