@@ -368,6 +368,9 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 
 # 🔶 Starting Calculations
 
+The calculation is initiated from the Carnet List by navigating to Actions -> Functions -> Calculate All.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/76c16983-a4da-40f7-991e-0a027575d4e5)
 
 
 
