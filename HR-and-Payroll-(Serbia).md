@@ -8,7 +8,7 @@
 | [Employee Card Structure](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-employee-card-structure) | | |
 | [Record of Absence](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-record-of-absence) | | |
 | [HR Reports](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-hr-reports) |  | |
-| [**Payroll Module**](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-payroll-module) |  | |
+| [**Payroll Module**](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Se.rbia)#-payroll-module) |  | |
 | [Adjusting the Payroll Module](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-adjusting-the-payroll-module) |  | |
 | [Suspensions](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-suspensions) |  | |
 | [Calculation Management](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-calculation-management) |  | |
@@ -339,7 +339,7 @@ By selecting the period, the system automatically populates the fields:
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/95fe7b6e-cbe8-4d65-b355-c38c8976783e)
 
-Type of Payment
+**Payment Type**
 
 On the calculation card, select the type of payment: whether it is a final payment (i.e., 100% of the monthly salary) or an advance payment in any percentage from 0% to 100%. In the case of an advance payment, it is necessary to enter the percentage in the Percentage % field.
 
