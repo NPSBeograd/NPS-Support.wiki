@@ -341,9 +341,13 @@ By selecting the period, the system automatically populates the fields:
 
 **Payment Type**
 
-On the calculation card, select the type of payment: whether it is a final payment (i.e., 100% of the monthly salary) or an advance payment in any percentage from 0% to 100%. In the case of an advance payment, it is necessary to enter the percentage in the Percentage % field.
+On the calculation card, select the Payment Type: whether it is a final payment (i.e., 100% of the monthly salary) or an advance payment in any percentage from 0% to 100%. In the case of an advance payment, it is necessary to enter the percentage in the Percentage % field.
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c953f21f-afa5-4a76-9791-4894203ea2bd)
+
+In the percentage section, enter the advance payment percentage, as shown in the image.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/eb9b143d-4010-4071-b99f-5ab8a2b38dcf)
 
 
 # 🔶 Carnet Lists
@@ -366,12 +370,10 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 
 # 🔶 Starting Calculations
 
-# 🔶 Calculation of the Advance Payment of Regular Work
 
-# 🔶 Final Calculation of Regular Work
+
 
 # 🔶 Reports 
-
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/7baeb05c-8a76-4ed4-b4ea-4bc64b14b714)
 
