@@ -15,8 +15,6 @@
 | [Entering Calculation Parameters](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-entering-calculation-parameters) |  | |
 | [Carnet Lists](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-carnet-lists) |  | |
 | [Starting Calculations](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-starting-calculations) |  | |
-| [Calculation of the Advance Payment of Regular Work](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-calculation-of-the-advance-payment-of-regular-work) |  | |
-| [Final Calculation of Regular Work](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-final-calculation-of-regular-work) |  | |
 | [Reports and Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-reports-and-analysis) |  | |
 
 
