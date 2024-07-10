@@ -319,8 +319,32 @@ When salaries are posted, they transition to the Posted status. By entering Post
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/861515e7-30a8-4a62-b914-2c2290bac97b)
 
-
 # 🔶 Entering Calculation Parameters
+
+In Business Central, parameters for calculation enable customization of the calculation processes. The following details explain the parameters necessary for accurate implementation of payroll calculations. Select the group for which you are performing the calculation.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/856a4bad-2ae1-4dcc-955d-7092af46b87a)
+
+By selecting the period, the system automatically populates the fields:
+* From Date
+* To Date
+* Description
+* Calculation Status 
+* Calculation Date
+* Payment Date 
+* Posting Date (the date will be automatically updated when posting is initiated)
+* Minimum and Maximum Contribution Bases
+* Possible Hours Fund
+* Work Price
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/95fe7b6e-cbe8-4d65-b355-c38c8976783e)
+
+Type of Payment
+
+On the calculation card, select the type of payment: whether it is a final payment (i.e., 100% of the monthly salary) or an advance payment in any percentage from 0% to 100%. In the case of an advance payment, it is necessary to enter the percentage in the Percentage % field.
+
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/c953f21f-afa5-4a76-9791-4894203ea2bd)
+
 
 # 🔶 Carnet Lists
 
