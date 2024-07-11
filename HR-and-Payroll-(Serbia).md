@@ -259,6 +259,8 @@ To configure all the necessary parameters for payroll, you need to access the Pa
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/1fede828-2683-408c-b876-c410d1d9c28e)
 
+
+
 # 🔶 Deductions
 
 Deductions from salaries serve to withhold a portion of an employee's earnings for specific purposes mandated by law. These deductions ensure that necessary payments are made directly from the employee's earnings, simplifying financial obligations and compliance with legal requirements. The entry and update of deductions are enabled through the menu Calculation -> Deductions.
@@ -347,7 +349,6 @@ In the percentage section, enter the advance payment percentage, as shown in the
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/eb9b143d-4010-4071-b99f-5ab8a2b38dcf)
 
-
 # 🔶 Carnet Lists
 
 Carnet in Business Central is used for recording employee attendance and absence. It allows easy tracking of working hours, sick leave, employee labor, and other types of absences. The automation of data entry reduces the risk of errors.
@@ -370,8 +371,9 @@ The next step is Transfer to Calculation, where the carnet is transferred for pr
 
 The calculation is initiated from the Carnet List by navigating to Actions -> Functions -> Calculate All.
 
-![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/76c16983-a4da-40f7-991e-0a027575d4e5)
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/050ba4f2-ee48-480f-b772-fe71fbfada17)
 
+![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/dd6eed95-9469-413e-87a6-aecf6ac23236)
 
 
 # 🔶 Reports 
