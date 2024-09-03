@@ -87,6 +87,12 @@
 |-----------|-----------------------------------------|---------:|---------:|
 | ELC       |EIN and Localization Connector           | 49021710 | 49021749 |
 
+- **NPS rang objekata za PYD**: 49021750 - 49021799 
+
+|**Feature**|**Description**                          |  **From**|    **To**|
+|-----------|-----------------------------------------|---------:|---------:|
+| PYD       |Payment Discounts                        | 49021750 | 49021799 |
+
 
 - **NPS rang objekata za Test Automation**: 49021917- 49022039
 
