@@ -61,13 +61,13 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| EIN       | Elektronske fakture                     | 49021561 | 49021600 |
+| EIN       | Electronic Invoicing                    | 49021561 | 49021600 |
 
 - **NPS rang objekata za MP**: 49021601 - 49021650
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| MP        | Maloprodaja                             | 49021601 | 49021650 |
+| SPI        | Sales Price Inventory Value            | 49021601 | 49021650 |
 
 - **NPS rang objekata za HLC**: 49021690 - 49021699 
 
@@ -91,14 +91,18 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| PYD       |Payment Discounts                        | 49021750 | 49021799 |
+| PYD       | Payment Discounts                       | 49021750 | 49021799 |
 
 
 - **NPS rang objekata za Test Automation**: 49021917- 49022039
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| TRO       | Travel Order                            | 49021917| 49021927  |
-| MFM       | Manufacturing Management                | 49021928| 49021938  |
-| NPS       | Localization Feature                    | 49021939| 49022039  |
+| PYD       | Payment Discounts                       | 49021860 | 49021869 |
+| SPI       | Sales Price Inventory Value             | 49021870 | 49021879 |
+| EIN       | Electronic Invoicing                    | 49021880 | 49021910 |
+| ELC       | EIN and Localization Connector          | 49021910 | 49021916 |
+| TRO       | Travel Order                            | 49021917 | 49021927 |
+| MFM       | Manufacturing Management                | 49021928 | 49021938 |
+| NPS       | Localization Feature                    | 49021939 | 49022039 |
 
