@@ -2769,7 +2769,7 @@ Clicking on the three dots opens - Cash Desk Details
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-817208ab-2328-4627-aea0-eda82b63b3cd.png)
 
-In the posting section on Cash Desk Details, fill in:
+In the posting section on Cash Desk Card, fill in:
 
 - Cash Posting Level
 
