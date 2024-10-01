@@ -18,7 +18,7 @@ For each item for which a discount is approved, it is necessary to enter the dis
 
 ## 🔹 Export to Excel and Import from Excel Matrix
 
-The Sales Payment Discount page offers options to Export to Excel and Import from Excel. This allows users to efficiently define discounts by period and easily import them back using the previously exported Excel file with the Import from Excel feature.
+The Sales Payment Discount page, there are options to Export to Excel and Import from Excel. Users can quickly define discounts by period and then re-import the same exported Excel file after making changes and entering data.
 
 ![image](https://github.com/user-attachments/assets/b62c5a6a-b304-4454-8121-ab9339f97448)
 
