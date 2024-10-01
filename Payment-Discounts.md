@@ -1,4 +1,4 @@
-# Settings
+# 🔶 Settings
 
 The first step is to create a matrix that can later be defined for the customer or on the sales document. The creation of discount matrices is done through Customer Discount Groups.
 
@@ -16,7 +16,7 @@ For each item for which a discount is approved, it is necessary to enter the dis
 
 ![image](https://github.com/user-attachments/assets/4ed6bd00-b027-472d-aecd-057cc7f0bfe3)
 
-## Export to Excel and Import from Excel Matrix
+## 🔹 Export to Excel and Import from Excel Matrix
 
 The Sales Payment Discount page offers options to Export to Excel and Import from Excel. This allows users to efficiently define discounts by period and easily import them back using the previously exported Excel file with the Import from Excel feature.
 
