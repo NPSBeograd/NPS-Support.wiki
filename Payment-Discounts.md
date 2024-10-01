@@ -1,4 +1,4 @@
-# Settings
+# # Settings
 
 The first step is to create a matrix that can later be defined for the customer or on the sales document. The creation of discount matrices is done through Customer Discount Groups.
 
