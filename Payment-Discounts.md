@@ -22,6 +22,11 @@ The Sales Payment Discount page, there are options to Export to Excel and Import
 
 ![image](https://github.com/user-attachments/assets/b62c5a6a-b304-4454-8121-ab9339f97448)
 
+## 🔹 Payment Terms
+
+
+
+
 
 
 
