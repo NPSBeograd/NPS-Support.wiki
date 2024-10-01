@@ -14,4 +14,4 @@ On top of Base Code partners we have delivered multiple extensions. Help for the
 |HR & Payroll  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)) |
 |Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Travel-Expenses-Application) |
 |Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Advanced-Manufacturing-Cost-Calculation) |
-|Payment Discounts  | [Link]() |
+|Payment Discounts  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Payment-Discounts) |
