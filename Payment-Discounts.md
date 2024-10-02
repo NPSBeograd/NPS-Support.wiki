@@ -56,9 +56,17 @@ Next, it is necessary to enter the quantity for that item in the sales order row
 
 ![image](https://github.com/user-attachments/assets/f5556176-ab01-4386-a1f9-8e4f86c02d30)
 
+After all rows have been entered and the document is ready, the delivery and invoicing of goods result in a posted sales invoice, and the created sales order disappears from the list. Posted invoices can be found through the search. Additionally, an entry is created in the customer ledger with the total invoice amount without discounts, as well as amounts depending on the applied payment discount and payment date.
 
+## 🔹 Sales Credit Mamo
 
+After the customer makes a payment and it is linked to the corresponding invoice, approvals are created to close the invoices for the amount of the discount received. The invoice is closed for the payment amount, but there remains a difference between the payment and the original invoice amount. Enter Create Pmt. Discount Cr. Memos in the search.
 
+![image](https://github.com/user-attachments/assets/02cb7aef-77dd-426a-816b-d684c5ba44b7)
 
+This process can be initiated for a specific customer, multiple customers, or a certain period by selecting the appropriate filters.
 
+![image](https://github.com/user-attachments/assets/04e81945-0cbf-4db1-b51b-4eb74f2da058)
+
+The created credit memo is on the Sales Credit Memos page.
 
