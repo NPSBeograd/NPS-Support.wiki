@@ -70,3 +70,12 @@ This process can be initiated for a specific customer, multiple customers, or a 
 
 The created credit memo is on the Sales Credit Memos page.
 
+![image](https://github.com/user-attachments/assets/25bf6f00-0ea0-4ed0-8bfc-780df8a352cc)
+
+The approval lines contain information about the related invoice and the corresponding amount. This action creates one credit memo per customer, which is why a single credit memo can include multiple invoices.
+
+
+
+
+
+
