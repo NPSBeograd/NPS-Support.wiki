@@ -74,6 +74,18 @@ The created credit memo is on the Sales Credit Memos page.
 
 The approval lines contain information about the related invoice and the corresponding amount. This action creates one credit memo per customer, which is why a single credit memo can include multiple invoices.
 
+![image](https://github.com/user-attachments/assets/4d397a67-24c1-4caf-9555-3da53f3b71b2)
+
+## 🔹 Manually Created Payment Discount Credit Memo
+
+In cases where a payment discount credit memo is manually created for an invoice, it is necessary to mark that invoice as having received a payment discount, so the system does not include it in the automatic creation of payment discount credit memos. On the posted sales invoices, the 'Issued Discount' action needs to be triggered.
+
+![image](https://github.com/user-attachments/assets/62912673-a597-4d50-8388-186ac3cb1e65)
+
+![image](https://github.com/user-attachments/assets/90ea16ea-74dd-4785-a2cc-daa2dc060d04)
+
+
+
 
 
 
