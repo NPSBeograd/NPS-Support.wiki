@@ -24,8 +24,35 @@ The Sales Payment Discount page, there are options to Export to Excel and Import
 
 ## 🔹 Payment Terms
 
+Payment terms are configured at the Payment Terms page, which is accessed through the search. A list of all defined payment terms opens. It is possible to edit existing terms by clicking on Edit List (1) or Home -> Edit (2). A new payment term is created by selecting the New (3) option.
 
+![image](https://github.com/user-attachments/assets/5933187d-0dd8-4e03-a2d7-8ff99441154f)
 
+By selecting New, a new row is created in the list, where you need to enter the Code, Calculation Date, Due Date (in the format 10D – ten days, etc.), and a Description. Payment terms are important as they are entered into the customer card.
+
+![image](https://github.com/user-attachments/assets/8f8d9831-2ec1-4c5e-ba65-3f23ee610764)
+
+## 🔹 Customer Setup
+
+On the customer card for which discounts apply, it is necessary to select the Customer Discount Group, which represents the discount matrix for that customer.If a new matrix needs to be created, select the New option.
+
+![image](https://github.com/user-attachments/assets/3f36c26f-91c0-4dc6-bc8f-d5cd59aeaf3a)
+
+On the customer card, you also need to select the Payment Terms Code. In the Payments tab, choose one of the existing payment terms. If the desired payment term is not available, a new one can be created by selecting the New option.This field must be filled out as it is essential for calculating discounts.
+
+![image](https://github.com/user-attachments/assets/1d5d5e5e-9934-422f-ae19-b476dcd1cb18)
+
+## 🔹 Creating Sales Order
+
+New document is created where it is essential to first select the customer for whom the order is being placed. By selecting a customer, all relevant fields previously filled in on the customer card (such as code, name, address, posting group, payment terms, etc.) are automatically populated. In the Due Dates tab, the dates for each defined payment discount are displayed. The condition for these dates to be printed is that the Payment Terms Code must be filled in.
+
+![image](https://github.com/user-attachments/assets/f5fe2d29-76f9-4a62-9bed-db0e62e0c171)
+
+The next step is to enter the rows, i.e., the items for sale. In the sales order rows, select the type of Item (1) and choose the desired item in the quantity field. By clicking on the three dots (2) in the Quantity field, a new window opens where the item can be selected. 
+
+![image](https://github.com/user-attachments/assets/abaa0438-2eff-4d0c-81f6-f91e178ef0c3)
+
+Next, it is necessary to enter the quantity for that item in the sales order row. For each row, i.e., item entered in the sales order, the discount percentage can be seen based on the relevant payment discount.
 
 
 
