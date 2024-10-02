@@ -54,6 +54,7 @@ The next step is to enter the rows, i.e., the items for sale. In the sales order
 
 Next, it is necessary to enter the quantity for that item in the sales order row. For each row, i.e., item entered in the sales order, the discount percentage can be seen based on the relevant payment discount.
 
+![image](https://github.com/user-attachments/assets/f5556176-ab01-4386-a1f9-8e4f86c02d30)
 
 
 
