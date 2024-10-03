@@ -96,7 +96,7 @@ The report can be generated for all customers or filtered by a specific customer
 
 ![image](https://github.com/user-attachments/assets/40c2dada-d0cd-48c2-b081-010ceebe7346)
 
-![image](https://github.com/user-attachments/assets/cab9c157-2e1f-44b4-80cf-f6764b613ce7)
+![image](https://github.com/user-attachments/assets/f58d5ba2-1cc4-424c-a320-79255ae85c44)
 
 The report provides information on planned and realized payment discounts for each customer. Data is available at the invoice level and as a summary for the customer.
 
