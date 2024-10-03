@@ -37,7 +37,7 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| CRF       | Centralni registar faktura              | 49021500 | 49021510 |
+| TRL       | Serbian language (Serbia)               | 49021500 | 49021510 |
 
 - **NPS rang objekata za RFZ**: 49021511 - 49021520 
 
