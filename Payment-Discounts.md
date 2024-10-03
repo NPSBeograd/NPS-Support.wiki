@@ -50,7 +50,7 @@ New document is created where it is essential to first select the customer for w
 
 The next step is to enter the rows, i.e., the items for sale. In the sales order rows, select the type of Item (1) and choose the desired item in the quantity field. By clicking on the three dots (2) in the Quantity field, a new window opens where the item can be selected. 
 
-![image](https://github.com/user-attachments/assets/abaa0438-2eff-4d0c-81f6-f91e178ef0c3)
+![image](https://github.com/user-attachments/assets/3a633926-4ebc-44b4-adc8-f81aca217795)
 
 Next, it is necessary to enter the quantity for that item in the sales order row. For each row, i.e., item entered in the sales order, the discount percentage can be seen based on the relevant payment discount.
 
