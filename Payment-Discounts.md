@@ -42,7 +42,7 @@ On the customer card, you also need to select the Payment Terms Code. In the Pay
 
 ![image](https://github.com/user-attachments/assets/1d5d5e5e-9934-422f-ae19-b476dcd1cb18)
 
-## 🔹 Creating Sales Order
+# 🔶 Creating Sales Order
 
 New document is created where it is essential to first select the customer for whom the order is being placed. By selecting a customer, all relevant fields previously filled in on the customer card (such as code, name, address, posting group, payment terms, etc.) are automatically populated. In the Due Dates tab, the dates for each defined payment discount are displayed. The condition for these dates to be printed is that the Payment Terms Code must be filled in.
 
@@ -58,7 +58,7 @@ Next, it is necessary to enter the quantity for that item in the sales order row
 
 After all rows have been entered and the document is ready, the delivery and invoicing of goods result in a posted sales invoice, and the created sales order disappears from the list. Posted invoices can be found through the search. Additionally, an entry is created in the customer ledger with the total invoice amount without discounts, as well as amounts depending on the applied payment discount and payment date.
 
-## 🔹 Sales Credit Mamo
+# 🔶 Sales Credit Mamo
 
 After the customer makes a payment and it is linked to the corresponding invoice, approvals are created to close the invoices for the amount of the discount received. The invoice is closed for the payment amount, but there remains a difference between the payment and the original invoice amount. Enter Create Pmt. Discount Cr. Memos in the search.
 
@@ -90,7 +90,7 @@ This action checks the Subsequent Discount field on the posted sales invoice, in
 
 ![image](https://github.com/user-attachments/assets/dc690b6b-28f7-4281-a76d-f73a90867409)
 
-## 🔹 Payment Discounts Summary
+# 🔶 Payment Discounts Summary
 
 The report can be generated for all customers or filtered by a specific customer. In the search, type Payment Discounts Summary.
 
