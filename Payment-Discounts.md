@@ -78,13 +78,13 @@ The approval lines contain information about the related invoice and the corresp
 
 ## 🔹 Manually Created Payment Discount Credit Memo
 
-In cases where a payment discount credit memo is manually created for an invoice, it is necessary to mark that invoice as having received a payment discount, so the system does not include it in the automatic creation of payment discount credit memos. On the posted sales invoices, the Apply Discount  action needs to be triggered.
+In cases where a payment discount credit memo is manually created for a posted sales invoice, it is necessary to mark that posted sales invoice as having received a payment discount, so the system does not include it in the automatic creation of payment discount credit memos. On the posted sales invoices, the Apply Discount action needs to be triggered.
 
 ![image](https://github.com/user-attachments/assets/90ea16ea-74dd-4785-a2cc-daa2dc060d04)
 
 ![image](https://github.com/user-attachments/assets/8f8ad2a3-511d-4fe7-863a-563582de21cf)
 
-This action checks the Subsequent Discount field on the invoice, indicating that a payment discount credit memo has been manually created for that invoice. As a result, the system will not consider it during the automatic creation of payment discount credit memos.
+This action checks the Subsequent Discount field on the posted sales invoice, indicating that a payment discount credit memo has been manually created for that invoice. As a result, the system will not consider it during the automatic creation of payment discount credit memos.
 
 ![image](https://github.com/user-attachments/assets/fbd037c8-2cf4-48bf-a7fe-805607b22164)
 
