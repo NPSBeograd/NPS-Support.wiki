@@ -9,8 +9,6 @@ On top of the Base Code, we have delivered different extensions. It covers appli
 
 ## 🔹 How to import Localization package
 
-[Uvoz paketa.webm](https://github.com/user-attachments/assets/0f469bf5-f0fd-45ff-95d4-b481940e469b)
-
 To become acquainted with our Localization, you should perform a package import. This will allow you to receive specific data based on the package you choose to import. For importing a package for Localization, you can choose from three types of packages, depending on your company's needs. Further details are elaborated in the subsequent text.
 
 _**NOTE:** To avoid replacing your settings within your production environment, it is advisable to use an empty environment or sandbox for package imports. This precautionary measure is due to the fact that the imported package contains data that could potentially substitute your own data and configurations._
