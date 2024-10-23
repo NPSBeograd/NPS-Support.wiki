@@ -57,12 +57,13 @@ Allow Line Discount - Determines whether line discounts are allowed. You can cha
 Retail Location - Specifies the retail location for which the price list is used. A retail location cannot have more than one active price list.
 ![image](https://github.com/user-attachments/assets/64fe2b6c-6922-4aee-b9ab-ca0158ca7670)
 
-Note: We recommend that each customer price group be associated with a single location. Although a customer price group from one location can be used for other locations, Business Central recognizes the price in the price list based on the location and the customer price group. It is important to know that a customer price group assigned to another location does not contain the same items. Otherwise, Business Central will report an error if this rule is violated.
+_Note: We recommend that each customer price group be associated with a single location. Although a customer price group from one location can be used for other locations, Business Central recognizes the price in the price list based on the location and the customer price group. It is important to know that a customer price group assigned to another location does not contain the same items. Otherwise, Business Central will report an error if this rule is violated._
 
-3.1	Price Change - Copy Lines
+## 🔹 Price Change - Copy Lines
 
 For every price change, you need to create a new price list. Creating a new price list allows you to preserve the history of all previous prices and price lists. Each price list has its own active period. When you want to activate a new price list, in addition to filling out the General tab, you can use the Copy Lines action to fill in the lines. While creating a new price list, its status is always set to Draft.
-Note: The validity dates of price lists at the same location must not overlap. The end date of the previous price list is 31.05.2024, and the start date of the new price list is 01.06.2024.
+
+__Note: The validity dates of price lists at the same location must not overlap. The end date of the previous price list is 31.05.2024, and the start date of the new price list is 01.06.2024__.
 
 
 
