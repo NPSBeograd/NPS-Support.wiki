@@ -1,4 +1,4 @@
-# 🔶 Over
+# 🔶 Overview
 NPS Sales Price Inventory Value allows you to create and post retail calculations for legal entities primarily engaged in retail. When items are transferred from the wholesale to the retail warehouse, Business Central will automatically generate and post the retail calculation. Additionally, inventory can be directly procured at the retail location, with the retail calculation being generated during the posting of the procurement. This process can be tracked through value entries and general ledger entries.
 Retail prices are defined in sales price lists, where you have the option to make adjustments when prices change. We recommend creating a new price list for every retail price change to maintain a history of changes and to keep an overview of previous prices. The calculation will be generated for each sale if the sales invoice includes an item from the retail location whose price is defined in the active price list.
 
