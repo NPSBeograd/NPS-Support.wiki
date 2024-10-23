@@ -1,4 +1,4 @@
-# 🔶 Settings
+# 🔶 Overview
 
 The NPS Payment Discounts functionality enables the creation of discounts based on early payments from customers within defined time periods, encouraging timely payments. Customers who make payments before the due date can receive a discount percentage defined by the user according to their needs.
 
