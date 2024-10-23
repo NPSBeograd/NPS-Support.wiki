@@ -37,7 +37,7 @@ Price List No. are set up on the Sales and Receivables Setup page.
 
 When you click New on the Sales Price Lists page, a price list opens where you fill in the following fields:
 
-**Code **– Assigned from the configured number series.
+**Code**– Assigned from the configured number series.
 
 **Description**– Specifies the description of the price list.
 
@@ -53,9 +53,9 @@ When you click New on the Sales Price Lists page, a price list opens where you f
 
 **Price Includes VAT** - Specifies the if prices include VAT.
 
-**View Columns for **- It uses price, price, and discount. That's the type of price list.
+**View Columns for**- It uses price, price, and discount. That's the type of price list.
 
-**Status **- Indicates the current state of the price list. It can be in one of the following phases: draft, allowing editing; inactive, where editing or usage is not possible; or active, where editing can be enabled, and the price list is used for price calculations.
+**Status**- Indicates the current state of the price list. It can be in one of the following phases: draft, allowing editing; inactive, where editing or usage is not possible; or active, where editing can be enabled, and the price list is used for price calculations.
 
 **Currency Code** - Determines the currency code of the price list.
 
