@@ -93,16 +93,18 @@
 |-----------|-----------------------------------------|---------:|---------:|
 | PYD       | Payment Discounts                       | 49021750 | 49021799 |
 
+- **NPS rang objekata za RAP**: 49021800 - 49021805
+
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| RAP       | Recommend Apps                          | 49021800 | 49021805 |
+| RAP       | Recommend Apps                          | 49021800 | 49021802 |
 
 
 - **NPS rang objekata za Test Automation**: 49021917- 49022039
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| RAP       | Recommend Apps                          | 49021857 | 49021859 |
+| RAP       | Recommend Apps                          | 49021858 | 49021859 |
 | PYD       | Payment Discounts                       | 49021860 | 49021869 |
 | SPI       | Sales Price Inventory Value             | 49021870 | 49021879 |
 | EIN       | Electronic Invoicing                    | 49021880 | 49021910 |
