@@ -1981,7 +1981,7 @@ For the purpose of sending Invoice Outstanding Position from BC, the following s
 
 **Note:**For sending a large number of emails, it is recommended to use the SMTP option. The parameters for the SMTP server can be obtained from your IT administrators.
 
-Enter **Email Scenario Assignment** in the search bar to assign a scenario for sending Customer Statements using this account.
+Enter **Email Scenario Assignment** in the search bar to assign a scenario for sending IOP using this account.
 
 ![image](https://github.com/user-attachments/assets/8131a215-55aa-40c7-85f0-16a637aeb991)
 
@@ -1989,7 +1989,7 @@ If we want to send Invoice Outstanding Positions from an account that is not the
 
 ![image](https://github.com/user-attachments/assets/a412938c-7872-4483-8d5b-65580c931591)
 
-By selecting Customer Invoice Outstanding Position and Vendor Invoice Outstanding Position, you enable sending Invoice Outstanding Positions through this email account, which is not the default.
+By selecting Customer IOP and Vendor IOP, you enable sending Invoice Outstanding Positions through this email account, which is not the default.
 
 ![image](https://github.com/user-attachments/assets/64554a3a-fba4-4dab-982e-a0bdc1fa78f0)
 
@@ -2000,6 +2000,7 @@ Enter Report Selection – Sales in the search bar. In the usage dropdown, selec
 ![image](https://github.com/user-attachments/assets/f7ac9c5b-2127-4cd3-9538-69a9a4594ace)
 
 The same applies for procurement; select Vendor IOP.
+
 **Note:** If needed, the email text can be changed via the Word Layout.
 
 ## 🔹 Settings on the customer/vendor card
@@ -2012,11 +2013,11 @@ You need to go to any customer/vendor card to assign the document layout, which 
 
 You will receive a list of reports for sales, and it is necessary to add the path to the email attachment (Invoice Outstanding Position) in the Email Attachment Layout field.
 
-Email Body Layout – It can be changed to include any desired text. You can even set a specific text for a particular customer, so that only they will receive the customized text in their email.
-The same applies to vendors; you will receive the document layout for procurement. It is also possible to modify the Email Body Layout, and you will need to configure the Email Attachment Layout as well.
+Email Body Layout – It can be changed to include any desired text. You can even set a specific text for a particular customer, so that only they will receive the customized text in their email. The same applies to vendors; you will receive the document layout for procurement. It is also possible to modify the Email Body Layout, and you will need to configure the Email Attachment Layout as well.
 
 ## 🔹 Email on the Customer/Vendor Card
-For each customer and vendor, it is necessary to enter the email address and language code in the Address and Contacts tab. If something is being sent to a foreign customer or vendor, it will be in English if the language code ENG is filled in on their card.
+
+For each customer and vendor, it is necessary to enter the **email address and language code** in the Address and Contacts tab. If something is being sent to a foreign customer or vendor, it will be in English if the language code ENG is filled in on their card.
 
 ![image](https://github.com/user-attachments/assets/79bec729-e883-4d57-9ac2-56f2bf9ddea2)
 
