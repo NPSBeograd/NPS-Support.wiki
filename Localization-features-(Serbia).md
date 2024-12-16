@@ -1408,6 +1408,10 @@ This report can be printed from the _**Posted Purchase Receipt Document**_.
 
 Type in the search bar _Posted Purchase Receipt Document_. On the open list click on the _Posted Purchase Receipt Document Number_ to print the report. At the _Actions_ tab select _Purchase Price Calculation_. 
 
+![image](https://github.com/user-attachments/assets/4a2ad7eb-d834-4de9-9258-6dceff15d8fe)
+
+![image](https://github.com/user-attachments/assets/6e1a271a-0bbe-4924-963a-cdbeab01c8a9)
+
 The following options are available on the open page:
 
 - _Show Value Entries_ 
