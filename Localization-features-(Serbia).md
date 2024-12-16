@@ -3088,6 +3088,33 @@ On the question form enter the year for which it should be created No. series, t
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-937edd2b-c0e4-4092-bd9f-fd1d17126e84.png)
 
+# 🔶 VAT Records – Bosnia and Herzegovina
+
+For the functioning of the VAT ledger and its reporting, the following setup is required. Enter VAT Posting Setup in the search bar. A window will open for configuring the VAT Business Posting Group and VAT Product Posting Group, with identifiers, VAT percentages, and VAT calculation types.
+
+![image](https://github.com/user-attachments/assets/aaf2c2c5-3d3d-4f99-91ff-4309db57a539)
+
+In the same VAT Posting Setup table, document types are entered in the Document Type field.
+
+**Sales Document Types:**
+01 – Outgoing invoices for goods and services
+02 – Outgoing invoices for personal use (non-business purposes)
+03 – Outgoing prepayment invoices 
+04 – Customs Declaration (Import)
+05 – Other invoices
+
+**Purchase Document Types:**
+01 – Incoming invoices for goods and services from domestic suppliers
+02 – Incoming invoices for personal use (non-business purposes)
+03 – Incoming prepayment invoices
+04 – Customs Declaration (Import)
+05 – Other (invoices for services received from abroad)
+
+![image](https://github.com/user-attachments/assets/26663271-97b8-44a1-bb26-9ea4fa88c8e7)
+
+
+
+
 
 
 
