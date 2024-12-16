@@ -3097,6 +3097,7 @@ For the functioning of the VAT ledger and its reporting, the following setup is 
 In the same VAT Posting Setup table, document types are entered in the Document Type field.
 
 **Sales Document Types:**
+
 01 – Outgoing invoices for goods and services
 
 02 – Outgoing invoices for personal use (non-business purposes)
@@ -3108,6 +3109,7 @@ In the same VAT Posting Setup table, document types are entered in the Document 
 05 – Other invoices
 
 **Purchase Document Types:**
+
 01 – Incoming invoices for goods and services from domestic suppliers
 
 02 – Incoming invoices for personal use (non-business purposes)
