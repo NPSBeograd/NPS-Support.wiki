@@ -2029,12 +2029,17 @@ Emails can be sent in bulk from the customer list using the Actions -> Send Invo
 
 Customer Email – IOP:
 
-Show Customers Without Open Items: Displays customers who have no open items, with a balance of 0.00.
-Show Amounts in LCY: Displays amounts in the local currency.
-View Customer IOS: Allows previewing without sending.
-No.: Enables filtering by customer number.
-Date Filter: This field is mandatory, and the end date for viewing open items must be entered. BC automatically sets the start date, so only the end date needs to be specified.
-Preview & Close: Allows previewing if the View Customer IOS checkbox is selected; otherwise, the IOP will be sent to the customer's configured email address.
+**Show Customers Without Open Items:** Displays customers who have no open items, with a balance of 0.00.
+
+**Show Amounts in LCY:** Displays amounts in the local currency.
+
+**View Customer IOS: **Allows previewing without sending.
+
+**No.:** Enables filtering by customer number.
+
+**Date Filter:** This field is mandatory, and the end date for viewing open items must be entered. BC automatically sets the start date, so only the end date needs to be specified.
+
+**Preview & Close:** Allows previewing if the View Customer IOS checkbox is selected; otherwise, the IOP will be sent to the customer's configured email address.
 
 # 🔶 FAM - Fixed Assets Management
 
