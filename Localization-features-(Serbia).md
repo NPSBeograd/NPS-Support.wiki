@@ -3123,6 +3123,12 @@ In the same VAT Posting Setup table, document types are entered in the Document 
 
 ![image](https://github.com/user-attachments/assets/26663271-97b8-44a1-bb26-9ea4fa88c8e7)
 
+## 🔹 VAT Books
+
+To comply with legal requirements, a special VAT Books functionality has been created, allowing users to configure reports for the Purchase VAT Book (KUF) and Sales VAT Book (KIF). Within the same book, it is also possible to generate other specific overviews related to VAT records.
+
+You can access VAT Books from the menu or by entering the keyword VAT Books in the search bar.
+
 
 
 
