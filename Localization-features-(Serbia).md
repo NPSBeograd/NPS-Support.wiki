@@ -1973,9 +1973,11 @@ For the purpose of sending Invoice Outstanding Position from BC, the following s
 
 ![image](https://github.com/user-attachments/assets/a2adf2e0-7a3b-4258-9565-d38ed07ce956)
 
-OPTION 1 - Microsoft 365: A shared mailbox from which emails are sent. This setup is intended for users with a Microsoft license.
-OPTION 2 - Current User: Emails are sent from the user currently logged into BC. This setup is also intended for users with a Microsoft license.
-OPTION 3 - SMTP Server: Used to send emails via an external mail server.
+**OPTION 1 **- Microsoft 365: A shared mailbox from which emails are sent. This setup is intended for users with a Microsoft license.
+
+**OPTION 2** - Current User: Emails are sent from the user currently logged into BC. This setup is also intended for users with a Microsoft license.
+
+**OPTION 3** - SMTP Server: Used to send emails via an external mail server.
 
 **Note: **For sending a large number of emails, it is recommended to use the SMTP option. The parameters for the SMTP server can be obtained from your IT administrators.
 
@@ -2033,7 +2035,7 @@ Customer Email – IOP:
 
 **Show Amounts in LCY:** Displays amounts in the local currency.
 
-**View Customer IOS: **Allows previewing without sending.
+**View Customer IOS:** Allows previewing without sending.
 
 **No.:** Enables filtering by customer number.
 
