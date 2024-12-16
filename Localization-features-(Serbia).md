@@ -3098,17 +3098,26 @@ In the same VAT Posting Setup table, document types are entered in the Document 
 
 **Sales Document Types:**
 01 – Outgoing invoices for goods and services
+
 02 – Outgoing invoices for personal use (non-business purposes)
+
 03 – Outgoing prepayment invoices 
+
 04 – Customs Declaration (Import)
+
 05 – Other invoices
 
 **Purchase Document Types:**
 01 – Incoming invoices for goods and services from domestic suppliers
+
 02 – Incoming invoices for personal use (non-business purposes)
+
 03 – Incoming prepayment invoices
+
 04 – Customs Declaration (Import)
+
 05 – Other (invoices for services received from abroad)
+
 
 ![image](https://github.com/user-attachments/assets/26663271-97b8-44a1-bb26-9ea4fa88c8e7)
 
