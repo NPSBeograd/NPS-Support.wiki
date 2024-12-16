@@ -1965,6 +1965,77 @@ Type in the search bar _Commitent Analysis Summary_. The following options are a
 
 Choose _Print_ or _Preview_ action to print or show a document.
 
+# 🔶 Sending Invoice Outstanding Position
+
+For the purpose of sending Invoice Outstanding Position from BC, the following setup is required. Enter Set Up Email in the search bar.
+
+![image](https://github.com/user-attachments/assets/d4305491-47d5-46ea-b7b9-5a846e8d4d55)
+
+![image](https://github.com/user-attachments/assets/a2adf2e0-7a3b-4258-9565-d38ed07ce956)
+
+OPTION 1 - Microsoft 365: A shared mailbox from which emails are sent. This setup is intended for users with a Microsoft license.
+OPTION 2 - Current User: Emails are sent from the user currently logged into BC. This setup is also intended for users with a Microsoft license.
+OPTION 3 - SMTP Server: Used to send emails via an external mail server.
+
+**Note: **For sending a large number of emails, it is recommended to use the SMTP option. The parameters for the SMTP server can be obtained from your IT administrators.
+
+Enter **Email Scenario Assignment** in the search bar to assign a scenario for sending Customer Statements using this account.
+
+![image](https://github.com/user-attachments/assets/8131a215-55aa-40c7-85f0-16a637aeb991)
+
+If we want to send Invoice Outstanding Positions from an account that is not the default, it is necessary to assign a scenario. This refers to the shared account.
+
+![image](https://github.com/user-attachments/assets/a412938c-7872-4483-8d5b-65580c931591)
+
+By selecting Customer Invoice Outstanding Position and Vendor Invoice Outstanding Position, you enable sending Invoice Outstanding Positions through this email account, which is not the default.
+
+![image](https://github.com/user-attachments/assets/64554a3a-fba4-4dab-982e-a0bdc1fa78f0)
+
+## 🔹 Selecting the report for sending (sales and procurement)
+
+Enter Report Selection – Sales in the search bar. In the usage dropdown, select Customer IOP.
+
+![image](https://github.com/user-attachments/assets/f7ac9c5b-2127-4cd3-9538-69a9a4594ace)
+
+The same applies for procurement; select Vendor IOP.
+**Note:** If needed, the email text can be changed via the Word Layout.
+
+## 🔹 Settings on the customer/vendor card
+
+You need to go to any customer/vendor card to assign the document layout, which includes the Invoice Outstanding Positions for sending via email. This does not need to be done on every customer card; it is only necessary to configure it once on one card.
+
+![image](https://github.com/user-attachments/assets/80fd80b5-11db-4d2f-b557-60c1cda74bac)
+
+![image](https://github.com/user-attachments/assets/2f09dbe4-a04e-45a4-90b1-f2ea272a9936)
+
+You will receive a list of reports for sales, and it is necessary to add the path to the email attachment (Invoice Outstanding Position) in the Email Attachment Layout field.
+
+Email Body Layout – It can be changed to include any desired text. You can even set a specific text for a particular customer, so that only they will receive the customized text in their email.
+The same applies to vendors; you will receive the document layout for procurement. It is also possible to modify the Email Body Layout, and you will need to configure the Email Attachment Layout as well.
+
+## 🔹 Email on the Customer/Vendor Card
+For each customer and vendor, it is necessary to enter the email address and language code in the Address and Contacts tab. If something is being sent to a foreign customer or vendor, it will be in English if the language code ENG is filled in on their card.
+
+![image](https://github.com/user-attachments/assets/79bec729-e883-4d57-9ac2-56f2bf9ddea2)
+
+## 🔹 Sending Emails
+Emails can be sent in bulk from the customer list using the Actions -> Send Invoice Outstanding Position Emails to Customers function, or individually from the customer card. The same applies to vendors.
+
+![image](https://github.com/user-attachments/assets/1538a18f-b24b-45b6-b651-29ee2d09820d)
+
+![image](https://github.com/user-attachments/assets/7bf90815-73ef-40ea-b7dc-0a47452886d8)
+
+![image](https://github.com/user-attachments/assets/f3aaf05c-32fc-453f-8468-8a170c3366ad)
+
+Customer Email – IOP:
+
+Show Customers Without Open Items: Displays customers who have no open items, with a balance of 0.00.
+Show Amounts in LCY: Displays amounts in the local currency.
+View Customer IOS: Allows previewing without sending.
+No.: Enables filtering by customer number.
+Date Filter: This field is mandatory, and the end date for viewing open items must be entered. BC automatically sets the start date, so only the end date needs to be specified.
+Preview & Close: Allows previewing if the View Customer IOS checkbox is selected; otherwise, the IOP will be sent to the customer's configured email address.
+
 # 🔶 FAM - Fixed Assets Management
 
 ## 🔹 FA History
