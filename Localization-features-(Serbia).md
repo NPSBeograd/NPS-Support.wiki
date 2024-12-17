@@ -3129,6 +3129,37 @@ To comply with legal requirements, a special VAT Books functionality has been cr
 
 You can access VAT Books from the menu or by entering the keyword VAT Books in the search bar.
 
+![image](https://github.com/user-attachments/assets/d04759df-5166-4166-910c-0b989d18fc59)
+
+The VAT books should be defined so that each section within KUF and KIF represents a separate VAT book. For both books, the following settings need to be configured:
+
+* Column names
+
+* VAT book groups and identifiers
+
+A new book is created by clicking the New option. Enter the VAT book code (KUF and KIF) in the Code field and the name of the book in the Description field. For each book, appropriate columns must be defined, as shown in the example image.
+
+![image](https://github.com/user-attachments/assets/077d9f58-c3b5-47e3-ada5-c20c3f1c6857)
+
+KIF
+![image](https://github.com/user-attachments/assets/6bbd9465-2ed7-4f9d-89e6-ca9eaa4e853c)
+
+KUF
+![image](https://github.com/user-attachments/assets/171ad330-1e96-47bf-841e-44b9ebd2e875)
+
+Vat Books Groups
+
+![image](https://github.com/user-attachments/assets/5630ef2b-eebe-4561-b1bc-94089490cf13)
+
+![image](https://github.com/user-attachments/assets/4a615d02-75fb-4e9a-95be-1866fa6e2cec)
+
+
+
+
+
+
+
+
 
 
 
