@@ -3142,9 +3142,11 @@ A new book is created by clicking the New option. Enter the VAT book code (KUF a
 ![image](https://github.com/user-attachments/assets/077d9f58-c3b5-47e3-ada5-c20c3f1c6857)
 
 KIF
+
 ![image](https://github.com/user-attachments/assets/6bbd9465-2ed7-4f9d-89e6-ca9eaa4e853c)
 
 KUF
+
 ![image](https://github.com/user-attachments/assets/171ad330-1e96-47bf-841e-44b9ebd2e875)
 
 Vat Books Groups
