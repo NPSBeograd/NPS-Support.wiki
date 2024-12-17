@@ -3153,9 +3153,13 @@ Vat Books Groups
 
 ![image](https://github.com/user-attachments/assets/48d5e8ff-d281-4e76-9e68-7061b634664c)
 
-![image](https://github.com/user-attachments/assets/e14a87f0-2357-41c2-8ec2-2edcaddc52a4)
-
 ![image](https://github.com/user-attachments/assets/46c463e4-b15e-4cfe-8c0a-af2fa3eef214)
+
+![image](https://github.com/user-attachments/assets/55325b45-777e-41c0-80e5-e09d51687fb0)
+
+This section displays the column names entered for the KUF and KIF books. By clicking **Edit list**, the fields can be modified.
+
+![image](https://github.com/user-attachments/assets/33081bf0-57ca-4644-b61b-20be01239851)
 
 
 
