@@ -3149,7 +3149,7 @@ KUF
 
 ![image](https://github.com/user-attachments/assets/171ad330-1e96-47bf-841e-44b9ebd2e875)
 
-Vat Books Groups
+## 🔹 Vat Books Groups
 
 ![image](https://github.com/user-attachments/assets/48d5e8ff-d281-4e76-9e68-7061b634664c)
 
@@ -3157,9 +3157,29 @@ Vat Books Groups
 
 ![image](https://github.com/user-attachments/assets/55325b45-777e-41c0-80e5-e09d51687fb0)
 
+## 🔹 VAT Book Setup
+
 This section displays the column names entered for the KUF and KIF books. By clicking **Edit list**, the fields can be modified.
 
 ![image](https://github.com/user-attachments/assets/33081bf0-57ca-4644-b61b-20be01239851)
+
+## 🔹 VAT Review
+
+You can easily modify the date filter at any time to match your needs.
+
+![image](https://github.com/user-attachments/assets/f1f66696-f022-43fa-86fe-2d9abe1fdd95)
+
+## 🔹 VAT reports
+
+The VAT reports used for Bosnia and Herzegovina are the VAT Book and VAT Return Export to CSV.
+
+![image](https://github.com/user-attachments/assets/d44cafc0-872e-4234-b7fc-caa9b87d2461)
+
+
+
+
+
+
 
 
 
