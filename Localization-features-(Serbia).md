@@ -1979,7 +1979,7 @@ For the purpose of sending Invoice Outstanding Position from BC, the following s
 
 **OPTION 3** - SMTP Server: Used to send emails via an external mail server.
 
-**Note:**For sending a large number of emails, it is recommended to use the SMTP option. The parameters for the SMTP server can be obtained from your IT administrators.
+**Note:** For sending a large number of emails, it is recommended to use the SMTP option. The parameters for the SMTP server can be obtained from your IT administrators.
 
 Enter **Email Scenario Assignment** in the search bar to assign a scenario for sending IOP using this account.
 
@@ -1991,13 +1991,13 @@ If we want to send Invoice Outstanding Positions from an account that is not the
 
 By selecting Customer IOP and Vendor IOP, you enable sending Invoice Outstanding Positions through this email account, which is not the default.
 
-![image](https://github.com/user-attachments/assets/64554a3a-fba4-4dab-982e-a0bdc1fa78f0)
+![image](https://github.com/user-attachments/assets/81348998-07db-4b72-b390-15a62f57f20b)
 
 ## 🔹 Selecting the report for sending (sales and procurement)
 
 Enter Report Selection – Sales in the search bar. In the usage dropdown, select Customer IOP.
 
-![image](https://github.com/user-attachments/assets/f7ac9c5b-2127-4cd3-9538-69a9a4594ace)
+![image](https://github.com/user-attachments/assets/6e293160-31c7-4d06-9559-ff0ec5cc1217)
 
 The same applies for procurement; select Vendor IOP.
 
