@@ -2005,11 +2005,11 @@ The same applies for procurement; select Vendor IOP.
 
 ## 🔹 Settings on the customer/vendor card
 
-You need to go to any customer/vendor card to assign the document layout, which includes the Invoice Outstanding Positions for sending via email. This does not need to be done on every customer card; it is only necessary to configure it once on one card.
+You need to go to any customer/vendor card to assign the **Document Layout**, which includes the Invoice Outstanding Positions for sending via email. This does not need to be done on every customer card; it is only necessary to configure it once on one card.
 
 ![image](https://github.com/user-attachments/assets/80fd80b5-11db-4d2f-b557-60c1cda74bac)
 
-![image](https://github.com/user-attachments/assets/2f09dbe4-a04e-45a4-90b1-f2ea272a9936)
+![image](https://github.com/user-attachments/assets/476bdbdd-752d-4503-8b79-26e37aa5e14e)
 
 You will receive a list of reports for sales, and it is necessary to add the path to the email attachment (Invoice Outstanding Position) in the Email Attachment Layout field.
 
