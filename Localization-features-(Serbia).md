@@ -2430,9 +2430,6 @@ The Postponed VAT feature is used every time the VAT amount is to be suspended a
 
 Postponed VAT is used in sales and purchases.
 
-VAT Posting Setup
-Before posting postponed VAT on purchase or sales invoice, VAT posting Setup should be created existing combinations should be changed. 
-
 SALES
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3005659-4074-42de-a06f-cb32843dde3c.png)
