@@ -3168,6 +3168,9 @@ You can easily modify the date filter at any time to match your needs.
 
 ![image](https://github.com/user-attachments/assets/f1f66696-f022-43fa-86fe-2d9abe1fdd95)
 
+![image](https://github.com/user-attachments/assets/b7c0b11a-e0da-4cef-be86-0fbc2b210e4b)
+
+
 ## 🔹 VAT reports
 
 The VAT reports used for Bosnia and Herzegovina are the VAT Book and VAT Return Export to CSV.
