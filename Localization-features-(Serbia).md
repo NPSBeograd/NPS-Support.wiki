@@ -3207,7 +3207,21 @@ The final step is to click **Enable**, and the connection will be activated. The
 
 ## 🔹 Printing of the fiscal receipt
 
+From the Posted Sales Invoices document, initiate the Print Fiscal Receipt with Customer action.
+
 ![image](https://github.com/user-attachments/assets/93260f8e-5a9d-45fe-b68d-26a9d30b61a6)
+
+**Note:** If the invoice is in a foreign currency, it will be sent to fiscalization in the local currency.
+
+Once the invoice is successfully fiscalized, it will receive a **Fiscal Inv. Sales No**., which can be seen in the **Invoice Details tab**.
+
+![image](https://github.com/user-attachments/assets/d5b8d967-35ed-4bb2-8cfc-17caebb565e8)
+
+
+
+
+
+
 
 
 
