@@ -3177,6 +3177,20 @@ The VAT reports used for Bosnia and Herzegovina are the VAT Book and VAT Return 
 
 ![image](https://github.com/user-attachments/assets/d44cafc0-872e-4234-b7fc-caa9b87d2461)
 
+![image](https://github.com/user-attachments/assets/c312a92c-cde1-441c-bcaf-c92fe90f73bf)
+
+![image](https://github.com/user-attachments/assets/719380d1-690a-41ad-ae0c-8cfb07986650)
+
+By clicking Export VAT Books to CSV, a page for entering the date filter will open. After clicking OK, the file will be exported and ready for further import into the VAT return submission system.
+
+![image](https://github.com/user-attachments/assets/9d51100a-1cf7-492e-9b86-c5bc7bbec7e0)
+
+![image](https://github.com/user-attachments/assets/9282eea6-2378-4f18-ac36-91dd77b06d2f)
+
+
+
+
+
 
 
 
