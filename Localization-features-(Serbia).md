@@ -3148,6 +3148,8 @@ KUF
 
 ## 🔹 Vat Books Groups
 
+On the VAT Posting Groups page, you enter the VAT Identifiers that are defined in the VAT Posting Setup table. Clicking on VAT Identifiers opens a page for entering all defined identifiers. They are entered separately for KIF and FUF, with each ledger assigned its corresponding identifier.
+
 ![image](https://github.com/user-attachments/assets/48d5e8ff-d281-4e76-9e68-7061b634664c)
 
 ![image](https://github.com/user-attachments/assets/46c463e4-b15e-4cfe-8c0a-af2fa3eef214)
