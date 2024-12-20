@@ -3187,6 +3187,37 @@ By clicking Export VAT Books to CSV, a page for entering the date filter will op
 
 ![image](https://github.com/user-attachments/assets/9282eea6-2378-4f18-ac36-91dd77b06d2f)
 
+# 🔶 Fiscalization for Bosnia and Herzegovina
+
+To establish a connection between the fiscalization service and Business Central, you need to search for Service Connections -> Fiscalization Application Setup (BIH).
+
+![image](https://github.com/user-attachments/assets/f22d1a3b-fb36-4e11-9994-7e8ec33e19e5)
+
+A setup page will appear where you need to select Fiscalization Implementation (TRING) and configure the URL, as shown in the image.
+
+![image](https://github.com/user-attachments/assets/3c6bb583-38e6-4ec6-b8ae-efd194e58d46)
+
+You will get the URLs in the Service tab and the Service Paths tab.
+
+![image](https://github.com/user-attachments/assets/8665071d-cdd9-4d3e-ae62-c9f65bd0306c)
+
+The final step is to click **Enable**, and the connection will be activated. The remaining options within the setup are explained further in the text.
+
+![image](https://github.com/user-attachments/assets/d6e586de-29ea-4d57-a031-4a7af3993872)
+
+## 🔹 Printing of the fiscal receipt
+
+![image](https://github.com/user-attachments/assets/93260f8e-5a9d-45fe-b68d-26a9d30b61a6)
+
+
+
+
+
+
+
+
+
+
 
 
 
