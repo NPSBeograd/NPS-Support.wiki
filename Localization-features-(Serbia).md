@@ -3229,7 +3229,7 @@ When the credit note is created through the **Cancel** function, a correction cr
 
 ![image](https://github.com/user-attachments/assets/5b37608a-cc76-46ab-965d-28f552b351fe)
 
-![image](https://github.com/user-attachments/assets/0f80f3de-35f7-4383-a84f-bb1507299ce2)
+![image](https://github.com/user-attachments/assets/657d113b-7825-4ada-b487-d03b1a8e5554)
 
 If the fiscal receipt number needs to be added or modified, it can be done by updating the document.
 
