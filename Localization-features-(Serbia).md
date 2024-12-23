@@ -3241,7 +3241,7 @@ Reports are printed from the settings menu. First, navigate to **Service Connect
 
 ![image](https://github.com/user-attachments/assets/40931bdf-2308-4384-a127-12f1deba5779)
 
-![image](https://github.com/user-attachments/assets/5eef8104-33e3-4f1d-be11-1d66b6e188e1)
+![image](https://github.com/user-attachments/assets/157ed475-cc8b-4134-9cb7-c23b3baf243f)
 
 
 
