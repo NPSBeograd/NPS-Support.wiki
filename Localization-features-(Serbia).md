@@ -3217,6 +3217,26 @@ Once the invoice is successfully fiscalized, it will receive a **Fiscal Inv. Sal
 
 ![image](https://github.com/user-attachments/assets/d5b8d967-35ed-4bb2-8cfc-17caebb565e8)
 
+## 🔹 Print a duplicate fiscal receipt
+
+On the fiscal receipt printout, you have the option to select **Print Duplicate Fiscal Receipt**. This function is initiated from an evidenced sales document. The functionality allows the fiscal receipt to be reprinted from the fiscal printer.
+
+![image](https://github.com/user-attachments/assets/13de3a3e-d9fb-4211-8028-9b35c02a0baa)
+
+## 🔹 Sales Credit memo
+
+When the credit note is created through the **Cancel** function, a correction credit note is generated. During document copying, the fiscal receipt number from the invoice being claimed will automatically populate the **Fiscal Inv. Sales No.** field on the posted sales credit note. Each sales credit note will display the fiscal receipt number being reversed in the **Credit Memo Details** tab.
+
+![image](https://github.com/user-attachments/assets/5b37608a-cc76-46ab-965d-28f552b351fe)
+
+![image](https://github.com/user-attachments/assets/0f80f3de-35f7-4383-a84f-bb1507299ce2)
+
+If the fiscal receipt number needs to be added or modified, it can be done by updating the document.
+
+![image](https://github.com/user-attachments/assets/6a6fa70e-2cd0-4219-abc3-fdae78e44aa1)
+
+## 🔹 Report Printing
+
 
 
 
