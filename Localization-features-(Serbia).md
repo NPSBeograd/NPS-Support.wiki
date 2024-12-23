@@ -581,8 +581,8 @@ Click on New and set some of the standard fields:
 5.	_Vendor/Customer posting groups_ – this option exists if there is a need to change vendor or customer posting group for the purpose of specific posting scheme
 6.	_Payment method_ – used to define payment method for our document type, it can be chosen as type of balance account (G/L account or Bank account)
 
-8.	_Check_ if it is for Internal correction – for Credit notes and Return orders
-9.	_Document type_ – it can be a choice between existing document types: offer, order, invoice, credit note, return order, blanket order. 
+8.	_Check_ if it is for Internal correction – for Credit memo and Return orders
+9.	_Document type_ – it can be a choice between existing document types: offer, order, invoice, credit memo, return order, blanket order. 
 
 This setting will affect on visibility within different document types. For instance, if our document subtype is for sales invoice, it will not be offered for selection in any other sales document.
 
@@ -596,7 +596,7 @@ Document subtypes can be created and used in various transactions such as:
 1.	Sales/Purchase return
 2.	Sales/Purchase prepayment
 3.	Sales return for sales from the previous fiscal year
-4.	Debit and credit notes
+4.	Debit and credit memo
 5.	Payment discounts and sales/purchase discounts
 6.	Different expenses, such as gifts given to customers for presentation of products etc
 
@@ -3225,7 +3225,7 @@ On the fiscal receipt printout, you have the option to select **Print Duplicate 
 
 ## 🔹 Sales Credit memo
 
-When the credit note is created through the **Cancel** function, a correction credit note is generated. During document copying, the fiscal receipt number from the invoice being claimed will automatically populate the **Fiscal Inv. Sales No.** field on the posted sales credit note. Each sales credit note will display the fiscal receipt number being reversed in the **Credit Memo Details** tab.
+When the credit memo is created through the **Cancel** function, a correction credit memo is generated. During document copying, the fiscal receipt number from the invoice being claimed will automatically populate the **Fiscal Inv. Sales No.** field on the posted sales credit memo. Each sales credit memo will display the fiscal receipt number being reversed in the **Credit Memo Details** tab.
 
 ![image](https://github.com/user-attachments/assets/5b37608a-cc76-46ab-965d-28f552b351fe)
 
@@ -3236,6 +3236,12 @@ If the fiscal receipt number needs to be added or modified, it can be done by up
 ![image](https://github.com/user-attachments/assets/6a6fa70e-2cd0-4219-abc3-fdae78e44aa1)
 
 ## 🔹 Report Printing
+
+Reports are printed from the settings menu. First, navigate to **Service Connections**, and then select Fisc. Application Setup (BIH).
+
+![image](https://github.com/user-attachments/assets/40931bdf-2308-4384-a127-12f1deba5779)
+
+![image](https://github.com/user-attachments/assets/5eef8104-33e3-4f1d-be11-1d66b6e188e1)
 
 
 
