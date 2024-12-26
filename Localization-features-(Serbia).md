@@ -2511,6 +2511,8 @@ When you want to realize a posted service invoice or a posted service credit mem
 
 ![image](https://github.com/user-attachments/assets/95a94d67-1a85-4414-a570-07ea3e8f07fd)
 
+If a correction of the realization is necessary, the function **Correct Realized VAT** is used from the posted documents. This will reverse the entries that realized the VAT, and the VAT will once again be unrealized.
+
 ## 🔹 Reverse Charge VAT
 
 Reverse Charge Vat applies to some purchases from abroad. Purchases will be calculated according to Reverse Charge VAT, which is defined by the VAT Law.
