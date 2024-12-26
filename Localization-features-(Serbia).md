@@ -388,7 +388,7 @@ For your VAT calculation to be easier to work with, you should define VAT Identi
 |--|--|--|
 | [VAT book groups](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-book-groups) | Define the lines of a VAT reporting form| |
 | [VAT identifiers](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-identifiers) | Describes the posting of VAT Identifier when posting VAT entries for a certain combination of   Posting Group | |
-| [ Postponed VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-postponed-vat)| VAT amount is to be suspended as it is not possible to settle it at a given time. .||
+| [ Postponed VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-postponed-vat-in-sales-and-procurement)| VAT amount is to be suspended as it is not possible to settle it at a given time. .||
 | [Reverse Charge VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-charge-vat) | It is calculated on some services from abroad. | |
 
 ## 🔹 RVE - Reverse
