@@ -2424,7 +2424,7 @@ Once the POPDV form has been set up, a report review can be run:
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-16245974-c1d5-49d3-85f9-7991a44bd9ae.png)
 
-## 🔹 Postponed VAT
+## 🔹 Postponed VAT in Sales and Procurement
 
 The Postponed VAT feature is used every time the VAT amount is to be suspended as it is not possible to settle it at a given time. In case when posting purchase invoice is in one accounting period and VAT is in another, it is necessary to postpone the deduction of the VAT amount. 
 
@@ -2490,6 +2490,28 @@ VAT Entries must be posted on realized VAT Date
 Check General Ledger Entries that are posted on realized VAT Date.
 
 VAT Entries must be posted on corrected VAT Date.Additional VAT Entry is created but original entry is updated with Remaining Corrected Base and Remaining Corrected Amount.
+
+## 🔹 Setup and Posting of Service Documents with Postponed VAT
+
+The setup is the same as in procurement and sales. It is necessary to assign the Sales VAT Unreal. Account in the VAT posting setup. This ensures that when creating a service invoice or service credit memo, if we remove the date from the document header, the VAT is posted to Postponed VAT.
+
+![image](https://github.com/user-attachments/assets/851cdd3b-df46-4c26-a2b5-12730cdf1bf8)
+
+Service Invoice
+
+![image](https://github.com/user-attachments/assets/decdb79b-e3d4-4f6b-9871-45277767a4b2)
+
+Service Credit Memo
+
+![image](https://github.com/user-attachments/assets/4cafea2b-1b22-4ffb-8d08-8823fd0acc28)
+
+When you want to realize a posted service invoice or a posted service credit memo, the function **Post Realized VAT** is selected.
+
+![image](https://github.com/user-attachments/assets/02414b7c-b753-4ac3-b8a3-2b9765720483)
+
+![image](https://github.com/user-attachments/assets/95a94d67-1a85-4414-a570-07ea3e8f07fd)
+
+
 
 ## 🔹 Reverse Charge VAT
 
