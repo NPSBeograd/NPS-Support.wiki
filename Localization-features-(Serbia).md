@@ -2499,7 +2499,7 @@ The setup is the same as in procurement and sales. It is necessary to assign the
 
 Service Invoice
 
-![image](https://github.com/user-attachments/assets/decdb79b-e3d4-4f6b-9871-45277767a4b2)
+![image](https://github.com/user-attachments/assets/299c0295-fc48-464b-9115-b9a57c8b8ad3)
 
 Service Credit Memo
 
@@ -2510,8 +2510,6 @@ When you want to realize a posted service invoice or a posted service credit mem
 ![image](https://github.com/user-attachments/assets/02414b7c-b753-4ac3-b8a3-2b9765720483)
 
 ![image](https://github.com/user-attachments/assets/95a94d67-1a85-4414-a570-07ea3e8f07fd)
-
-
 
 ## 🔹 Reverse Charge VAT
 
