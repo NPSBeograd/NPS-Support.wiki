@@ -3107,6 +3107,25 @@ On the question form enter the year for which it should be created No. series, t
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-937edd2b-c0e4-4092-bd9f-fd1d17126e84.png)
 
+## 🔹 Closing the Income Statement
+
+The process of closing the fiscal year begins on the NPS Closing Income Statement page. To find it, type NPS Closing Income Statement into the search bar:
+
+![image](https://github.com/user-attachments/assets/7cfce0dd-f793-48bf-bc58-4ffadabd8a24)
+
+Before initiating the process, ensure that accounts from class 5 and class 6 have the **Income Statement** option selected in the Income/Balance field. All other accounts in this field should be set to Balance Sheet.
+
+On the Options tab, the Fiscal Year Ending Date is automatically populated with the fiscal year being closed and does not require manual adjustment.
+
+Select the General **Journal Template** and **General Journal Batch** where the system will record the account lines to be closed. These will be used for automatic posting of the closure.
+
+**The Document No.** field will specify the document number assigned during automatic posting.
+
+The closing balance will be transferred to the **Retained Earnings Account**.
+
+Insert General Journal – When this option is selected, the system will automatically populate the posting entry. If dimensions are mandatory for general ledger accounts, the entry must include all required dimensions for successful posting. To post without dimensions, this option must be turned off.
+
+
 # 🔶 VAT Records – Bosnia and Herzegovina
 
 For the functioning of the VAT ledger and its reporting, the following setup is required. Enter VAT Posting Setup in the search bar. A window will open for configuring the VAT Business Posting Group and VAT Product Posting Group, with identifiers, VAT percentages, and VAT calculation types.
