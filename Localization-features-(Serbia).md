@@ -342,6 +342,11 @@ The program shows error and prevents the negative posting of Item on Location in
 
 ## 🔹 DCA - Debit Credit Amounts
 
+
+This functionality provides users with an easy way to change the posting side of transactions, which is particularly useful in situations where corrections or adjustments need to be made to customer, vendor, bank, or FA accounts. It allows for quick and efficient updates to the debit and credit sides without the need for manually deleting and re-entering data.
+
+This option is very useful in daily operations as it allows you to change the posting sides in just a few steps, saving time and reducing the risk of errors in the process.
+
 ## 🔹 COM - Compensation
 
 This functionality is created for planning, contracting and posting obligations fall due by compensating Customers and Vendors, creating related document called _Compensation proposal_.
