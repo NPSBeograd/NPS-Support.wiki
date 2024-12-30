@@ -348,9 +348,10 @@ This option is very useful in daily operations as it allows you to change the po
 
 |  Feature|Description  | Release |
 |--|--|--|
-| [Change debit credit side](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-change-debit-credit-side)| xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
-| [Red reversal posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-red-reversal-posting)|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |  |
-| [One-side posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-one-side-posting)|xxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
+| [Change debit credit side](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-change-debit-credit-side)|This functionality allows you to change posting side of transactions.|  |
+| [Red reversal posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-red-reversal-posting)|
+Sometimes a user wants to undo a shipment or a receipt. In these situations, it is recommended to perform the undo as a red reversal posting, which creates a transaction with the opposite sign on the same side.|  |
+| [One-side posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-one-side-posting)|For certain accounts, it is possible to set the posting to only one side, such as a credit amount. This setting is made on the G/L Account Card.|  |
 
 
 ## 🔹 COM - Compensation
