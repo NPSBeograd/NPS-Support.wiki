@@ -3123,8 +3123,13 @@ Select the General **Journal Template** and **General Journal Batch** where the 
 
 The closing balance will be transferred to the **Retained Earnings Account**.
 
-Insert General Journal – When this option is selected, the system will automatically populate the posting entry. If dimensions are mandatory for general ledger accounts, the entry must include all required dimensions for successful posting. To post without dimensions, this option must be turned off.
+**Insert General Journal** – When this option is selected, the system will automatically populate the posting entry. If dimensions are mandatory for general ledger accounts, the entry must include all required dimensions for successful posting. To post without dimensions, this option must be turned off.
 
+**Dimensions** – You can select dimensions if you want to post the closing of the income statement with dimensions. If you do not wish to post with dimensions, you will leave them unselected, and only one entry will be created for each account.
+
+After closing the expense accounts, restart the process and close the revenue accounts following the same procedure. After transferring expenses to account 599 and revenues to account 699, transfer the amounts from these accounts to the accounts in class 7.
+
+![image](https://github.com/user-attachments/assets/157704ad-624d-4ffa-be1e-fc538eafe115)
 
 # 🔶 VAT Records – Bosnia and Herzegovina
 
