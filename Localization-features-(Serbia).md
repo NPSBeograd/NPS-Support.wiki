@@ -348,9 +348,9 @@ This option is very useful in daily operations as it allows you to change the po
 
 |  Feature|Description  | Release |
 |--|--|--|
-| [Change debit credit side] (https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-history)| xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
-| [Red reversal posting] (https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-preparation-posting-type)|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |  |
-| [One-side posting ](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-details)|xxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
+| [Change debit credit side](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-change-debit-credit-side)| xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
+| [Red reversal posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-red-reversal-posting)|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |  |
+| [One-side posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-details)|xxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
 
 
 ## 🔹 COM - Compensation
