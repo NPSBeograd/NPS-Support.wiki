@@ -350,7 +350,7 @@ This option is very useful in daily operations as it allows you to change the po
 |--|--|--|
 | [Change debit credit side](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-change-debit-credit-side)| xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
 | [Red reversal posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-red-reversal-posting)|xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |  |
-| [One-side posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fa-details)|xxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
+| [One-side posting](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-one-side-posting)|xxxxxxxxxxxxxxxxxxxxxxxxxxxx|  |
 
 
 ## 🔹 COM - Compensation
