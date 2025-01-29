@@ -13,13 +13,65 @@ This product is fully compliant with local laws and regulations for Serbia and i
 **Serbian language (Serbia)**
 - Translation of Business Central into Serbian language.
 
-**CIR Integration (Serbia)**
-- Download the records of users of budget funds (UPF)
-- Download Invoice records on the CIR portal
-- As a budget user, the functionality of downloading invoices from the CIR portal.
+**Advanced Manufacturing Cost Calculation**
+
+- Production cost mapping
+
+- Calculation of production cost
+
+**Travel Expenses**
+
+- Create Travel Orders
+
+- Post a Prepayment and connect it to a Travel Order
+
+- Calculate Tax in a Travel Order
+
+- Travel Order Reporting
+
+- Update Travel Expenses on Travel Orders through D365 BC Mobile Application
+
+**Electronic Invoicing (Serbia)**
+
+- Send posted sales invoice.
+
+- Send posted sales prepayment.
+
+- Send posted sales credit memo.
+
+- Send posted sales credit memo for period. Enter start and end date on document.
+
+- Cancel posted sales document.
+
+- Correct posted sales document.
+
+- Receive incoming document details with attachments by ID or for date period.
+
+- Receive incoming document status.
+
+- Approve or reject incoming document.
+
+- Job Queue for receive incoming document.
+
+**Payment Discounts**
+
+- Import and export of payment discounts for quick entry and define discounts by periods.
+
+- Apply Discount function on a posted sales invoice
+
+- Create Payment Discount Credit Memo
+
+- Create Payment Discount Summary report
+
+**Sales Price Inventory Value**
+
+- KEPU Report
+
+- Recording price changes with calculation
+
+- Inventory Posting Setup includes additional fields that support calculation (Margin Account, Calc. VAT Account)
 
 You can find our contact information in the footer.
-
 
 **[General Terms and Conditions](https://github.com/NPSBeograd/NPS-Support/wiki/About#-general-terms-and-conditions)**
 
