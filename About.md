@@ -63,7 +63,7 @@ On top of Base Code, we have delivered multiple extensions.
 |Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-travel-expenses) |
 |Electronic Invoices (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
 |Payment Discounts  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-payment-discounts) |
-|Sales Price Inventory Value  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-sales-price-inventory-value |
+|Sales Price Inventory Value  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-sales-price-inventory-value) |
 
 
 ##  🔹 Serbian Language (Serbia) General Terms and Conditions
