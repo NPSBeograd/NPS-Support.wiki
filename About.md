@@ -592,9 +592,15 @@ The Travel Expenses package of Microsoft Dynamics is software owned by NPS, deve
 
 **A. Functionality**
 
-A.1. Production cost mapping
+A.1. Create Travel Orders
 
-A.2. Calculation of production cost
+A.2. Post a Prepayment and connect it to a Travel Order
+
+A.3. Calculate Tax in a Travel Order
+
+A.4. Travel Order Reporting
+
+A.5. Update Travel Expenses on Travel Orders through D365 BC Mobile Application
 
 **B. Language**
 
@@ -832,9 +838,9 @@ A.4. Create Payment Discount Summary report
 
 **B. Language**
 
-B.1. The Serbian language translation is not part of the Travel Expenses package but is available as a separate package. It includes translations of most relevant labels of the Standard Version (W1), including key display forms that are commonly used by end-users in the form expected for Standard Version. NPS does not intend to install translations of administration functionalities, business rules settings, development, and integration functionalities for the purpose of better understanding and international comparability of the Standard Version. The local translation is installed to the language code as defined in point D (Technical Characteristics).
+B.1. The Serbian language translation is not part of the Payment Discounts package but is available as a separate package. It includes translations of most relevant labels of the Standard Version (W1), including key display forms that are commonly used by end-users in the form expected for Standard Version. NPS does not intend to install translations of administration functionalities, business rules settings, development, and integration functionalities for the purpose of better understanding and international comparability of the Standard Version. The local translation is installed to the language code as defined in point D (Technical Characteristics).
 
-B.2. English translation of labels of Travel Expenses functionalities.
+B.2. English translation of labels of Payment Discounts functionalities.
 
 **C. User documentation**
 
@@ -868,11 +874,11 @@ As part of the Payment Discounts Update Program, NPS will release a new version 
 
 NPS is the sole owner of intellectual property rights for all functionalities, translations, and user documentation and any other components of the Payment Discounts or Standard functional enhancements including its updates referred to in point 3 of these General Terms and Conditions.
 
-By signing a Licensing agreement with one of the Partners (and simultaneously accepting these General Terms and Conditions), the Client acquires a non-exclusive, non-transferable right to use the Travel Expenses or Standard functional enhancements, including its updates, solely for the internal business needs of their company or related companies in the group for the same limited number of users as provided in a license agreement for Standard Version for the duration of the Licensing Agreement.
+By signing a Licensing agreement with one of the Partners (and simultaneously accepting these General Terms and Conditions), the Client acquires a non-exclusive, non-transferable right to use the Payment Discounts or Standard functional enhancements, including its updates, solely for the internal business needs of their company or related companies in the group for the same limited number of users as provided in a license agreement for Standard Version for the duration of the Licensing Agreement.
 
 The Client may only use Payment Discounts or Standard functional enhancements in case he also holds a valid license of Microsoft's authorized partner company for Standard Version.
 
-The Client guarantees that all of his employees and external workers with access to the Standard Version will be familiar with Intellectual Property Rights in relation to the Payment Discounts. In case of internal development activities performed by Client or any other subcontractors authorized by Client that would affect Travel Expenses source code, the Client is obliged to ensure that all his employees and external workers will sign a special personal statement as an annex to the contract. In case that personal statement is not signed and if abuse of intellectual property related to the Payment Discounts occurs, the Client is jointly and severally liable for the damage caused.
+The Client guarantees that all of his employees and external workers with access to the Standard Version will be familiar with Intellectual Property Rights in relation to the Payment Discounts. In case of internal development activities performed by Client or any other subcontractors authorized by Client that would affect Paz source code, the Client is obliged to ensure that all his employees and external workers will sign a special personal statement as an annex to the contract. In case that personal statement is not signed and if abuse of intellectual property related to the Payment Discounts occurs, the Client is jointly and severally liable for the damage caused.
 
 **5. Payment Discounts and Update Price**
 
