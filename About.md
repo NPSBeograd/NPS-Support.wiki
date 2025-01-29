@@ -62,7 +62,7 @@ On top of Base Code, we have delivered multiple extensions.
 |Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-advanced-manufacturing-cost-calculation) |
 |Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-travel-expenses) |
 |Electronic Invoices (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
-|Payment Discounts  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
+|Payment Discounts  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-payment-discounts) |
 |Sales Price Inventory Value  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
 
 
@@ -794,6 +794,115 @@ Date and place: ________________________
 
 Stamp and signature: ______________________________
 
+##  🔹 Payment Discounts
+
+**NPS's Microsoft Dynamics 365 Business Central Payment Discounts extension**
+
+**General Terms and Conditions**
+
+**1. Validity**
+
+These General Terms and Conditions apply to NPS’s Payment Discounts for the following products: Microsoft Dynamics 365 Business Central. These General Terms and Conditions are intended to define the functional features of Payment Discounts and the arrangement of licensing relationships between:
+
+NPS d.o.o., Belgrade (hereinafter referred to as "NPS”), who is in agreement with Microsoft and has developed the Payment Discounts extension and markets it directly or through its Distributors' Partners (hereinafter referred to as "Partner / s") and
+
+you as its End Users (hereinafter "the Client").
+
+These General Terms and Conditions are valid from 29.10.2024.
+
+The Payment Discounts package is valid and provides an improved user experience in the Microsoft Markets (hereinafter "Markets").
+
+By signing these General Terms and Conditions with NPS or one of Microsoft Dynamics Partners or Affiliates (hereinafter referred to as "Partners" ) the Client confirms that he/she agrees with these General Terms and Conditions, acquiring the following rights and assuming the following obligations.
+
+**2. Payment Discounts**
+
+Standard functional enhancements are functional enhancements in a form of “add-on”, “granule” or “package”, usually related to the regional or specific industry requirements, owned and developed by NPS within Microsoft Dynamics development framework. A client may use Standard functional enhancements according to the lease or purchase licensing agreement, confirmed offer, or partner agreement (hereinafter “Licensing agreement”).
+
+The Payment Discounts package of Microsoft Dynamics is software owned by NPS, developed as an extended package to a standard (international) version of Microsoft Dynamics, owned by Microsoft (hereinafter referred to as "Standard Version"). A client may use the Payment Discounts package according to the lease or purchase licensing agreement, confirmed offer, or partner agreement (hereinafter “Licensing agreement”). Payment Discounts package provides the user of Standard Version following functionalities, language properties and user documentation that are not otherwise included in Standard Version:
+
+**A. Functionality**
+
+A.1. Import and export of payment discounts for quick entry and define discounts by periods.
+
+A.2. Apply Discount function on a posted sales invoice
+
+A.3. Create Payment Discount Credit Memo
+
+A.4. Create Payment Discount Summary report
+
+**B. Language**
+
+B.1. The Serbian language translation is not part of the Travel Expenses package but is available as a separate package. It includes translations of most relevant labels of the Standard Version (W1), including key display forms that are commonly used by end-users in the form expected for Standard Version. NPS does not intend to install translations of administration functionalities, business rules settings, development, and integration functionalities for the purpose of better understanding and international comparability of the Standard Version. The local translation is installed to the language code as defined in point D (Technical Characteristics).
+
+B.2. English translation of labels of Travel Expenses functionalities.
+
+**C. User documentation**
+
+C.1. User documentation with Payment Discounts functionality description in English.
+
+**D. Technical Features**
+
+D.1. Payment Discounts is developed in accordance with Microsoft's best practices and recommendations.
+
+**E. Functional properties and products, which are not included in the Payment Discounts:**
+
+E.1. All reports specific to financial institutions (insurance companies, banks, funds, cooperatives, etc.).
+
+E.2. All reports specific to public institutions, public companies, disability organizations, etc.
+
+E.3. All reports, which are related to a specific branch, production, and logistic processes.
+
+E.4. All reports to the Customs Office of the local market related to customs warehouses or excise tax (subject to a specific functional unit for which a separate license is required).
+
+E.5. Different forms of electronic data exchange between companies, eg. EDI ...
+
+E.7. Interfaces with other applications or web sites.
+
+E.8. Translation of Microsoft documentation for Standard Version and translation of help files, unless NPS estimates that this is reasonable.
+
+**3. Payment Discounts Update**
+
+As part of the Payment Discounts Update Program, NPS will release a new version of Payment Discounts within 6 months after the official release of the new Standard Version application update.
+
+**4. Intellectual Property Rights / License**
+
+NPS is the sole owner of intellectual property rights for all functionalities, translations, and user documentation and any other components of the Payment Discounts or Standard functional enhancements including its updates referred to in point 3 of these General Terms and Conditions.
+
+By signing a Licensing agreement with one of the Partners (and simultaneously accepting these General Terms and Conditions), the Client acquires a non-exclusive, non-transferable right to use the Travel Expenses or Standard functional enhancements, including its updates, solely for the internal business needs of their company or related companies in the group for the same limited number of users as provided in a license agreement for Standard Version for the duration of the Licensing Agreement.
+
+The Client may only use Payment Discounts or Standard functional enhancements in case he also holds a valid license of Microsoft's authorized partner company for Standard Version.
+
+The Client guarantees that all of his employees and external workers with access to the Standard Version will be familiar with Intellectual Property Rights in relation to the Payment Discounts. In case of internal development activities performed by Client or any other subcontractors authorized by Client that would affect Travel Expenses source code, the Client is obliged to ensure that all his employees and external workers will sign a special personal statement as an annex to the contract. In case that personal statement is not signed and if abuse of intellectual property related to the Payment Discounts occurs, the Client is jointly and severally liable for the damage caused.
+
+**5. Payment Discounts and Update Price**
+
+Subscription for Payment Discounts licenses or Standard functional enhancements has to be paid in accordance with the terms defined in the Licensing Agreement, based on the applicable NPS’s price list. For the purposes of this article, the initial version of Payment Discounts or Standard functional enhancements is considered to be the one defined in the user Agreement.
+
+Payment Discounts subscription is charged for the first year at the time of the Licensing Agreement conclusion between the Client and the Partner; the first year of the subscription is mandatory and starts from the date of the Licensing Agreement conclusion. For each subsequent year, the Payment Discounts subscription is charged at the beginning of the year. At least 30 days before the end of the first and each subsequent year, the Client may terminate the Contract with informing the Partner in writing and waive the rights for Payment Discounts subscription and usage.
+
+The client is obliged to inform NPS about possible changes to the Standard Version of the License, possible deviations of the terms of the Licensing Agreement from these General Terms and Conditions, all the Payment Discounts subscription payments under the Licensing Agreement, legally permissible change of the Partner and any other matters affecting the rights of NPS on the basis of these General Terms and Conditions.
+
+**6. Services related to Payment Discounts and Standard functional enhancements**
+
+The rights for Payment Discounts or Standard functional enhancements usage and updates under these General Terms and Conditions do not relate to the rights of the Client to be eligible for implementation of related installation services, possible source code merge, migration, deployment, training, support and other services, which would be required in relation to Payment Discounts or Standard functional enhancements free of charge or for a certain fee. These services shall be provided by Partner under the Licensing Agreement with which the Client obtained a Payment Discounts License and its updates or with a special contract.
+
+**7. Guarantee and Limitation of Liability**
+
+NPS will eliminate any possible hidden errors in the Payment Discounts software code within 90 days of the date on which the Partner with whom the Client concludes the Licensing Agreement, informed NPS about the errors in writing and defined them in such a form that it is easily reproducible in the Standard Version with the current version of Payment Discounts or Standard functional enhancements. The error will be eliminated in a way that a new version of Payment Discounts or Standard functional enhancements with included correction will be prepared and will be available for the Client via the NPS’s web portal or any other mutually agreed electronic media. NPS is not obliged to correct any errors arising from the Client’s own Payment Discounts or Standard functional enhancements changes or software installation.
+
+NPS assumes no responsibility for monitoring and interpretation of legal requirements and regulations outside the areas defined in the Section 2A of these General Terms and Conditions, and consequently is not responsible for the correctness of prepared accounting, tax records and other reports prepared by Payment Discounts functionalities.
+
+NPS is liable only for the direct property damage that the Client could be affected of due to failure of removing the hidden errors referred in paragraph 1 of this section or in a case when NPS has violated any other obligation under these General Terms and Conditions, but shall not be liable for lost profits or any other direct or indirect material or non-material damage. The total liability of the NPS regarding compensation to the Client for any and all/ such damage /s is still limited to the amount of Subscription Payment Discounts fee that the Client paid in accordance with point 5 of these General Terms and Conditions over the last six months.
+
+**8. The competent court**
+
+Any dispute between NPS and the User regarding the interpretation and application of these General Terms and Conditions shall be subject to the jurisdiction of the court in Belgrade.
+
+Confirmation of this General Terms and Conditions:
+
+Date and place: ________________________
+
+Stamp and signature: ______________________________
 
 # 🔶 Privacy Policy
 
