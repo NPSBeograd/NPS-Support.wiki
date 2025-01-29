@@ -62,6 +62,8 @@ On top of Base Code, we have delivered multiple extensions.
 |Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-advanced-manufacturing-cost-calculation) |
 |Travel Expenses  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-travel-expenses) |
 |Electronic Invoices (Serbia)  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
+|Payment Discount  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
+|Sales Price Inventory Value  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/About#-electronic-invoices-serbia) |
 
 
 ##  🔹 Serbian Language (Serbia) General Terms and Conditions
