@@ -29,12 +29,6 @@ Types of documents to be either received or sent are:
 | [Other functions](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-other-functions) | Batch invoices sending and automatic get  sales invoices status | 21.0 | 
 
 
-
-
-
-
-
-
 # 🔶 Settings
 
  ****1.** Obtaining of API key**
@@ -56,6 +50,10 @@ After the settings have been adjusted, the user does not have to log into the E-
 After the API key is obtained it is necessary to enter said API key into further settings in Business Central. By entering the Service Connections search you are to select EIN e-Invoice setup.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e942648d-0509-4dd3-8850-2abbd46cf46e.png)
+
+A new page for entering the API key will appear. If the API key is entered incorrectly, the system will display an error.
+
+![image](https://github.com/user-attachments/assets/19b7e86b-addf-4d82-b0a8-ac2185a0cd8f)
 
 After selecting it a new page for setting URL addresses opens and the entry is made by clicking the Set URLs to Default, and subsequently by confirming the Enabled function via the toggle button.
 
