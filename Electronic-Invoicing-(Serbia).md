@@ -53,7 +53,7 @@ After the API key is obtained it is necessary to enter said API key into further
 
 A new page for entering the API key will appear. If the API key is entered incorrectly, the system will display an error.
 
-![image](https://github.com/user-attachments/assets/b1d59f4b-d0af-4538-8416-9051b37add84)
+![image](https://github.com/user-attachments/assets/632561bb-edf5-43c0-9f6b-b73e3b82bd9a)
 
 After selecting it a new page for setting URL addresses opens and the entry is made by clicking the Set URLs to Default, and subsequently by confirming the Enabled function via the toggle button.
 
