@@ -79,6 +79,7 @@ When you access the Units of Measure table, you will see all the get units of me
 ![image](https://github.com/user-attachments/assets/d8aca06a-d483-4199-b620-db379282fc24)
 
 **4. Electronic Documents Formats**
+
 To access the formats, you need to set the following: Type the keyword Company Information in the search bar and set the user experience to premium. The following image represents the tab page that will open after the search.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4b77b051-e3a2-4432-a23f-1e6131d91904.png)
