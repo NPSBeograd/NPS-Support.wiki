@@ -68,9 +68,9 @@ In the same setting, in the Treasury section, fill in the data essential for int
  
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8d82582a-0c07-43af-8ec8-76dbc9b79359.png)
 
-**3. Get Units of Measure
+**3. Get Units of Measure**
 
-To ensure standardization of unit codes, the SEF portal defines the possible units of measure that will be used when creating invoices. To enable document exchange between NAV/BC and SEF, it is necessary to standardize the units of measure in the Units of Measure table. These can be downloaded from the E-Invoice Settings page -> Actions -> SEF -> Get Units of Measure.
+To ensure standardization of unit codes, the SEF portal defines the possible units of measure that will be used when creating invoices. To enable document exchange between NAV/BC and SEF, it is necessary to standardize the units of measure in the Units of Measure table. These can be got from the E-Invoice Settings page -> Actions -> SEF -> Get Units of Measure.
 
 ![image](https://github.com/user-attachments/assets/8d16397c-08b7-4953-bbc2-3c4efdae7ae0)
 
