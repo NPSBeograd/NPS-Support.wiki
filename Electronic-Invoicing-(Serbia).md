@@ -68,8 +68,19 @@ In the same setting, in the Treasury section, fill in the data essential for int
  
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8d82582a-0c07-43af-8ec8-76dbc9b79359.png)
 
+**3. Get Units of Measure
 
-**3. Electronic Documents Formats**
+To ensure standardization of unit codes, the SEF portal defines the possible units of measure that will be used when creating invoices. To enable document exchange between NAV/BC and SEF, it is necessary to standardize the units of measure in the Units of Measure table. These can be downloaded from the E-Invoice Settings page -> Actions -> SEF -> Get Units of Measure.
+
+![image](https://github.com/user-attachments/assets/8d16397c-08b7-4953-bbc2-3c4efdae7ae0)
+
+![image](https://github.com/user-attachments/assets/2dc926d4-59c5-4f72-8d36-87ca7618bcd7)
+
+When you access the Units of Measure table, you will see all the get units of measure with the International Standard Code.
+
+![image](https://github.com/user-attachments/assets/d8aca06a-d483-4199-b620-db379282fc24)
+
+**4. Electronic Documents Formats**
 To access the formats, you need to set the following: Type the keyword Company Information in the search bar and set the user experience to premium. The following image represents the tab page that will open after the search.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-4b77b051-e3a2-4432-a23f-1e6131d91904.png)
@@ -108,7 +119,7 @@ All customers’ cards whose profile is set up in this way can send e-invoices d
 
 In both of these cases, sending is always initiated from the Actions -> Electronic Invoicing -> Send Sales Invoice
 
- **4. VAT Posting Setup**
+ **5. VAT Posting Setup**
 
 On the VAT posting setup, each combination of VAT posting that is used for invoicing should be marked with a corresponding letter in the "Tax category" field. In the search, type VAT Posting Setup, select the VAT Business Post. Group and add the tax category on the VAT posting setup tab itself, as in the picture.
 
@@ -124,7 +135,7 @@ According to the current Tax Administration instructions, VAT categorize are def
 Based on the previously listed categories, the settings should be set so that 20% VAT can indicate the letter "S", exemption from VAT can be indicated by the letter combination "AE", etc.
 
 
-**5. VAT Product Posting Groups**
+**6. VAT Product Posting Groups**
 
 In the case of a sales invoice with a line of 0% VAT, it is mandatory that the code of the article of the law according to which the right to calculate VAT of 0% is acquired is entered in the description of the product posting group for VAT on the group used when posting invoices with 0% VAT. The code must be entered in the exact format mandated by the Ministry of Finance.
 
@@ -135,28 +146,6 @@ In the search type VAT Product Posting Groups, find your code for exempt VAT cal
 After this setting, you move on to the setting of posting for VAT, where the corresponding tax category is entered (from the previous chapter). It is necessary to set a category for the VAT Posting Business group (in the example it is KDOM) and the VAT Prod. Posting Group (in the example it is OSLPDV). Shown below.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a73f2ccd-d033-4ba9-b388-210d9baa6545.png)
-
- **6. Standardize codes for units of measure**
-
-
-In order to standardize codes for the units of measure, possible units of measure that will be used when creating invoices are defined on the E-Faktura portal. In order for the exchange of documents on the NAV/BC-SEF relationship to be possible, it is necessary to standardize the units of measure in the "Units of measure" table. Possible units of measure are:
--	kom – Piece
--	kg – Kilogram
--	km – Kilometres
--	g – Gram
--	m – Meter
--	l – Liter
--	t – Ton
--	m2 – Square meter
--	m3 – Cubic meter
--	min – Minute
--	h – Hour
--	d – day
--	M – Month
--	God – Year
-Adjustment in NAV/BC is done by adding one of the mentioned units of measure to the column "International standard code".
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6a8dc2a7-a2dd-4c45-b930-ffa6a24ca053.png)
 
 
  **7. EU country/region code**
