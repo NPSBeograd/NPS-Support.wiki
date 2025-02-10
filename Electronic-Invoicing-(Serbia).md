@@ -72,7 +72,7 @@ In the same setting, in the Treasury section, fill in the data essential for int
 
 To ensure standardization of unit codes, the SEF portal defines the possible units of measure that will be used when creating invoices. To enable document exchange between NAV/BC and SEF, it is necessary to standardize the units of measure in the Units of Measure table. These can be got from the E-Invoice Settings page -> Actions -> SEF -> Get Units of Measure.
 
-![image](https://github.com/user-attachments/assets/8d16397c-08b7-4953-bbc2-3c4efdae7ae0)
+![image](https://github.com/user-attachments/assets/923ab680-e6b2-4e97-8d77-50a3e6d21e1e)
 
 ![image](https://github.com/user-attachments/assets/2dc926d4-59c5-4f72-8d36-87ca7618bcd7)
 
