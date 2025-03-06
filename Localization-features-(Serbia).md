@@ -2622,9 +2622,19 @@ There is an option to print _Posted reverse receipts_, accordingly.
 
 From the Posted Reverse Shipments list, you can reverse the delivery of items associated with a specific reverse order. By selecting a reverse shipment from the list, you will open the corresponding posted shipment, where you can use the Undo Shipment action to cancel the delivery, as shown in the image below.
 
-![image](https://github.com/user-attachments/assets/1bd778a7-d7ce-45c9-a1a1-a94b3ffb9fc0)
+![image](https://github.com/user-attachments/assets/b3b0eef6-1e5b-4c4c-81bf-c05374b0b0af)
 
+![image](https://github.com/user-attachments/assets/63898079-ebb4-4201-9a17-c66608e1f80d)
 
+![image](https://github.com/user-attachments/assets/4a076444-7ed5-4aa9-b8f0-48508d16b71d)
+
+It is not possible to undo the shipment for a reverse order if a receipt has been posted for the same reverse order after the shipment. The undo shipment action is only available before the receipt is posted. The system will display an error, as shown in the image below.
+
+![image](https://github.com/user-attachments/assets/0aeb8bf8-5679-4f2b-9686-10ad1c1d5a30)
+
+Item ledger entries – The undo action is highlighted in red, showing that the quantity has been returned to the original warehouse.
+
+![image](https://github.com/user-attachments/assets/5a468ace-55e6-43a0-aa32-178c6a5aedb5)
 
 
 ## 🔹 Inventory reverse preview
