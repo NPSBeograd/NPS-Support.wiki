@@ -2624,13 +2624,13 @@ From the Posted Reverse Shipments list, you can reverse the delivery of items as
 
 ![image](https://github.com/user-attachments/assets/a45f1642-e1f7-44b4-8bab-c25a39307bb2)
 
-![image](https://github.com/user-attachments/assets/59e5ebd8-1f02-47b5-8bbe-84cf63b6df88)
+![image](https://github.com/user-attachments/assets/de0d9375-80ed-4b15-8556-6f9ff07406f6)
 
 ![image](https://github.com/user-attachments/assets/f66e0e9d-a008-4860-a82f-eb08935e7ae9)
 
 It is not possible to undo the shipment for a reverse order if a receipt has been posted for the same reverse order after the shipment. The undo shipment action is only available before the receipt is posted. The system will display an error, as shown in the image below.
 
-![image](https://github.com/user-attachments/assets/0aeb8bf8-5679-4f2b-9686-10ad1c1d5a30)
+![image](https://github.com/user-attachments/assets/59e5ebd8-1f02-47b5-8bbe-84cf63b6df88)
 
 Item ledger entries – The undo action is highlighted in red, showing that the quantity has been returned to the original warehouse.
 
