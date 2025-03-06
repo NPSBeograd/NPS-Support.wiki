@@ -2624,7 +2624,7 @@ From the Posted Reverse Shipments list, you can reverse the delivery of items as
 
 ![image](https://github.com/user-attachments/assets/a45f1642-e1f7-44b4-8bab-c25a39307bb2)
 
-![image](https://github.com/user-attachments/assets/63898079-ebb4-4201-9a17-c66608e1f80d)
+![image](https://github.com/user-attachments/assets/59e5ebd8-1f02-47b5-8bbe-84cf63b6df88)
 
 ![image](https://github.com/user-attachments/assets/f66e0e9d-a008-4860-a82f-eb08935e7ae9)
 
