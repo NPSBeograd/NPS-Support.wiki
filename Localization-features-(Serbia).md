@@ -2618,6 +2618,15 @@ As a result, our reverse order is being deleted, since the process circle is com
 1. "Placing" this quantity to initial _Transfer-from_ location.
 There is an option to print _Posted reverse receipts_, accordingly. 
 
+## 🔹 Undo Shipment
+
+From the Posted Reverse Shipments list, you can reverse the delivery of items associated with a specific reverse order. By selecting a reverse shipment from the list, you will open the corresponding posted shipment, where you can use the Undo Shipment action to cancel the delivery, as shown in the image below.
+
+![image](https://github.com/user-attachments/assets/1bd778a7-d7ce-45c9-a1a1-a94b3ffb9fc0)
+
+
+
+
 ## 🔹 Inventory reverse preview
 
 In every moment, there is possibility to check items location (source type) according to reverse assignment/discharge. There is a report called _Inventory reverse review_.
