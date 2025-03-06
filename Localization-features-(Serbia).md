@@ -412,6 +412,7 @@ It goes with an option for print out shipments and receipts of reverse transfers
 |Feature  | Description | Release |
 |--|--|--|
 | [Reverse orders](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-reverse-orders) |  Offers possibility for posting and efficient tracking items assigned to either employees, customers or vendors|  |
+|  [Undo Shipment](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-undo-shipment)| xxxxx |  |
 |  [Inventory reverse preview](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-inventory-reverse-preview)| It is a report that provides valuable information on when/to whom are items given for use |  |
 
 ## 🔹 MNM - Minor assets management
