@@ -356,7 +356,7 @@ In the e-invoice settings, the following URL addresses are retrieved via the API
 
 ![image](https://github.com/user-attachments/assets/b5afbe56-3f60-40f0-a856-f7cbdf38e4c7)
 
- ****1	VAT Books
+##  🔹	VAT Books
 
 In addition to the obligation to issue electronic invoices, electronic invoices also require the electronic recording of VAT in the electronic invoice system. Summary and Individual VAT Records are an integral part of SEF and are used for recording outgoing invoices that were not sent as an e-invoice.
 To proceed, search for VAT Books, and within that page, open VAT Books for the purpose of sending individual and summary VAT records.
@@ -378,7 +378,7 @@ For individual records and basic transactions, fill in the tag name with 1, for 
 ![image](https://github.com/user-attachments/assets/0c446cf1-6f4c-492f-b467-bbaad5e3017f)
 
 
- ****2	Column Name Setup 
+##  🔹	Column Name Setup 
 
 To adjustment, in the Column Name Settings section, it is necessary to fill in the Tag Name. Below is a list of tags that should be configured for each VAT book in the case of individual and summary records.
 
@@ -1154,26 +1154,5 @@ Br. kolone | Opis | Naziv taga
 </body>
 
 </html>
-
-
-# 🔶 Electronic records of previous VAT
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
