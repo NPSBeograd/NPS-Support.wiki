@@ -468,7 +468,7 @@ The ID can also be viewed from the VAT books. By clicking on the amount in the r
 ![image](https://github.com/user-attachments/assets/d7098d02-d1ac-4293-a742-6b419bb018b1)
 
 
-
+# 🔶 Electronic records of previous VAT
 
 
 
