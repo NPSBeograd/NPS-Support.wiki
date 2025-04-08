@@ -28,7 +28,7 @@ Types of documents to be either received or sent are:
 | [Work with documents](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-work-with-documents) |Process of creating sales invoices, prepayment invoices, purchase invoice, credit memo | 20.5| 
 | [Other functions](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-other-functions) | Batch invoices sending and automatic get  sales invoices status | 21.0 | 
 | [Individual and Summary VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-individual-and-summary-vat) | Individual VAT tracks VAT for each transaction separately, while Summary VAT groups multiple transactions into one entry | 22.0 | 
-| [Electronic records of previous VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-electronic-records-of-previous-vat) | This system enables the submission of data on previous VAT through the Electronic Invoicing System (SEF). | 24.0 | 
+| [Electronic records of previous VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-electronic-records-of-previous-vat) | This system enables the submission of data on previous VAT through the Electronic Invoicing System. | 24.0 | 
 
 
 # 🔶 Settings
