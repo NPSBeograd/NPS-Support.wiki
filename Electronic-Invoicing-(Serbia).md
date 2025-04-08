@@ -337,7 +337,10 @@ In the Job Queue Entries card, for the “Start Time” field fill in when the a
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-6c372713-a144-425c-8015-1121071a154c.png)
 
 
+# 🔶 Individual and Summary VAT
 
+
+# 🔶 Electronic records of previous VAT
 
 
 
