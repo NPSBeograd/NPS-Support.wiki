@@ -416,6 +416,61 @@ In the VAT book group settings section, changes have been made to the configurat
 
 •	Summary VAT Record
 
+![image](https://github.com/user-attachments/assets/3772ce0c-897a-4de5-b394-24fbef96b74e)
+
+##  🔹	VAT Book Group Identifiers
+
+For each VAT book group, it is necessary to configure which identifiers belong to that group. For each identifier, the description field must be filled in.
+
+![image](https://github.com/user-attachments/assets/271cef85-d037-476a-a8da-0cf2f928f50b)
+
+![image](https://github.com/user-attachments/assets/89788e1c-9148-4a09-a93d-47b88de69821)
+
+##  🔹	Vat Book Setup
+
+For each book, group, and identifier, it is necessary to configure which amount from the VAT items is sent to which field in the records.
+
+![image](https://github.com/user-attachments/assets/11e80b0a-bc0a-4aa0-807c-d66dc900edec)
+
+![image](https://github.com/user-attachments/assets/68390515-6f8e-4e00-9fba-844e3ee35f25)
+
+##  🔹	Sending Individual and Summary Records
+
+The sending is done from the VAT Review.
+
+![image](https://github.com/user-attachments/assets/06d3e864-0c0a-4671-922b-78cda7b9e6a7)
+
+For each book, it is necessary to run the VAT overview for a specific period, verify the amounts, and select the action to Send VAT Records.
+
+![image](https://github.com/user-attachments/assets/02bc406b-c08a-4a56-9dc1-3c3d7c751546)
+
+
+##  🔹	Sent VAT Entries – Single and Summary ID
+
+After the records are submitted, each submitted record receives its unique record identifier on the portal, which is visible in the VAT entries.
+
+Image from the E-Invoice Portal
+
+![image](https://github.com/user-attachments/assets/6537bff4-79f8-4df7-8987-009e1e61db77)
+
+VAT Entries – Single
+
+![image](https://github.com/user-attachments/assets/c2646807-b9fa-4b57-abae-6c4400ec2bbf)
+
+VAT Entries – Summary
+
+![image](https://github.com/user-attachments/assets/3af9cb42-a626-4d03-9526-15b121d6ef74)
+
+The ID can also be viewed from the VAT books. By clicking on the amount in the row, you will access the VAT overview.
+
+![image](https://github.com/user-attachments/assets/755da902-7348-466b-bad5-359fa7208945)
+
+![image](https://github.com/user-attachments/assets/d7098d02-d1ac-4293-a742-6b419bb018b1)
+
+
+
+
+
 
 
 
