@@ -393,6 +393,11 @@ To adjustment, in the Column Name Settings section, it is necessary to fill in t
 
 •	Individual VAT Record – Other Books
 
+![image](https://github.com/user-attachments/assets/0b696f4a-eeb6-4ed7-a5a2-6e2b247d98d8)
 
 •	Summary VAT Record
+
+![image](https://github.com/user-attachments/assets/a1bba824-4d8b-4266-b2a7-c7f7b13d1d03)
+
+
 
