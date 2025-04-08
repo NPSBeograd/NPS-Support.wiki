@@ -470,6 +470,67 @@ The ID can also be viewed from the VAT books. By clicking on the amount in the r
 
 # 🔶 Electronic records of previous VAT
 
+To the Previous VAT Record (EEPP), new VAT books are created according to the groups and columns listed below. Before sending the EEPP, it is necessary to configure the appropriate URL addresses:
+
+•	Send Previous Tax Rec. Path record DEMO: https://demoppppdv.mfin.gov.rs/
+
+•	Previous Tax Rec. Base URL PRODUCTION: https://ppppdv.mfin.gov.rs/
+
+•	Send Previous Tax Rec. Path: api/v1/public-api/vat-deduction-record
+
+![image](https://github.com/user-attachments/assets/2c8dd971-b1d2-4bf5-9136-caf232d4da14)
+
+
+![image](https://github.com/user-attachments/assets/bc39d708-2229-4885-a1a4-f21707143f0d)
+
+
+##  🔹 VAT Books - previous VAT
+
+When creating new books, in addition to the Code and Description, it is necessary to enter the Tag Name and the VAT Record Type. Below is the table for the configuration.
+
+![image](https://github.com/user-attachments/assets/f99cbc71-ebfd-4ef8-9a9e-d060feab7f23)
+
+
+##  🔹 	Column Name Setup - previous VAT
+
+![image](https://github.com/user-attachments/assets/3fb3729c-5cad-445f-b20d-12484c2350c0)
+
+The following text outlines which columns should be filled with the tag for each book.
+
+![image](https://github.com/user-attachments/assets/33cbe070-be03-41f7-b0e5-5f8e20b90950)
+
+##  🔹	VAT Book Group - previous VAT
+
+It is necessary to add the tag name prescribed by the technical documentation to this record. The following text lists each VAT book group for each VAT book.
+
+![image](https://github.com/user-attachments/assets/b4b40b4b-2486-49ee-b94e-73b65dd99c00)
+
+![image](https://github.com/user-attachments/assets/2bb4bc37-1d69-4c6d-9a3e-32f585ed2fa4)
+
+##  🔹	Send previous Vat records
+
+To send this record, a command Send Previous VAT Record has been added. By clicking on this option, a new page opens where you need to enter the date range, the VAT period option, and if necessary, check the option to create only the file (JSON). If the file is not exported, by clicking OK, the record is sent directly to SEF via the API service.
+
+![image](https://github.com/user-attachments/assets/f8258a35-16cb-4ee3-8e65-b7df4c276c3d)
+
+The date filter is mandatory, as well as approving the period as shown in the image.
+
+![image](https://github.com/user-attachments/assets/c621fc35-d0ad-49cb-be41-33c92bf453ed)
+
+It is possible to export the file by checking the checkbox, and by clicking OK, the file will be exported.
+
+##  🔹 Sent VAT Entries 
+
+After the records are submitted, each submitted record receives its unique record identifier on the portal, which is visible in the VAT entries.
+
+![image](https://github.com/user-attachments/assets/9cf402d2-dc4f-45ab-9cbc-ba6e45c1bda2)
+
+
+
+
+
+
+
 
 
 
