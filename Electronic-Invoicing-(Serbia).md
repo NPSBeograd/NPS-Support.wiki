@@ -397,7 +397,30 @@ To adjustment, in the Column Name Settings section, it is necessary to fill in t
 
 •	Summary VAT Record
 
-![image](https://github.com/user-attachments/assets/a1bba824-4d8b-4266-b2a7-c7f7b13d1d03)
+![image](https://github.com/user-attachments/assets/60587a47-9682-45e1-a863-1145dc7b4253)
+
+
+##  🔹 VAT Book Groups
+
+In the VAT book group settings section, changes have been made to the configuration of the individual record – Basic Transactions. In this record, it is necessary to add the tag name in the form of a three-digit number prescribed by the technical documentation. Additionally, within the summary record, changes have been made to the book groups, so it is now necessary to create new groups according to the list provided below.
+
+![image](https://github.com/user-attachments/assets/255dd4de-8158-400f-9ebb-fdcc899d3412)
+
+•	Individual VAT Record – Sales
+
+![image](https://github.com/user-attachments/assets/c1a6c482-c7f9-4ddf-9312-4429df8fa7dd)
+
+•	Individual VAT Record – Other Books
+
+![image](https://github.com/user-attachments/assets/dd954b98-d85c-454b-ae37-6cdc8e4d7145)
+
+•	Summary VAT Record
+
+
+
+
+
+
 
 
 
