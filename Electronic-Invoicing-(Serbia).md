@@ -339,6 +339,18 @@ In the Job Queue Entries card, for the “Start Time” field fill in when the a
 
 # 🔶 Individual and Summary VAT
 
+In the e-invoice settings, the following URL addresses are retrieved via the API key:
+•	Post Single VAT Path: api/v2/publicApi/vat-recording/individual
+•	Post Summary VAT Path: api/v2/publicApi/vat-recording/group
+•	Cancel Single VAT Path: api/v2/publicApi/vat-recording/individual/cancel/%1
+•	Cancel Summary VAT Path: api/v2/publicApi/vat-recording/group/cancel/%1
+•	Summary VAT Records No. Series: Specify the No. Series to be used for Summary VAT Records.
+
+![image](https://github.com/user-attachments/assets/7401ee16-5b52-4e48-b4f2-0a3c16745e91)
+
+![image](https://github.com/user-attachments/assets/4fbe7f35-b25b-4c1f-86be-b7d94e8fe3d0)
+
+
 
 # 🔶 Electronic records of previous VAT
 
