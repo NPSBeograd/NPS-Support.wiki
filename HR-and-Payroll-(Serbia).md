@@ -395,6 +395,19 @@ Legal
 
 # 🔶 Sending an email
 
+First, you need to set up the sending address on the employee card. On the card itself, you can specify whether you want to send emails to a private or business address. All settings are configured on the Communication tab, as shown in the images.
+
+If you choose to send to a private e-mail address.
+
+![image](https://github.com/user-attachments/assets/91de6538-9d6f-41a1-8c90-68e88edbca5a)
+
+If you choose to send to a business e-mail address.
+
+![image](https://github.com/user-attachments/assets/b317cb0f-52bf-441b-9d37-8d9996edf72b)
+
+
+
+
 
 
 
