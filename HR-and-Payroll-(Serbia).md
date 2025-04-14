@@ -16,6 +16,7 @@
 | [Carnet Lists](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-carnet-lists) |  | |
 | [Starting Calculations](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-starting-calculations) |  | |
 | [Reports and Analysis](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-reports-and-analysis) |  | |
+| [Sending an email](https://github.com/NPSBeograd/NPS-Support/wiki/HR-and-Payroll-(Serbia)#-reports-and-analysis) |  | |
 
 
 
@@ -391,6 +392,8 @@ General
 Legal
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/79604734-9d4c-4e7c-a02b-b46ad892c7e2)
+
+# 🔶 Sending an email
 
 
 
