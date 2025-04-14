@@ -403,7 +403,8 @@ If you choose to send to a private e-mail address.
 
 If you choose to send to a business e-mail address.
 
-![image](https://github.com/user-attachments/assets/b317cb0f-52bf-441b-9d37-8d9996edf72b)
+![image](https://github.com/user-attachments/assets/b13749a1-5960-4165-b9f8-d6a1a767edbb)
+
 
 
 
