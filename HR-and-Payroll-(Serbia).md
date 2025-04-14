@@ -403,9 +403,12 @@ If you choose to send to a private e-mail address.
 
 If you choose to send to a business e-mail address.
 
-![image](https://github.com/user-attachments/assets/b13749a1-5960-4165-b9f8-d6a1a767edbb)
+![image](https://github.com/user-attachments/assets/839295d3-bf92-44c1-8abf-6362c1d185a5)
 
+To set up email sending from Business Central, the first step is configuring the Email Accounts page.
+Type Email Accounts in the search bar and open the corresponding page.
 
+![image](https://github.com/user-attachments/assets/aa8ded83-f725-47af-bc78-75d4f542acef)
 
 
 
