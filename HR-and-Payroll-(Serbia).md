@@ -488,7 +488,7 @@ After entering all the relevant data into the file, the import is done on the Re
 
 ![image](https://github.com/user-attachments/assets/8f063918-7a04-44e0-a626-b0271acf98e4)
 
-The "New" action is selected to create a new report layout. Then, the Name, Description, and Form fields are filled in, as shown in the image below.
+The New action is selected to create a new report layout. Then, the Name, Description, and Form fields are filled in, as shown in the image below.
 
 ![image](https://github.com/user-attachments/assets/b87e46f7-b124-47dd-abd9-58551abbe85b)
 
