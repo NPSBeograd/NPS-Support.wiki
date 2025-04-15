@@ -393,7 +393,7 @@ Legal
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/79604734-9d4c-4e7c-a02b-b46ad892c7e2)
 
-# 🔶 Sending an email
+# 🔶 Sending Emails in BC
 
 First, you need to set up the sending address on the employee card. On the card itself, you can specify whether you want to send emails to a private or business address. All settings are configured on the Communication tab, as shown in the images.
 
@@ -409,6 +409,8 @@ To set up email sending from Business Central, the first step is configuring the
 Type Email Accounts in the search bar and open the corresponding page.
 
 ![image](https://github.com/user-attachments/assets/aa8ded83-f725-47af-bc78-75d4f542acef)
+
+
 
 
 
