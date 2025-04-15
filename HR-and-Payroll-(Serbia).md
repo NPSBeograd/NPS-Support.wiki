@@ -516,6 +516,23 @@ The mapped text will appear where the cursor is placed, using INSERT CONTENT CON
 
 ![image](https://github.com/user-attachments/assets/ae4ff003-76a7-4f01-ae1d-0d8b58211dcf)
 
+##  🔹 Template Selection by Employee
+
+If you want a specific employee to receive a different e-mail, this can be set on the Employee Profile tab by selecting the document layout.
+
+![image](https://github.com/user-attachments/assets/a3f9c2e3-e550-4fb0-ba52-3b0da9a1c3f4)
+
+A new page will open where you can approve the new attachment and body. The change can be made by selecting a different Email Body Layout and Report Layout. By clicking on the field, a new page will open for selection.
+
+![image](https://github.com/user-attachments/assets/a55b7ea2-c2aa-42c8-8774-0df4207d1dfe)
+
+
+
+
+
+
+
+
 
 
 
