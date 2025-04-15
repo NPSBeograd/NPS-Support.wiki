@@ -410,6 +410,40 @@ Type Email Accounts in the search bar and open the corresponding page.
 
 ![image](https://github.com/user-attachments/assets/aa8ded83-f725-47af-bc78-75d4f542acef)
 
+![image](https://github.com/user-attachments/assets/1a252417-95d9-4997-a806-d1ce8947cf3a)
+
+Click on the scenario assignment where the Current User is set as the sender.
+
+![image](https://github.com/user-attachments/assets/09722293-07b2-45a6-adcd-e68ee1cd7c17)
+
+![image](https://github.com/user-attachments/assets/2cce85e0-8acb-459a-a24f-e9b74662b2d4)
+
+It will be assigned to the Current User.
+
+![image](https://github.com/user-attachments/assets/aaf7bc99-957f-4c93-ad9c-738cd69984c0)
+
+
+##  🔹 Report Selection – HR & Payroll
+
+Enter Report Selection – HR & Payroll in the search.
+
+![image](https://github.com/user-attachments/assets/8741cb59-c3eb-4d00-8f23-73e473e30598)
+
+![image](https://github.com/user-attachments/assets/2847debd-d73f-405d-84af-ed216753c562)
+
+It is necessary to enter the report ID and select the email body and email attachment with the layout and report preview, as shown in the images below.
+
+##  🔹 Employee Calculation List
+
+![image](https://github.com/user-attachments/assets/59404c7e-4349-4650-9383-5973325b7a65)
+
+
+
+
+
+
+
+
 
 
 
