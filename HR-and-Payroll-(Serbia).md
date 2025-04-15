@@ -486,13 +486,51 @@ In the following text, it is explained how to modify the e-mail body or attachme
 
 After entering all the relevant data into the file, the import is done on the Report Layout Selection. Choose the Select Layout action as shown in the image.
 
-![image](https://github.com/user-attachments/assets/62fee585-4dab-4b4d-babe-8eb7eb1397c2)
+![image](https://github.com/user-attachments/assets/8f063918-7a04-44e0-a626-b0271acf98e4)
 
 The "New" action is selected to create a new report layout. Then, the Name, Description, and Form fields are filled in, as shown in the image below.
 
 ![image](https://github.com/user-attachments/assets/b87e46f7-b124-47dd-abd9-58551abbe85b)
 
 ![image](https://github.com/user-attachments/assets/c5ea179e-b6a5-4c41-8fc6-45569968a5ff)
+
+![image](https://github.com/user-attachments/assets/f51d957d-60b5-4cb7-a2e9-26f29cfbb2d4)
+
+After the import, a new row will be created on the Report Layouts page, and the layout that was created will be assigned.
+
+After it has been created, you need to return to the Report Selection – HR & Payroll page, where you will select the created report for the Report Layout or the Email Body Layout field, depending on whether you are modifying the e-mail body or the attachment.
+
+![image](https://github.com/user-attachments/assets/8d310de3-dd57-4990-a171-1efc7f048bb0)
+
+##  🔹 Report Mapping
+
+In order to transfer employee data into the email attachment, it is necessary to perform mapping on the attachment (Word document) that is being sent. In the following text, we will explain how to map the attachment being sent. Our example will be the Work Sheet Decision. The first step is done on the Custom Report Layouts page, where the file is exported, as shown in the image.
+
+![image](https://github.com/user-attachments/assets/1fb1d572-f5c9-47d0-8e4b-3d507dc8ee27)
+
+![image](https://github.com/user-attachments/assets/6af1bfa2-7dd4-432c-a78c-2963fcd01b1f)
+
+The mapped text will appear where the cursor is placed, using INSERT CONTENT CONTROL – RICH TEXT.
+
+![image](https://github.com/user-attachments/assets/2e96eb58-ce68-44b8-aff9-a6afe1045dd6)
+
+![image](https://github.com/user-attachments/assets/ae4ff003-76a7-4f01-ae1d-0d8b58211dcf)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
