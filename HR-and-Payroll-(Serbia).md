@@ -201,7 +201,7 @@ All criteria prescribed by the Employment Regulations or Collective Agreement, b
 
 ![image](https://github.com/NPSBeograd/NPS-Support/assets/141014255/270da8ba-e989-4b6a-91c7-52027dd6f4c0)
 
-By clicking on the Work Sheet List and the New icon, a form for filling out the absence opens up.
+By clicking on the Work Evidence List and the New icon, a form for filling out the absence opens up.
 
 The form requires filling out the following fields:
 
