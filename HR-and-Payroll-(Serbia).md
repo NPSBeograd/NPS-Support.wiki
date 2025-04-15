@@ -480,6 +480,28 @@ The Work Sheet Decision is sent from the Work Sheet List page.
 
 ##  🔹 Email Attachment and Body (Changes and Customization)
 
+In the following text, it is explained how to modify the e-mail body or attachment; the steps are the same for both the body and the attachment. For the Work Sheet Decision, it is necessary to set, i.e., map the report display. Each user can create the decision according to their needs. This is done on the Custom Report Layouts page. Here, it is essential to export the file that will be mapped.
+
+![image](https://github.com/user-attachments/assets/557376e2-2bac-4b86-92cd-8a569a3d52d0)
+
+After entering all the relevant data into the file, the import is done on the Report Layout Selection. Choose the Select Layout action as shown in the image.
+
+![image](https://github.com/user-attachments/assets/62fee585-4dab-4b4d-babe-8eb7eb1397c2)
+
+The "New" action is selected to create a new report layout. Then, the Name, Description, and Form fields are filled in, as shown in the image below.
+
+![image](https://github.com/user-attachments/assets/b87e46f7-b124-47dd-abd9-58551abbe85b)
+
+![image](https://github.com/user-attachments/assets/c5ea179e-b6a5-4c41-8fc6-45569968a5ff)
+
+
+
+
+
+
+
+
+
 
 
 
