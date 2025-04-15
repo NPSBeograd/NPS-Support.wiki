@@ -439,7 +439,7 @@ It is necessary to enter the report ID and select the email body and email attac
 
 Send Employee Calculation List
 
-![image](https://github.com/user-attachments/assets/09d8394f-220d-444d-893b-76d9b7470b3b)
+![image](https://github.com/user-attachments/assets/bb2e45e8-c665-4c8f-aaec-b9a9b5b07043)
 
 A new page for filling in the information will open.
 
