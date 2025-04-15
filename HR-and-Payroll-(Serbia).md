@@ -439,12 +439,11 @@ It is necessary to enter the report ID and select the email body and email attac
 
 Send Employee Calculation List
 
-![image](https://github.com/user-attachments/assets/72c76cce-001c-4e9e-a9db-89903338bcc7)
+![image](https://github.com/user-attachments/assets/09d8394f-220d-444d-893b-76d9b7470b3b)
 
 A new page for filling in the information will open.
 
 ![image](https://github.com/user-attachments/assets/ee6bd9e1-0faa-4290-a31e-20f5197b0938)
-
 
 ##  🔹 PPP Form
 
@@ -455,6 +454,31 @@ The PPP form is sent from the PPP list.
 ![image](https://github.com/user-attachments/assets/e86ec119-42db-48f6-acc7-7aeff4cdef7c)
 
 ![image](https://github.com/user-attachments/assets/9474e021-c830-494b-87db-d02b3da9b0e6)
+
+You can choose to send the PPP form for employees and for non employees, if any payroll calculations were made for non employees.
+
+![image](https://github.com/user-attachments/assets/793ec238-5afd-4c1d-9ce9-d3986cd3782e)
+
+![image](https://github.com/user-attachments/assets/be0d8294-4f88-420b-bd2f-55a718b15224)
+
+1. Send email – if the field is checked, the email will be sent; if it is not checked, a preview form will open.
+
+2. Print signature – if the field is checked, the director's signature will appear on the PPP form; if it is not, the document will be without a signature.
+
+3. Show taxable income – if the field is checked, the taxable income will be displayed on the document.
+
+![image](https://github.com/user-attachments/assets/8771fe57-7ea7-43cc-889a-63721f65c794)
+
+
+##  🔹 Work Sheet Decision
+
+![image](https://github.com/user-attachments/assets/ceca19a2-6cb2-454a-9a26-affc07906d33)
+
+The Work Sheet Decision is sent from the Work Sheet List page.
+
+![image](https://github.com/user-attachments/assets/13b15045-57d0-468f-b928-91212f448001)
+
+##  🔹 Email Attachment and Body (Changes and Customization)
 
 
 
