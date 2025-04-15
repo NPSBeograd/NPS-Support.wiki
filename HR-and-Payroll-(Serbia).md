@@ -522,7 +522,7 @@ If you want a specific employee to receive a different e-mail, this can be set o
 
 ![image](https://github.com/user-attachments/assets/a3f9c2e3-e550-4fb0-ba52-3b0da9a1c3f4)
 
-A new page will open where you can approve the new attachment and body. The change can be made by selecting a different Email Body Layout and Report Layout. By clicking on the field, a new page will open for selection.
+A new page will open where you can approve the new attachment and body. The change can be made by selecting a different Email Body Layout and Email Attachment Layout. By clicking on the field, a new page will open for selection.
 
 ![image](https://github.com/user-attachments/assets/0d820064-0c69-4818-9f39-19acb0ca16fc)
 
