@@ -437,6 +437,24 @@ It is necessary to enter the report ID and select the email body and email attac
 
 ![image](https://github.com/user-attachments/assets/59404c7e-4349-4650-9383-5973325b7a65)
 
+Send Employee Calculation List
+
+A new page for filling in the information will open
+
+##  🔹 PPP Form
+
+![image](https://github.com/user-attachments/assets/07ee21d9-7b70-47b2-abfe-d7ecbda9dfcc)
+
+The PPP form is sent from the PPP list.
+
+![image](https://github.com/user-attachments/assets/e86ec119-42db-48f6-acc7-7aeff4cdef7c)
+
+![image](https://github.com/user-attachments/assets/9474e021-c830-494b-87db-d02b3da9b0e6)
+
+
+
+
+
 
 
 
