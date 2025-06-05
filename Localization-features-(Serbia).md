@@ -2952,7 +2952,17 @@ The field name is selected by clicking the three dots, which opens a page for fi
 
 ![image](https://github.com/user-attachments/assets/023c037f-f5ed-4de6-8fbc-8772453d221b)
 
+Once the posting description codes are defined, the next step is to enter them in the Posting Description Code field on the following pages:
 
+1. Sales & Receivables Setup
+
+2. Purchases & Payables Setup
+
+3. Service Management Setup
+
+![image](https://github.com/user-attachments/assets/b9257b93-2005-43ad-bb2f-e033d4a35e68)
+
+![image](https://github.com/user-attachments/assets/b452838b-5c24-4f6c-abfc-7e553d5d7d5d)
 
 #  🔶 Cash-Desk
 
