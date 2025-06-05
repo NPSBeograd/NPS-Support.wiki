@@ -2891,6 +2891,8 @@ This can be done through Sales order or Sales invoice documents.
 5.	Go back to original document and Post Sales order/Invoice
 6.	Check Customer ledger entries
 
+#  🔶 Posting Description
+
 #  🔶 Cash-Desk
 
 ##  🔹 Cash desk settings
