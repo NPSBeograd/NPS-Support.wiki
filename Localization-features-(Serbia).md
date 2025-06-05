@@ -678,6 +678,14 @@ After selecting the close button, a window will appear asking "Purchase Line has
  _Breaking of dependent costs by dimensions_
 When we have several items with different dimensions on one purchase order/invoice and need to be assigned dependent costs, functionality has been developed that automatically creates separate items for each dimension combination ID when posting dependent cost related to multiple receivers or delivery.
 
+## 🔹 Posting Descriptions
+
+The Posting Description function allows users to define custom text for the description field in ledger entries, improving clarity and traceability of posted transactions.
+
+| Feature | Description | Release |
+|--|--|--|
+|[Posting Descriptions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| Description of important steps to follow for completion of functionality setup |  |
+
 ## 🔹 CSD - Cash Desk
 
 Cash Desk operations include taking, keeping and issuing cash. Transactions cash in one company are done through the cash register
