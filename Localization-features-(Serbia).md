@@ -684,7 +684,7 @@ The Posting Description function allows users to define custom text for the desc
 
 | Feature | Description | Release |
 |--|--|--|
-|[Posting Descriptions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| Description of important steps to follow for completion of functionality setup |  |
+|[Posting Descriptions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| It is possible to change the posting description so that it is automatically generated in the description field based on the setup |  |
 
 ## 🔹 CSD - Cash Desk
 
@@ -736,7 +736,7 @@ All No. Series that we have created and that we use for easier tracking of all 
 
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
-| [Create No. Series Line] (It is possible to change the posting description so that it is automatically generated in the description field based on the setup.)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
+| [Create No. Series Line] (.)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
 
 ##  🔹 Bosnia and Herzegovina
 
