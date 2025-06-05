@@ -2893,6 +2893,22 @@ This can be done through Sales order or Sales invoice documents.
 
 #  🔶 Posting Description
 
+The Posting Description function allows users to see a selected description on general ledger entries that they have configured themselves. This means you can add specific descriptions or explanations to the posted entries tailored to your accounting needs or requirements. This feature is useful for more detailed transaction tracking and better understanding of the purpose of entries in the general ledger.
+The functionality is enabled for Sales, Purchase, and Service modules. The documents supported by this function are as follows:
+
+
+
+It is possible to create multiple codes for posting descriptions. The setup is done on the Posting Description page, where descriptions for purchases, sales, and services are defined. To access the page, enter Posting Description in the search field. Clicking on New will open a new row for data entry.
+
+![image](https://github.com/user-attachments/assets/0c9d0e39-bdc7-40b5-8882-ee917df5f25a)
+
+![image](https://github.com/user-attachments/assets/a0391f8c-a8fd-4d26-bf23-a0029ae5eaa4)
+
+It is necessary to enter a Code, Description, Type (Sales, Purchase, Service), and Posting Description Formula. The Type is selected from a dropdown list, as shown in the image.
+
+
+
+
 #  🔶 Cash-Desk
 
 ##  🔹 Cash desk settings
