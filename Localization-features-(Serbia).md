@@ -736,7 +736,7 @@ All No. Series that we have created and that we use for easier tracking of all 
 
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
-| [Create No. Series Line] (.)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
+| [Create No. Series Line] ( https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-year-end-process)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
 
 ##  🔹 Bosnia and Herzegovina
 
