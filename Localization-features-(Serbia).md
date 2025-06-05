@@ -734,8 +734,8 @@ All No. Series that we have created and that we use for easier tracking of all 
 
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
-| [VAT Records](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-records--bosnia-and-herzegovina)  |  |  
-| [Fiscalization for BIH](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fiscalization-for-bosnia-and-herzegovina)  |  |
+| [VAT Records](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-records--bosnia-and-herzegovina)  | The VAT legal regulation for Bosnia and Herzegovina is supported. |  
+| [Fiscalization for BIH](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fiscalization-for-bosnia-and-herzegovina) | Connection with external services for fiscalization in Bosnia and Herzegovina is enabled. |
 
 # 🔶 NBS web service integration
 
