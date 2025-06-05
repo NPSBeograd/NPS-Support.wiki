@@ -732,6 +732,8 @@ All No. Series that we have created and that we use for easier tracking of all 
 
 ##  🔹 Bosnia and Herzegovina
 
+The localization for Serbia includes certain features that support legal and operational requirements specific to Bosnia and Herzegovina.
+
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
 | [VAT Records](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-records--bosnia-and-herzegovina)  | The VAT legal regulation for Bosnia and Herzegovina is supported. |  
