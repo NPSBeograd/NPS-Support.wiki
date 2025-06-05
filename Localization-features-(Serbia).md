@@ -732,7 +732,7 @@ All No. Series that we have created and that we use for easier tracking of all 
 
 ##  🔹 Bosnia and Herzegovina
 
-The localization for Serbia includes certain features that support legal and operational requirements specific to Bosnia and Herzegovina.
+Certain features within the Serbian localization are tailored to support regulatory and operational processes relevant to Bosnia and Herzegovina.
 
 |  **Feature**|  **Description**|  Release |
 |--|--|--|
