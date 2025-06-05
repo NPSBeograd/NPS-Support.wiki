@@ -684,7 +684,7 @@ The Posting Description function allows users to define custom text for the desc
 
 | Feature | Description | Release |
 |--|--|--|
-|[Posting Descriptions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-cash-desk-settings)| It is possible to change the posting description so that it is automatically generated in the description field based on the setup |  |
+|[Posting Descriptions](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-posting-description)| It is possible to change the posting description so that it is automatically generated in the description field based on the setup |  |
 
 ## 🔹 CSD - Cash Desk
 
