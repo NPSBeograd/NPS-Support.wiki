@@ -730,6 +730,13 @@ All No. Series that we have created and that we use for easier tracking of all 
 |--|--|--|
 | [Create No. Series Line](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-create-no-series-line)  | When opening a new business year in BC, a new No. Series must be created that will be used for the following year. | 
 
+##  🔹 Bosnia and Herzegovina
+
+|  **Feature**|  **Description**|  Release |
+|--|--|--|
+| [VAT Records](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-vat-records--bosnia-and-herzegovina)  |  |  
+| [Fiscalization for BIH](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-fiscalization-for-bosnia-and-herzegovina)  |  |
+
 # 🔶 NBS web service integration
 
 ## 🔹 Service setup
