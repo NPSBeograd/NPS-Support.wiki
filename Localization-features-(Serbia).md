@@ -2896,7 +2896,27 @@ This can be done through Sales order or Sales invoice documents.
 The Posting Description function allows users to see a selected description on general ledger entries that they have configured themselves. This means you can add specific descriptions or explanations to the posted entries tailored to your accounting needs or requirements. This feature is useful for more detailed transaction tracking and better understanding of the purpose of entries in the general ledger.
 The functionality is enabled for Sales, Purchase, and Service modules. The documents supported by this function are as follows:
 
+Sale:
+1. Sales Blanket Order   
+2. Sales Order
+3. Sales Quote
+4. Sales Invoice
+5. Sales Return Order
+6. Sales Credit Memo
 
+Purchase:
+1. Purchase Blanket Order
+2. Purchase Order
+3. Purchase Quote
+4. Purchase Invoice
+5. Purchase Return Order
+6. Purchase Credit Memo
+
+Service:
+1. Service Quotes
+2. Service Order
+3. Service Invoices
+4. Service Credit Memo
 
 It is possible to create multiple codes for posting descriptions. The setup is done on the Posting Description page, where descriptions for purchases, sales, and services are defined. To access the page, enter Posting Description in the search field. Clicking on New will open a new row for data entry.
 
@@ -2906,6 +2926,31 @@ It is possible to create multiple codes for posting descriptions. The setup is d
 
 It is necessary to enter a Code, Description, Type (Sales, Purchase, Service), and Posting Description Formula. The Type is selected from a dropdown list, as shown in the image.
 
+![image](https://github.com/user-attachments/assets/3e7ae83f-33bc-486f-a19a-35969d78fee9)
+
+The posting description formula is created by clicking the three dots, as shown in the image. A new page will open, where you select the New option.
+
+![image](https://github.com/user-attachments/assets/b5a7f68e-552f-444a-9be0-c2658cc11a57)
+
+![image](https://github.com/user-attachments/assets/500adb25-dbbc-4aff-b6a9-1731fd1a9b9b)
+
+By clicking New, a new line is added with a line number and a type, which can be one of the following:
+
+Caption – displays only the name of the selected field.
+
+Value – displays the content (data) of the selected field.
+
+Constant – displays text manually entered by the user, which will always appear in the posting description.
+
+These options allow for flexible creation of posting descriptions based on user needs. They can also be combined.
+
+![image](https://github.com/user-attachments/assets/289e8733-176c-4279-a13c-6d87e8ac4986)
+
+The field name is selected by clicking the three dots, which opens a page for field lookup. On this page, you can choose the field to be used in the posting description, depending on the selected display type (Caption or Value).
+
+![image](https://github.com/user-attachments/assets/64e20d49-ef53-4b95-a22d-aa7a230c039a)
+
+![image](https://github.com/user-attachments/assets/023c037f-f5ed-4de6-8fbc-8772453d221b)
 
 
 
