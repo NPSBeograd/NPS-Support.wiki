@@ -2962,7 +2962,7 @@ Once the posting description codes are defined, the next step is to enter them i
 
 ![image](https://github.com/user-attachments/assets/b9257b93-2005-43ad-bb2f-e033d4a35e68)
 
-![image](https://github.com/user-attachments/assets/b452838b-5c24-4f6c-abfc-7e553d5d7d5d)
+![image](https://github.com/user-attachments/assets/006a33ca-5d64-4da2-88c5-fb093d055bee)
 
 #  🔶 Cash-Desk
 
