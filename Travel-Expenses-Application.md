@@ -526,6 +526,28 @@ Once calculated Travel Order will no longer being processed in the Tax Calculati
 
 ## 🔹 Generating an XML File for Electronic Submission of Travel Order Tax
 
+The functionality allows you to create the PPP-PD form in XML format, which can be imported to the government message portal for travel expense tax reporting. The following fields need to be filled out for the supplier:
+
+1. Telex number - Employee's community code.
+2. Registration No - Employee's identification number.
+
+![image](https://github.com/user-attachments/assets/1b89c370-6925-4d8a-9514-b1dc05d84df3)
+
+The XML file export is initiated from the list of posted travel orders. On the list, go to the Actions function -> Export Tax to XML.
+
+![image](https://github.com/user-attachments/assets/02b9f960-484a-4ebc-9db6-66c8011648a1)
+
+A page will open for entering the following fields so they can be transferred to the XML file:
+
+1. No.:Displays the travel order number if only one order is selected in the list of posted travel orders. If multiple orders are selected, the Number field will not be visible on the page.
+2. Calculation period: You must enter the calculation period, e.g., 01.05.2025..31.05.2025
+3. Payment date: Enter the payment date.
+4. Community code of the company: You must enter the code of the municipality where the company is headquartered.
+5. Income type code: This code enables automatic recognition of the type of income being paid. It consists of nine digits. For travel expense payments, when the employee is in an employment relationship, code 101110000 is used.
+6. Payer type: A value from 1 to 7 is selected and entered manually:
+- Legal entity not financed from the budget (number 1)
+- Legal entity financed from the budget (number 2)
+- Sole proprietorship (number 3)
 
 
 
