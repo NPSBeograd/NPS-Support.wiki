@@ -524,6 +524,10 @@ By clicking on the row with the Posted Travel Order and opening the card, there 
 Once calculated Travel Order will no longer being processed in the Tax Calculation.
 
 
+## 🔹 Generating an XML File for Electronic Submission of Travel Order Tax
+
+
+
 
 ## 🔹 Travel Order Reporting
 
