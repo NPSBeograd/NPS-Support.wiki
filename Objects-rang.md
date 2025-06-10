@@ -93,11 +93,17 @@
 |-----------|-----------------------------------------|---------:|---------:|
 | PYD       | Payment Discounts                       | 49021750 | 49021799 |
 
-- **NPS rang objekata za RAP**: 49021800 - 49021805
+- **NPS rang objekata za IFR**: 49021800 - 49021819
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| RAP       | Recommend Apps                          | 49021800 | 49021802 |
+| RAP       | International Financial Reporting       | 49021800 | 49021819 |
+
+- **NPS rang objekata za CWM**: 49021820 - 49021849
+
+|**Feature**|**Description**                          |  **From**|    **To**|
+|-----------|-----------------------------------------|---------:|---------:|
+| RAP       | Customs Warehouse Management            | 49021820 | 49021849 |
 
 
 - **NPS rang objekata za Test Automation**: 49021917- 49022039
