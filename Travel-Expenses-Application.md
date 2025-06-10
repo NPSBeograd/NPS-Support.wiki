@@ -355,7 +355,9 @@ With this option checked you can create an expense by entering any resource no. 
 If you choose to create a new expense card for your resource code, you will be asked to choose resource template in case you have any defined in **Travel Order Resource Templates**, otherwise the blank resource card will be open.
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9d6718d4-9c4c-4491-b888-2bc4cb38d594.png)
+
 2. Wage Calculation Functionality
+
 1). When rows with Relations are defined, the action can be initiated to calculate wages. On the Travel Order under the Functions click on the _Calculate Wage_ action.
 
 
