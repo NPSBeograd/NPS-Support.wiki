@@ -549,7 +549,17 @@ A page will open for entering the following fields so they can be transferred to
 6. Payer type: A value from 1 to 7 is selected and entered manually:
 - Legal entity not financed from the budget (number 1)
 - Legal entity financed from the budget (number 2)
-- Sole proprietorship (number 3)
+- Entrepreneurship (number 3)
+- Entrepreneur (number 4)
+- Natural Person (number 5)
+- Army of the Republic of Serbia (number 6)
+- Agricultural Holding (number 7)
+
+![image](https://github.com/user-attachments/assets/3c0c15a6-1d73-4d5e-8322-3b48a7b00d87)
+
+By clicking OK, an XML file will be created, which can then be imported to the Tax Administration portal for submitting travel order-related tax declarations. In the list of posted travel orders, we also have a field that shows whether the XML has been exported.
+
+![image](https://github.com/user-attachments/assets/4d2701e8-1463-4dee-992f-658d91435fb2)
 
 
 
