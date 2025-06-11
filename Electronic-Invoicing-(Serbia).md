@@ -445,7 +445,7 @@ For each book, it is necessary to run the VAT overview for a specific period, ve
 ![image](https://github.com/user-attachments/assets/02bc406b-c08a-4a56-9dc1-3c3d7c751546)
 
 
-##  🔹	Sent VAT Entries – Single and Summary ID
+##  🔹	ID of Individual and Summary Records
 
 After the records are submitted, each submitted record receives its unique record identifier on the portal, which is visible in the VAT entries.
 
@@ -466,6 +466,31 @@ The ID can also be viewed from the VAT books. By clicking on the amount in the r
 ![image](https://github.com/user-attachments/assets/755da902-7348-466b-bad5-359fa7208945)
 
 ![image](https://github.com/user-attachments/assets/d7098d02-d1ac-4293-a742-6b419bb018b1)
+
+
+##  🔹	Cancel VAT Records
+
+If we wish to cancel a VAT item that was sent through individual or summary records, the cancellation is performed from the VAT Items list. In the VAT Items list, in the "ID" column for individual and summary VAT records, the ID generated from the e-Invoice portal is entered. This field provides information about which items were sent via individual and summary records. To perform the cancellation, it is necessary to first select one or more rows. After selection, by clicking on the Cancel VAT Record option (either individual or summary), the ID field will be cleared. The ID will no longer be present.
+
+![image](https://github.com/user-attachments/assets/d23a2645-86e4-4a9a-8a21-7b177d69797b)
+
+
+![image](https://github.com/user-attachments/assets/ca5d7773-8d87-4ada-9033-d8086dd12aa1)
+
+
+##  🔹	Assign ID to VAT Ledger Entries
+
+When you perform a manual entry on the E Fakture porta - whether it involves individual, summary, or previous tax credit records - the ID will not be automatically transferred to the VAT entries. To address this, a dedicated feature has been developed **Set Single, Summary or Previous VAT ID **which enables manual entry of the ID directly onto the VAT entries.
+
+![image](https://github.com/user-attachments/assets/4b528c47-9210-488d-8fd5-187616f0cbd8)
+
+ 
+Upon initiating the action, a page will be displayed where the required ID (individual, summary or Previous VAT ID) may be entered based on either the Entry No. or the Document No.
+
+![image](https://github.com/user-attachments/assets/706256ef-47c5-4fc7-996f-ab15748d8ea7)
+
+
+![image](https://github.com/user-attachments/assets/c94cd352-1059-43f6-8145-876d81a3eecc)
 
 
 # 🔶 Electronic records of previous VAT
