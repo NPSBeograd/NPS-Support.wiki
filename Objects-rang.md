@@ -87,26 +87,26 @@
 |-----------|-----------------------------------------|---------:|---------:|
 | ELC       |EIN and Localization Connector           | 49021710 | 49021749 |
 
-- **NPS rang objekata za PYD**: 49021750 - 49021799 
+- **NPS rang objekata za PYD**: 49021750 - 49021774 
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| PYD       | Payment Discounts                       | 49021750 | 49021799 |
+| PYD       | Payment Discounts                       | 49021750 | 49021774 |
 
-- **NPS rang objekata za IFR**: 49021800 - 49021819
-
-|**Feature**|**Description**                          |  **From**|    **To**|
-|-----------|-----------------------------------------|---------:|---------:|
-| IFR       | International Financial Reporting       | 49021800 | 49021819 |
-
-- **NPS rang objekata za CWM**: 49021820 - 49021849
+- **NPS rang objekata za IFR**: 49021775 - 49021789
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| CWM       | Customs Warehouse Management            | 49021820 | 49021849 |
+| IFR       | International Financial Reporting       | 49021775 | 49021789 |
+
+- **NPS rang objekata za CWM**: 49021790 - 49021809
+
+|**Feature**|**Description**                          |  **From**|    **To**|
+|-----------|-----------------------------------------|---------:|---------:|
+| CWM       | Customs Warehouse Management            | 49021790 | 49021809 |
 
 
-- **NPS rang objekata za Test Automation**: 49021917- 49022039
+- **NPS rang objekata za Test Automation**: 49021958- 49022039
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
