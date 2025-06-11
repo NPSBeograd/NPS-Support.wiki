@@ -562,6 +562,8 @@ By clicking OK, an XML file will be created, which can then be imported to the T
 ![image](https://github.com/user-attachments/assets/4d2701e8-1463-4dee-992f-658d91435fb2)
 
 
+**Note: **The XML file will be successfully uploaded without errors only if the names of suppliers or employees are entered using either Latin or Cyrillic script. It is important that the names of foreign nationals do not contain characters that are not part of the Serbian alphabet, as this may cause an error when uploading the file to the Tax Administration’s portal.
+
 
 ## 🔹 Travel Order Reporting
 
