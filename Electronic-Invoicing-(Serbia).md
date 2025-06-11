@@ -480,7 +480,7 @@ If we wish to cancel a VAT item that was sent through individual or summary reco
 
 ##  🔹	Assign ID to VAT Ledger Entries
 
-When you perform a manual entry on the E Fakture porta - whether it involves individual, summary, or previous tax credit records - the ID will not be automatically transferred to the VAT entries. To address this, a dedicated feature has been developed **Set Single, Summary or Previous VAT ID ** which enables manual entry of the ID directly onto the VAT entries.
+When you perform a manual entry on the E Fakture porta - whether it involves individual, summary, or previous tax credit records - the ID will not be automatically transferred to the VAT entries. To address this, a dedicated feature has been developed Set Single, Summary or Previous VAT ID which enables manual entry of the ID directly onto the VAT entries.
 
 ![image](https://github.com/user-attachments/assets/4b528c47-9210-488d-8fd5-187616f0cbd8)
 
