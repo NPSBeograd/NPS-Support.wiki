@@ -110,8 +110,8 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| RAP       | International Financial Reporting       | 49021850 | 49021852 |
-| RAP       | Customs Warehouse Management            | 49021853 | 49021857 |
+| IFR       | International Financial Reporting       | 49021850 | 49021852 |
+| CWM       | Customs Warehouse Management            | 49021853 | 49021857 |
 | RAP       | Recommend Apps                          | 49021858 | 49021859 |
 | PYD       | Payment Discounts                       | 49021860 | 49021869 |
 | SPI       | Sales Price Inventory Value             | 49021870 | 49021879 |
