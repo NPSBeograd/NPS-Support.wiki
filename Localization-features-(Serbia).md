@@ -85,6 +85,53 @@ _6. Customer/vendor bank accounts update_
 | [How to use](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-how-to-use) | In further steps, you will be instructed how to use and adjust it |  |
 | [Import data from NBS](https://github.com/NPSBeograd/NPS-Support/wiki/Localization-features-(Serbia)#-import-data-from-nbs) | Fast way to enter data |  |
 
+## 🔹 NBS IPS QR Code
+
+As part of the enhancement of the NBS IPS QR Code and its integration with the National Bank of Serbia, it is now possible to generate an IPS QR Code on outgoing documents. The QR Code contains all relevant payment information, such as the recipient's account number, amount, model code, and reference number. By scanning the code with a mobile banking application, the required payment fields are automatically populated, which speeds up and simplifies the payment process.
+
+The QR code is available on the following documents:
+• Posted Sales Invoice
+• Posted Sales Invoices 
+• Posted Service Invoice
+• Posted Service Invoices
+
+The setup is done on the Service Connections page → NBS Setup.
+
+![image](https://github.com/user-attachments/assets/699d1b99-d95d-49b9-bfeb-edc0bb86d531)
+
+When retrieving the URL, the fields for the NBS IPS QR Code will be populated automatically.
+
+![image](https://github.com/user-attachments/assets/ead3ee03-4c76-4e06-b730-bfdeb6dae54a)
+
+The recipient’s name, city, and address are retrieved from the Company Information page and are automatically included in the QR code. The maximum allowed length for this data is 70 characters — if exceeded, only the first 70 characters will be shown.
+
+The current account number is taken from the posted document – specifically, the Company Bank Account Code. If not specified, the account number from the Company Information page will be used.
+
+The payment purpose is always the posted document number.
+
+The payment code is determined based on the VAT Registration No:
+
+If the recipient has a VAT Registration No → code is 221
+
+If the recipient does not have a VAT Registration No → code is 289
+
+The model and reference number fields are optional:
+
+1. If the model is 97, the reference number must be calculated according to the model 97 algorithm.
+
+2. If the document has model 97 but the reference number is not compliant, the reference number field will be left blank in the electronic banking application.
+
+3. If the reference number is defined without model 97, it will always be transferred to the electronic payment application.
+
+Note: Service invoices do not contain a reference number, which is explained in the following section of the manual (Electronic Payment Operations).
+
+![image](https://github.com/user-attachments/assets/74e5f9ac-6347-4cd4-85b8-a93289c92512)
+
+![image](https://github.com/user-attachments/assets/e99904a2-6c05-462f-bb9c-491dfb5adb98)
+
+![image](https://github.com/user-attachments/assets/63b016a8-0895-4bfe-b06a-b4c9430a299f)
+
+
 ## 🔹 EPE - Banking and Electronic Payment
 
 This functionality is created to help in keeping records of transactions of electronic payments, cash balance and bank account balances. 
