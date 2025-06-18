@@ -111,9 +111,9 @@ The payment purpose is always the posted document number.
 
 The payment code is determined based on the VAT Registration No:
 
-If the recipient has a VAT Registration No → code is 221
+1. If the recipient has a VAT Registration No → code is 221
 
-If the recipient does not have a VAT Registration No → code is 289
+2. If the recipient does not have a VAT Registration No → code is 289
 
 The model and reference number fields are optional:
 
