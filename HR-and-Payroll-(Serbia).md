@@ -556,9 +556,17 @@ This functionality is set up on the Payroll Setup page, under the PDF Locking ta
 ![image](https://github.com/user-attachments/assets/6d65c589-2a58-4694-85c6-c9f5dafbc24f)
 
 1. PDF Locking Enabled – Specifies whether PDF locking is enabled.
-2. PDF Locking URL – Specifies the URL value of the PDF locking service. To obtain the appropriate URL, click on **PDF Locking URL is valid**
+2. PDF Locking URL – Specifies the URL value of the PDF locking service. To obtain the appropriate URL, click on **PDF Locking URL is valid**.
 3. PDF Locking Subsc. Key – Specifies the subscription key value for PDF locking. To obtain the key, you need to contact the administrative support of your implementation partner (NPS).
 4. PDF Locking Scenario Setup – By clicking the link, a page will open where you can enter the scenarios you want to be locked when sending emails.
+
+![image](https://github.com/user-attachments/assets/f723f1ab-56c6-4330-99f7-5560c60a0737)
+
+5. PDF Locking Master Pass – Allows you to define a unique password that will be used to unlock protected PDF documents. If this field is filled in, all PDF files sent will be locked with the same predefined password. This way, the master password applies to all sent PDF documents.
+6. PDF Locking User Pass. – Allows you to choose whether employees can unlock the e-mail attachment (PDF) using their National ID number, Date of Birth, or a Custom option. The Custom option enables a specific implementation for managing the PDF attachment password in emails.
+
+![image](https://github.com/user-attachments/assets/d2643201-079e-4397-973a-9b705482c4d5)
+
 
 
 
