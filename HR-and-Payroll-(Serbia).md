@@ -547,6 +547,9 @@ A new page will open where you can approve the new attachment and body. The chan
 
 ![image](https://github.com/user-attachments/assets/0d820064-0c69-4818-9f39-19acb0ca16fc)
 
+##  🔹 Sending the locked PDF document to the employee
+
+
 
 
 
