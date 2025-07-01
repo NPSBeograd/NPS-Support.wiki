@@ -491,6 +491,8 @@ You can choose to send the PPP form for employees and for non employees, if any 
 
 ##  🔹 Work Sheet Decision
 
+It is configured on the Report Selection – HR & Payroll page by choosing the Work Evidence Decision, as shown in the image, and setting the report ID to 51105199.
+
 ![image](https://github.com/user-attachments/assets/ceca19a2-6cb2-454a-9a26-affc07906d33)
 
 The Work Sheet Decision is sent from the Work Sheet List page.
