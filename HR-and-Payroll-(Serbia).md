@@ -549,6 +549,27 @@ A new page will open where you can approve the new attachment and body. The chan
 
 ##  🔹 Sending the locked PDF document to the employee
 
+The Work Sheet Decision, PPP form, Employee Calculation List, and other similar documents contain sensitive employee information that is sent by e-mail. To safeguard this data, the option to password-protect PDF attachments is available.
+
+This functionality is set up on the Payroll Setup page, under the PDF Locking tab. Once the option is activated, PDF documents sent to employees will be automatically password-protected, ensuring secure data transmission.
+
+![image](https://github.com/user-attachments/assets/6d65c589-2a58-4694-85c6-c9f5dafbc24f)
+
+1. PDF Locking Enabled – Specifies whether PDF locking is enabled.
+2. PDF Locking URL – Specifies the URL value of the PDF locking service. To obtain the appropriate URL, click on **PDF Locking URL is valid**
+3. PDF Locking Subsc. Key – Specifies the subscription key value for PDF locking. To obtain the key, you need to contact the administrative support of your implementation partner (NPS).
+4. PDF Locking Scenario Setup – By clicking the link, a page will open where you can enter the scenarios you want to be locked when sending emails.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
