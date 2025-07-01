@@ -455,7 +455,7 @@ Report Selection – Purchase, you need to have the report ID for the e-mail bod
 
 ![image](https://github.com/user-attachments/assets/4cd3b810-aa85-46b1-87e4-2a36fce2fd68)
 
-Sending emails is enabled via the Jobs function – Send deduction list to creditors.
+Sending emails is enabled via the Jobs function – Send Deduction List By Creditor.
 
 ![image](https://github.com/user-attachments/assets/3c8b1a98-73b6-43ad-ab02-964fe1912314)
 
