@@ -445,6 +445,25 @@ A new page for filling in the information will open.
 
 ![image](https://github.com/user-attachments/assets/ee6bd9e1-0faa-4290-a31e-20f5197b0938)
 
+##  🔹 Sending Emails to Creditors
+
+To be able to send emails to creditors, you need to enter their e-mail address on the vendor (creditor) card. After payroll has been processed and payments have been made, you can send emails to creditors to provide them with information about the payments made to them.
+
+![image](https://github.com/user-attachments/assets/3e4e40ca-ca40-4897-a8c4-c49f8a08b799)
+
+Report Selection – Purchase, you need to have the report ID for the e-mail body (51105077) and the e-mail attachment (51105077). On the page, the creditor is selected, as shown in the image.
+
+![image](https://github.com/user-attachments/assets/4cd3b810-aa85-46b1-87e4-2a36fce2fd68)
+
+Sending emails is enabled via the Jobs function – Send deduction list to creditors.
+
+![image](https://github.com/user-attachments/assets/3c8b1a98-73b6-43ad-ab02-964fe1912314)
+
+On the page, you need to check the **Send email** and be sure to select the calculation period. Entering the vendor (creditor) number is optional – if not entered, the e-mail will be sent to all creditors for whom deductions have been calculated in the selected calculation period.
+
+![image](https://github.com/user-attachments/assets/350e65a2-3a7b-4b40-80c5-f7f83fece4c9)
+
+
 ##  🔹 PPP Form
 
 ![image](https://github.com/user-attachments/assets/07ee21d9-7b70-47b2-abfe-d7ecbda9dfcc)
