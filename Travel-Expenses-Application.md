@@ -576,15 +576,18 @@ Type in the search bar _Travel Orders_. On the open list click on the Travel Ord
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-386bcffa-d872-4d04-8a4d-a80b56b8bbad.png)
 
-By clicking the button _Preview_ on the request page, the calculated Travel Order will be presented.
+![image](https://github.com/user-attachments/assets/4686b961-6f61-4e48-94b2-7b0d965dc7b2)
 
-![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-531ddf8f-3877-4ab1-97b9-04ecb813db86.png)
+Show Costs Without Refund – Specifies whether costs without refund will be displayed on the settlement.
 
-  _Travel Order Form_
+1. When Show Costs Without Refund is enabled – When reviewing the travel order calculation, all costs will be displayed. However, those marked as Yes in the Costs Without Refund column will not be included in the total amount payable to the employee. These costs are not reimbursed because they were paid directly by the company (for example, using a company card) and have a predefined balancing account. Therefore, they do not represent a liability to the employee.
 
-Type in the search bar _Travel Orders_. On the open list click on the Travel Order Document Number to print the report. At the _Report_ action tab select _Print_. This is a report that is printed before going on a business trip that an employee should fill in with expenses during a trip. Based on that a responsible person should enter the information at _Travel Order_.
+![image](https://github.com/user-attachments/assets/1f58d818-9f6f-470b-8ed0-e9f6e983f5c0)
 
-![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a85fa5a9-1fca-4c7c-a9da-32d0552d4858.png)
+2. When Show Costs Without Refund is not enabled – such costs will not appear in the travel order calculation at all.
+
+![image](https://github.com/user-attachments/assets/53dc4657-9f7e-4242-9c21-d878c2ee5cb6)
+
 
 ![image](https://github.com/user-attachments/assets/4686b961-6f61-4e48-94b2-7b0d965dc7b2)
 
@@ -598,4 +601,10 @@ Show Costs Without Refund – Specifies whether costs without refund will be dis
 
 ![image](https://github.com/user-attachments/assets/53dc4657-9f7e-4242-9c21-d878c2ee5cb6)
 
+
+  _Travel Order Form_
+
+Type in the search bar _Travel Orders_. On the open list click on the Travel Order Document Number to print the report. At the _Report_ action tab select _Print_. This is a report that is printed before going on a business trip that an employee should fill in with expenses during a trip. Based on that a responsible person should enter the information at _Travel Order_.
+
+![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a85fa5a9-1fca-4c7c-a9da-32d0552d4858.png)
 
