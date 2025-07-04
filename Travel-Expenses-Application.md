@@ -171,7 +171,7 @@ To create wage, on the Travel Order Resource card the fields should be filled in
 
  **3. Setting Travel Order Cost**
 
-Cost adjustment refers to the adjustment of the costs of accommodation, food, as well as other costs incurred on a business trip.
+Cost adjustment refers to the adjustment of expenses related to business travel, such as accommodation, meals, and other trip-related costs.
 
 ![image](https://github.com/user-attachments/assets/e875b1f7-32eb-4e41-9a76-956a842277ab)
 
