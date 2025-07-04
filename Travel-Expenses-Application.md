@@ -582,19 +582,6 @@ Show Costs Without Refund – Specifies whether costs without refund will be dis
 
 1. When Show Costs Without Refund is enabled – When reviewing the travel order calculation, all costs will be displayed. However, those marked as Yes in the Costs Without Refund column will not be included in the total amount payable to the employee. These costs are not reimbursed because they were paid directly by the company (for example, using a company card) and have a predefined balancing account. Therefore, they do not represent a liability to the employee.
 
-![image](https://github.com/user-attachments/assets/1f58d818-9f6f-470b-8ed0-e9f6e983f5c0)
-
-2. When Show Costs Without Refund is not enabled – such costs will not appear in the travel order calculation at all.
-
-![image](https://github.com/user-attachments/assets/53dc4657-9f7e-4242-9c21-d878c2ee5cb6)
-
-
-![image](https://github.com/user-attachments/assets/4686b961-6f61-4e48-94b2-7b0d965dc7b2)
-
-Show Costs Without Refund – Specifies whether costs without refund will be displayed on the settlement.
-
-1. When Show Costs Without Refund is enabled – When reviewing the travel order calculation, all costs will be displayed. However, those marked as Yes in the Costs Without Refund column will not be included in the total amount payable to the employee. These costs are not reimbursed because they were paid directly by the company (for example, using a company card) and have a predefined balancing account. Therefore, they do not represent a liability to the employee.
-
 ![image](https://github.com/user-attachments/assets/6f76ef1f-7ade-4306-a777-9a76c9395da3)
 
 2. When Show Costs Without Refund is not enabled – such costs will not appear in the travel order calculation at all.
