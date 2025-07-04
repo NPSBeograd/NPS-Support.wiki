@@ -173,15 +173,15 @@ To create wage, on the Travel Order Resource card the fields should be filled in
 
 Cost adjustment refers to the adjustment of the costs of accommodation, food, as well as other costs incurred on a business trip.
 
-![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-ff1ad4cb-9ce2-4c6e-ae7f-ee41c245d410.png)
+![image](https://github.com/user-attachments/assets/e875b1f7-32eb-4e41-9a76-956a842277ab)
 
 - **Type** - select _Cost_ in this field.
 - **Description** - enter the name of the cost here.
 - **Not Post to GL** - by placing a check mark on this field the system will not post a specific travel cost through the general ledger, but will only take the cost for travel order statistics. The same cost will not appear as the difference for payment to the employee. This functionality is used when there are costs that are paid by bank transfer and are already calculated on invoices (eg. air transport or card payment).
+- **Bal. Account Type** – Specifies the bal. account type (G/L Account, Bank Account) that will be used when posting expenses on the travel order. If the expenses are paid by card, they are posted using a predefined contra account (e.g., company MasterCard), and not as a liability to the employee. In this way, each expense gets the appropriate counter-entry because it allows the separation of: which expenses are charged to the employee, and which to the card. This ensures accurate and complete posting of all business travel expenses.
+- **Bal. Account No.** – Specifies the number of the balancing account.
 
 The rest of the fields on resource card should be filled in the same way as explained in the wage setting, noting that Quantity per Unit of Measure and Half Quantity per Unit of Measure should be entered as in the example above.
-
-
 
 ## 🔹 Traveling Employee
 
