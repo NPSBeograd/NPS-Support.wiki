@@ -566,11 +566,26 @@ This functionality is set up on the Payroll Setup page, under the PDF Locking ta
 6. PDF Locking User Pass. – Allows the employee to unlock the email attachment (PDF) by entering a password, which can be one of the following:
 
 1 Employee ID,
+
 2 Employee Birthday,
+
 3 Employee Password – a password created by the employee,
+
 4 Custom – enables a specific implementation for managing the password used to lock e-mail attachments.
 
+
 <img width="654" height="192" alt="image" src="https://github.com/user-attachments/assets/52decdd5-1ffc-485f-a938-efcaee2284a7" />
+
+**Generate Employee Password**
+
+The employee creates their own password, which will allow them to open the PDF file received by e-mail. To enable this, the password must first be entered on the HR Employee page → HR Employee Card → Related → Generate/Modify Password. This way, the document can be opened only by the employee who set the password.
+
+<img width="856" height="385" alt="image" src="https://github.com/user-attachments/assets/7d6fc330-fea5-439d-b3b7-afbb14144095" />
+
+A new page will open where the employee can enter a password of their choice. By clicking the Generate Password function, the system will suggest a password, which can then be modified as desired.
+
+<img width="704" height="296" alt="image" src="https://github.com/user-attachments/assets/81e311fe-2747-408b-9152-d417fec3459c" />
+
 
 
 
