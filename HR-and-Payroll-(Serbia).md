@@ -563,9 +563,16 @@ This functionality is set up on the Payroll Setup page, under the PDF Locking ta
 ![image](https://github.com/user-attachments/assets/f723f1ab-56c6-4330-99f7-5560c60a0737)
 
 5. PDF Locking Master Pass – Allows you to define a unique password that will be used to unlock protected PDF documents. If this field is filled in, all PDF files sent will be locked with the same predefined password. This way, the master password applies to all sent PDF documents.
-6. PDF Locking User Pass. – Allows you to choose whether employees can unlock the e-mail attachment (PDF) using their National ID number, Date of Birth, or a Custom option. The Custom option enables a specific implementation for managing the PDF attachment password in emails.
+6. PDF Locking User Pass. – Allows the employee to unlock the email attachment (PDF) by entering a password, which can be one of the following:
 
-![image](https://github.com/user-attachments/assets/d2643201-079e-4397-973a-9b705482c4d5)
+    1. Employee ID,
+    2. Employee Birthday,
+    3. Employee Password – a password created by the employee,
+    4. Custom – enables a specific implementation for managing the password used to lock e-mail attachments.
+
+<img width="654" height="192" alt="image" src="https://github.com/user-attachments/assets/52decdd5-1ffc-485f-a938-efcaee2284a7" />
+
+
 
 
 
