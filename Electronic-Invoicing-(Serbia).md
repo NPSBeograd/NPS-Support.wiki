@@ -440,9 +440,12 @@ For each book, group, and identifier, it is necessary to configure which amount 
 
 If you want to cancel an invoice that should not appear in the individual VAT record, whether it's a sales or purchase invoice, you need to use the Cancel function on the posted invoice.
 
+
 <img width="595" height="320" alt="image" src="https://github.com/user-attachments/assets/ccddcf34-930d-4d2d-91f7-4cf38b3c1781" />
 
+
 1.	The Cancel function posts a credit memo that is recorded in the VAT entries. However, neither the cancelled invoice nor the credit memo used to cancel it will be included in the individual VAT record, so the transaction will not be reflected there.
+
 2.	If you want the credit memo to appear in the individual VAT record, use the Create Corrective Credit Memo function. This function cancels the document and ensures the entry is sent to the individual VAT record.
 
 
@@ -452,6 +455,7 @@ If you want to cancel an invoice that should not appear in the individual VAT re
 If you have a debit memo related to your individual VAT record, you need to mark which invoice it refers to. On the purchase invoice, use the Source Invoice No. field to link the debit memo to the related invoice. Click the three dots to open a list of invoices and select the correct one.
 
 <img width="915" height="871" alt="image" src="https://github.com/user-attachments/assets/bd206073-d328-42b7-9109-b20fe994eea7" />
+
 
 VAT Book Overview for Individual Records.
 1.	Invoice that was sent
