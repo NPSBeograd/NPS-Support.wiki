@@ -220,7 +220,6 @@ Once the window opens, we get a document for posting by clicking the record.
 After entering the lines, we can post the document.
 
 ##  🔹 Sales
- **1. Invoices**
 
 The process of creating sales invoices is done in a standardized procedure by entering sales invoices in the search bar and creating your new sales invoice for the respective customer. For the purposes of sending the data specification together with the sales invoice/order document, it is necessary to define the tax liability method field. The tax liability method field is located in the output document in the electronic invoicing section. The field gives us following options to choose from: trade date, issue date, payment date.
 
@@ -251,7 +250,7 @@ In the same (posted) document, located in the electronic invoicing section, ther
 **The E-Invoice status** - Shows the eInvoice statuses on the E-Fakture portal (Sent, Cancelled, Rejected, Approved...)
 
 
- **2. Get invoice status** 
+##  🔹 Get invoice status 
 
 Once the invoice is sent to E-Fakture, the first status of the invoice reads "Sending". When the customer either approves or rejects the invoice, this document gets a new status on the portal, but this does not mean that the status of the invoice in Business Central will change at the same time. The status of the invoice can be updated by clicking the "Get invoice status" command in the posted document. On the action tab, select Electronic Invoicing, followed by Get Invoice Status.
 
@@ -269,7 +268,7 @@ After getting the status, the system will confirm that the processing is complet
 If our customer is a public company, both PIB and JBKJS numbers are sent from the customer’s card, on the basis of which SEF will then make the transfer to SUF (Serbian: SUF - Invoice management system).
 
 
- **3**. **Credit memo**
+##  🔹  Credit memo
 
 This type of document is created in the same way as a sales invoice. The only difference is that the document must be marked as a “Debit Document Type” by toggling the "Debit document type" button in the sales invoice’s electronic invoicing section as shown in the picture.
 
@@ -279,7 +278,7 @@ We always select the invoice related to the charge memo, the invoice whose value
 
 The further steps of filling out and posting the document are identical to regular invoices.
 
- **4. Prepayment invoices**
+##  🔹 Prepayment invoices
 
 
 When it comes to working with the prepayment invoices given to the customers, it is necessary to set the tax category in the VAT Posting Setup field, as shown in the picture. Enter the VAT posting setup in the search section and when you find a line with the customer VAT Bus Posting Group (in the example, KDOM) as well as the VAT Product Posting Group (in the example A10 and A20), in the Tax Category, it is necessary to enter category S.
@@ -291,7 +290,7 @@ The process of creating a prepayment invoice remains unchanged. The header of th
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-45323bd3-cdbf-4ee0-85c1-412c5d284519.png)
 
- **5. Credit memo**
+ ##  🔹 Credit memo
 
 
 The creation of a credit memo also remains unchanged. If the memo is created by copying the sales invoice, in the credit memo header, the field called "Applies-to Doc. No” is filled out with the invoice number to be reversed/accepted. The same number that is filled in Applies-to Doc. No will be filled in independently in the Electronic Invoicing section in the Source Invoice No field.
@@ -307,14 +306,14 @@ In order to successfully create a credit memo, it is necessary that the account 
 
 # 🔶 Other functions
 
- ****1.Send** Sales Invoices**
+##  🔹 Send Sales Invoices
 
 Sending a number of invoices simultaneously is possible from the list of Posted sales invoices. It is necessary to select the desired invoices and select the Send sales invoices option located on the Actions tab in the Electronic invoicing section.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-19357bf4-aab9-4801-b902-cb22f7190875.png)
  
 
- **2. Get Purchase Invoice on Date**
+##  🔹 Get Purchase Invoice on Date
 
 Downloading a number of invoices simultaneously is possible from the E-invoices Purchase list. Select the option Get Purchase Invoices on Date, which is located on the Actions tab in the E-invoices section. Invoices are always downloaded for the past day, or you can choose from - to (from some day to yesterday). The date filter always excludes today when it is Get Purchase Invoices.
 
@@ -324,7 +323,7 @@ Downloading a number of invoices simultaneously is possible from the E-invoices 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-24c925b5-1744-488d-a0b3-bf44188d2b36.png)
 
 
- **3. Job Queue Entries**
+##  🔹 Job Queue Entries
 
 For automatic download, you need to setup up a Create Job Queue entries that downloads the statuses from the portal at a certain time. In the search, type Service Connections -> E-invoice setup -> Actions -> Job queue -> Create Job Queue entries, as shown in the picture.
 
