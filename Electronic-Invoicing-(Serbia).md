@@ -425,6 +425,7 @@ For each VAT book group, it is necessary to configure which identifiers belong t
 
 ![image](https://github.com/user-attachments/assets/89788e1c-9148-4a09-a93d-47b88de69821)
 
+
 ##  🔹	Vat Book Setup
 
 For each book, group, and identifier, it is necessary to configure which amount from the VAT items is sent to which field in the records.
@@ -432,6 +433,33 @@ For each book, group, and identifier, it is necessary to configure which amount 
 ![image](https://github.com/user-attachments/assets/11e80b0a-bc0a-4aa0-807c-d66dc900edec)
 
 ![image](https://github.com/user-attachments/assets/68390515-6f8e-4e00-9fba-844e3ee35f25)
+
+
+##  🔹	Credit Memo - Individual VAT
+
+
+If you want to cancel an invoice that should not appear in the individual VAT record, whether it's a sales or purchase invoice, you need to use the Cancel function on the posted invoice.
+
+<img width="595" height="320" alt="image" src="https://github.com/user-attachments/assets/ccddcf34-930d-4d2d-91f7-4cf38b3c1781" />
+
+1.	The Cancel function posts a credit memo that is recorded in the VAT entries. However, neither the cancelled invoice nor the credit memo used to cancel it will be included in the individual VAT record, so the transaction will not be reflected there.
+2.	If you want the credit memo to appear in the individual VAT record, use the Create Corrective Credit Memo function. This function cancels the document and ensures the entry is sent to the individual VAT record.
+
+
+##  🔹 Debit memo - Individual VAT
+
+
+If you have a debit memo related to your individual VAT record, you need to mark which invoice it refers to. On the purchase invoice, use the Source Invoice No. field to link the debit memo to the related invoice. Click the three dots to open a list of invoices and select the correct one.
+
+<img width="915" height="871" alt="image" src="https://github.com/user-attachments/assets/bd206073-d328-42b7-9109-b20fe994eea7" />
+
+VAT Book Overview for Individual Records.
+1.	Invoice that was sent
+2.	Debit memo that increases the sent invoice
+
+
+<img width="959" height="154" alt="image" src="https://github.com/user-attachments/assets/4adb0d5a-bb34-44b7-ab9d-e17bd68b52a1" />
+
 
 ##  🔹	Sending Individual and Summary Records
 
