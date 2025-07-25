@@ -942,7 +942,7 @@ On the request page button choose will allow us to select the excel document tha
 
 ## 🔹 Set up bank accounts
 
-The first setting when creating a bank account is the number series. Entering the search  bar No. Series.
+The first setting when creating a bank account refers to the number series. In the search bar, enter No. Series and create it. After that, you need to set up that number series on the General Ledger Setup page.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-5c30694b-49d8-414d-ab97-0c2d6bd7b1a1.png)
 
