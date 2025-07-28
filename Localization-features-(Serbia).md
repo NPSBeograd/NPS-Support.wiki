@@ -800,6 +800,10 @@ Certain features within the Serbian localization are tailored to support regulat
 
 ## 🔹 Service setup
 
+
+https://github.com/user-attachments/assets/5b5ff9cd-bfc6-4601-a7d1-5009ba1d67a3
+
+
 There are pre-conditions for this extension to be activated.
 
 - Company's membership in National bank of Serbia web system
