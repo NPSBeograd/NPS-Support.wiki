@@ -10,9 +10,7 @@ On top of the Base Code, we have delivered different extensions. It covers appli
 ## 🔹 How to import Localization package
 
 
-
-https://github.com/user-attachments/assets/8309f33d-249e-43e4-946c-83de94c59574
-
+https://github.com/user-attachments/assets/2ff7fb49-b2ac-4e91-9239-7184e29d5cf9
 
 
 To become acquainted with our Localization, you should perform a package import. This will allow you to receive specific data based on the package you choose to import. For importing a package for Localization, you can choose from three types of packages, depending on your company's needs. Further details are elaborated in the subsequent text.
