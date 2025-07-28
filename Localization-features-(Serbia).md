@@ -1,5 +1,8 @@
 **Welcome to Microsoft Dynamics 365 Business Central**
 
+https://www.awesomescreenshot.com/video/42501949?key=b529fa51e65001dc0a3f6db461163f07
+
+
 Microsoft Dynamics 365 Business Central (BC) is the successor to Microsoft Dynamics NAV (NAV). Base code (this is the layer of which is shipped from Microsoft) is the same for both products. The difference is how customization is handled. As NAV partner we made changes directly to the Base code and ship in a database to our clients. Each new update for Microsoft is a painful upgrade process. BC handles added code in a different way with a focus to be fully upgrade-able each time. It comes with a lot of limitations. It's a challenge both for Microsoft and partners to overcome those limitations and will eventually put aside the painful upgrade process.
 
 
