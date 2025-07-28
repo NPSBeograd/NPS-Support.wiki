@@ -817,7 +817,11 @@ Enter _NBS user name_, _NBS password_, _NBS licence ID_. The rest will be automa
 
 Click on "_Test connection_" action. 
 
-If needed, check "Block customer if bank is blocked" and/or "Block vendor is bank is blocked".
+Block customer if bank is blocked – This function enables the system to block a customer whose bank account is under enforced collection by the National Bank of Serbia (NBS). As a result, it will no longer be possible to issue invoices or post payments for that customer.
+
+Block vendor if bank is blocked – This function enables the system to block a vendor whose bank account is under enforced collection by the NBS. Consequently, posting purchase invoices and making payments to that vendor will be disabled.
+
+**Note:** Blocking can be removed if you wish to continue cooperation with a blocked customer or vendor. This can be done on the customer/vendor card, in the General section. 
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a47f10ac-a088-4f2d-83fa-c1f8b1077b9d.png)
 
