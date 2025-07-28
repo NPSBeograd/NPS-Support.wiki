@@ -58,9 +58,7 @@ The package will be ready in a matter of minutes, allowing you to resume your wo
 
 When you've finished following all the steps to import the package, an additional tuning is required under **Company Information → User Experience → Premium**, as shown in the image. Enter Company Information into the search.
 
-**Help Assumes Premium Experience**- All the features mentioned in the user documentation for Business Central are designed with the assumption of the Premium experience, implying that these features encompass the entire range of User Experience elements.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-976e1556-72d1-4231-8282-35a10be6c42a.png)
+**Premium** - Shows all actions and fields for all business functionality, including Manufacturing and Service Management.
 
 ## 🔹 NBS - NBS web service integration
 
