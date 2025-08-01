@@ -848,14 +848,8 @@ This action provide complete exchange currency list.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d7d5ec3c-b31c-42e2-84de-7bea101b71f9.png)
 
-It also provides NBS exchange rates import - through daily job, or action when needed. 
-Daily jobs settings are placed within Job queue entry, where parameters can be edited if necessary. 
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a64a14bc-1724-41ae-a13a-99e646b19f61.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fbca2187-78ec-4670-b099-ed2afb61958b.png)
-
-**Activities**
+**Industry groups**
 
 Provides info of designated industry groups. 
 
@@ -876,32 +870,22 @@ It downloads countries database.
 
 **Partner data**
 
-This action can be called through customers/vendors cards:
+This action allows you to retrieve data for the partner selected in the filter. If you don't set a filter and click "Update," all contacts in your company will be updated.
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-132daba1-a8fa-4b1c-898d-844d41cccedd.png)
+<img width="1008" height="606" alt="image" src="https://github.com/user-attachments/assets/db83011c-2f2d-4de7-b301-45da355fd315" />
 
-It updates partner's data information - name, address, region, registration date, activity ...It is necessary to have Registration no. recorded on Customer/Vendor card in order for this action to work. It can also help to create new contact - by adding only registration no., the rest of data will be inserted.
 
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-120f9134-f91b-48fa-a21b-8cebc6dcb3fa.png)
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a3536f95-a525-4d0e-973a-580f310fed1f.png)
-
-It also serves to link industry activity to contacts and can be used further for marketing segmentation for different industry activities. 
-New contact can be also created from the Contact list:
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f856d4b2-ca9a-4938-9462-5cb78eb5ef69.png)
-
-New window will open, to type either Registration no, or VAT registration no. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-daf44b76-6b8a-4739-ab3f-ad75afac8657.png)
-
-With confirmation, company data will show, and with confirmation, new contact is created.
+<img width="801" height="545" alt="image" src="https://github.com/user-attachments/assets/83496be0-f5b4-4214-be4e-c28f3982d1bf" />
 
 
 **Customer/Vendor bank accounts**
 
-It is enabled to insert and update partner's bank accounts. This action can be initiated for all customers and vendors, or for particular ones, through customer/vendor cards. 
-It works only if VAT registration number is familiar. 
+This action allows you to import current account numbers for customers and vendors. You can choose to import account numbers for all customers, all vendors, or apply a filter to import the account number for a specific customer or vendor.
+
+<img width="802" height="521" alt="image" src="https://github.com/user-attachments/assets/c8c1f5d2-5149-4e00-b9cd-a06840c138da" />
+
+
+<img width="512" height="629" alt="image" src="https://github.com/user-attachments/assets/1b82eaa3-ba79-4d78-b733-26972e9971fb" />
 
 
 **Daily jobs for currencies and bank list update**
