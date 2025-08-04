@@ -3046,6 +3046,8 @@ In the posting section on Cash Desk Card, fill in:
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0092cdf5-6a0a-4c12-972c-543130010d71.png)
 
+## 🔹 Cash Report
+
 The first step in posting cash transactions is to open the Cash Report. You can also open the Cash Report directly from the Cash Desk card.
 
 <img width="782" height="376" alt="image" src="https://github.com/user-attachments/assets/edda08dc-a864-4e56-8925-4bae5f0fc1af" />
@@ -3059,7 +3061,10 @@ When creating new cash reports, a number from the configured number series will 
 
 ## 🔹 Cash Receipt List
 
-It is necessary to create a Cash Receipt List. Go to search bar and enter Cash Receipt List there and click on New.
+It is necessary to create a Cash Receipt. Go to the search bar, enter Cash Receipt List, and click on New.
+You can also access the Cash Receipt directly from the Cash Report card.
+
+<img width="752" height="371" alt="image" src="https://github.com/user-attachments/assets/7cfe36aa-6e1a-4b98-83c5-5148d8070911" />
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-c0e8c6b5-31de-4956-adb6-f0f7b46ea470.png)
 
@@ -3076,7 +3081,9 @@ In order to print the Receipt Cash payment, it is done on reports.
 
 ## 🔹 Cash Withdrawal List
 
-Go to search bar and enter Cash Withdrawal List there and click on New.
+Go to the search bar, enter Cash Withdrawal List, and click on New. You can also access the Cash Withdrawal directly from the Cash Report card.
+
+<img width="753" height="370" alt="image" src="https://github.com/user-attachments/assets/a37e794d-9926-4a3a-8d75-c39e496f0834" />
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-86e21d38-d123-4c40-99d8-a76110857977.png)
 
