@@ -3074,16 +3074,6 @@ In order to print the Receipt Cash payment, it is done on reports.
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a2afc73-d2c6-43b3-bf7f-848f34d77b70.png)
 
 
-## 🔹 Correction Select Lines and Reverse
-
-It is necessary to create a new Cash Order, where the correction is made. Select lines gives us lines that you can choose. You choose what needs to be corrected.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f0e3689c-21b1-4342-b210-e0ecaa7c54b0.png)
-
-If you want to Revers the entire cash order, you do it on posted cash orders. 
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-841828b4-d42f-415e-937c-97a6dc10ef16.png)
-
 ## 🔹 Cash Withdrawal List
 
 Go to search bar and enter Cash Withdrawal List there and click on New.
@@ -3103,6 +3093,16 @@ In order to print the Cash Withdrawal, it is done on reports.
 When the receipt and withdrawal transactions are made, they can be seen on the Cash Report.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-26423b40-5280-49d2-9fd6-49f2b6a28de2.png)
+
+## 🔹 Correction Select Lines and Reverse
+
+It is necessary to create a new Cash Order, where the correction is made. Select lines gives us lines that you can choose. You choose what needs to be corrected.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f0e3689c-21b1-4342-b210-e0ecaa7c54b0.png)
+
+If you want to Revers the entire cash order, you do it on posted cash orders. 
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-841828b4-d42f-415e-937c-97a6dc10ef16.png)
 
 
 ## 🔹 Closed and Post Cash Report
