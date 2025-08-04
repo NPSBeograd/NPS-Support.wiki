@@ -3046,11 +3046,13 @@ In the posting section on Cash Desk Card, fill in:
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0092cdf5-6a0a-4c12-972c-543130010d71.png)
 
-The first step in posting cash is to open the Cash Reports
+The first step in posting cash transactions is to open the Cash Report. You can also open the Cash Report directly from the Cash Desk card.
+
+<img width="782" height="376" alt="image" src="https://github.com/user-attachments/assets/edda08dc-a864-4e56-8925-4bae5f0fc1af" />
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-a8d4e073-7983-4cd5-8095-8cb1f1b167b5.png)
 
-When we receive NEW cash reports, the opening date must be filled.
+When creating new cash reports, a number from the configured number series will be assigned, and the opening date must be entered.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-627a72d9-f9d9-4d16-bb87-5f2913c362cf.png)
 
@@ -3082,20 +3084,6 @@ If you want to Revers the entire cash order, you do it on posted cash orders.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-841828b4-d42f-415e-937c-97a6dc10ef16.png)
 
-
-## 🔹 Closed and Post Cash Report
-
-After entering all transactions, it is necessary to change the status of the Cash Report to "closed".
-When the Receipt/Withdrawal order is posted, the Chas Report can be closed.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e8d891d3-1461-4e1f-ab42-de4f8281a43a.png)
-
-If some corrections are needed, the Chas Report can be reopen via the Reopen function. 
-
-The Cash Report can be printed by clicking on the print function.
-
-![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b7a2a681-4bcd-4b22-a81a-5a40d322a17f.png)
-
 ## 🔹 Cash Withdrawal List
 
 Go to search bar and enter Cash Withdrawal List there and click on New.
@@ -3115,6 +3103,21 @@ In order to print the Cash Withdrawal, it is done on reports.
 When the receipt and withdrawal transactions are made, they can be seen on the Cash Report.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-26423b40-5280-49d2-9fd6-49f2b6a28de2.png)
+
+
+## 🔹 Closed and Post Cash Report
+
+After entering all transactions, it is necessary to change the status of the Cash Report to "closed".
+When the Receipt/Withdrawal order is posted, the Chas Report can be closed.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-e8d891d3-1461-4e1f-ab42-de4f8281a43a.png)
+
+If some corrections are needed, the Chas Report can be reopen via the Reopen function. 
+
+The Cash Report can be printed by clicking on the print function.
+
+![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b7a2a681-4bcd-4b22-a81a-5a40d322a17f.png)
+
 
 # 🔶 Document Printout
 
