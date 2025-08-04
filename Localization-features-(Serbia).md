@@ -3048,7 +3048,7 @@ In the posting section on Cash Desk Card, fill in:
 
 ## 🔹 Cash Report
 
-The first step in posting cash transactions is to open the Cash Report. You can also open the Cash Report directly from the Cash Desk card.
+The first step in posting cash transactions is to open the Cash Report. You can do this either by opening it directly from the Cash Desk card or by typing Cash Report in the search bar and then clicking on New.
 
 <img width="782" height="376" alt="image" src="https://github.com/user-attachments/assets/edda08dc-a864-4e56-8925-4bae5f0fc1af" />
 
