@@ -834,7 +834,7 @@ Block vendor if bank is blocked – This function enables the system to block a 
 
 
 
-https://github.com/user-attachments/assets/8e06cb1c-4b6d-4c5d-8c87-0953b4770853
+https://github.com/user-attachments/assets/674da18f-e460-43b8-8848-75c092635777
 
 
 
