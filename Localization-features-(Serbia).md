@@ -832,6 +832,12 @@ Block vendor if bank is blocked – This function enables the system to block a 
 
 ## 🔹 How to use
 
+
+
+https://github.com/user-attachments/assets/8e06cb1c-4b6d-4c5d-8c87-0953b4770853
+
+
+
 Below is the list of all available actions included within this functionality.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a2fbf2c-947c-482e-b111-5bf766ffa336.png)
