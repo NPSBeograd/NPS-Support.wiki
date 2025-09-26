@@ -24,6 +24,7 @@ Types of documents to be either received or sent are:
 
 | Feature | Description | Release |
 |--|--|--|
+| [Import package ](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-settings) | The package import is used for importing tables | 20.5|
 | [Settings](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-settings) | Settings for further use of E-invoices | 20.5| 
 | [Work with documents](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-work-with-documents) |Process of creating sales invoices, prepayment invoices, purchase invoice, credit memo. | 20.5| 
 | [Other functions](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-other-functions) | Batch invoices sending and automatic get  sales invoices status. | 21.0 | 
