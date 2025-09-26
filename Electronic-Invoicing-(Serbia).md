@@ -24,13 +24,46 @@ Types of documents to be either received or sent are:
 
 | Feature | Description | Release |
 |--|--|--|
-| [Import package ](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-settings) | The package import is used for importing tables | 20.5|
+| [Import package](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-settings) | The package import is used for importing tables | 20.5|
 | [Settings](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-settings) | Settings for further use of E-invoices | 20.5| 
 | [Work with documents](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-work-with-documents) |Process of creating sales invoices, prepayment invoices, purchase invoice, credit memo. | 20.5| 
 | [Other functions](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-other-functions) | Batch invoices sending and automatic get  sales invoices status. | 21.0 | 
 | [Individual and Summary VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-individual-and-summary-vat) | Individual and Summary VAT records are an integral part of the Electronic Invoicing System and are used for recording sales invoices that were not sent as E-Invoices.  | 22.0 | 
 | [Electronic records of previous VAT](https://github.com/NPSBeograd/NPS-Support/wiki/Electronic-Invoicing-(Serbia)#-electronic-records-of-previous-vat) | This system enables the submission of data on previous VAT through the Electronic Invoicing System. | 24.0 | 
 
+# 🔶 Import package
+
+The import of the package is not required if you are using only the NPS e-Invoice extension without the NPS Localization. The package also includes tables for VAT, which are applicable only if the NPS localization extension is installed.
+Importing the e-Invoice package involves loading tables containing data for both the individual and summary VAT registers, as well as the electronic register of input tax. During this process, the VAT settings for the specified registers in the package will be automatically populated.
+The package import is performed through Assisted Setup, where you select Set up NPS SEF from the list.
+
+<img width="273" height="422" alt="image" src="https://github.com/user-attachments/assets/0572b640-9b49-4673-928c-f81d5ba2c95b" />
+
+<img width="813" height="218" alt="image" src="https://github.com/user-attachments/assets/b1f1e820-51e0-4283-be91-34a34b240778" />
+
+It is mandatory to check the box - I accept the warning and privacy notice, and then select the Next action.
+
+<img width="520" height="480" alt="image" src="https://github.com/user-attachments/assets/a62172a8-bbf9-4b92-8c5f-af2e838e014d" />
+
+Select the data type – NPS SEF – and then choose the Next action.
+
+<img width="547" height="506" alt="image" src="https://github.com/user-attachments/assets/2cc68649-0874-442f-a5b7-20fe76e21b98" />
+
+Start the Downloading Package action by selecting this option. A prompt will appear: Do you want to save the package on your client’s computer?
+•	If you select Yes, the package will be downloaded and saved on your computer.
+•	If you select No, the package will not be downloaded to your computer but will remain available for import into BC.
+
+<img width="643" height="411" alt="image" src="https://github.com/user-attachments/assets/e7d47db5-f921-4e72-9686-5d9c8815946d" />
+
+<img width="521" height="178" alt="image" src="https://github.com/user-attachments/assets/914b7b9d-9f70-4950-bc3d-24bee8625aea" />
+
+In the next step, select the Apply Package action to load the configuration data into the Business Central tables. This will apply the package and automatically populate the data in BC. Then, proceed by selecting the Next action.
+
+<img width="628" height="581" alt="image" src="https://github.com/user-attachments/assets/86930140-6336-4534-94c3-ff3519938df7" />
+
+<img width="627" height="586" alt="image" src="https://github.com/user-attachments/assets/22c79df4-5326-4a18-b622-74f91975e86b" />
+
+The package import will take a few minutes. After that, you can proceed with further setup.
 
 # 🔶 Settings
 
