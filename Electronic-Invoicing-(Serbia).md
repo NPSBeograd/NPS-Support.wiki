@@ -33,7 +33,7 @@ Types of documents to be either received or sent are:
 
 # 🔶 Import package
 
-The import of the package is not required if you are using only the NPS e-Invoice extension without the NPS Localization. The package also includes tables for VAT, which are applicable only if the NPS localization extension is installed.
+Retrieving the package is not mandatory if you are using only the NPS e-Invoice extension without the NPS Localization. You can use the NPS e-Invoice extension independently, without the NPS Localization. If both extensions are installed, the package must be retrieved, since it contains VAT tables that apply only when the NPS Localization is present.
 
 Importing the e-Invoice package involves loading tables containing data for both the individual and summary VAT registers, as well as the electronic register of input tax. During this process, the VAT settings for the specified registers in the package will be automatically populated.
 
