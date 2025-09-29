@@ -52,8 +52,11 @@ Select the data type – NPS SEF – and then choose the Next action.
 <img width="547" height="506" alt="image" src="https://github.com/user-attachments/assets/2cc68649-0874-442f-a5b7-20fe76e21b98" />
 
 Start the Downloading Package action by selecting this option. A prompt will appear: Do you want to save the package on your client’s computer?
+
 •	If you select Yes, the package will be downloaded and saved on your computer.
+
 •	If you select No, the package will not be downloaded to your computer but will remain available for import into BC.
+
 
 <img width="643" height="411" alt="image" src="https://github.com/user-attachments/assets/e7d47db5-f921-4e72-9686-5d9c8815946d" />
 
@@ -219,21 +222,22 @@ In order to get electronic invoices from the portal, we enter Purchase e-Invoice
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-715da585-c6bd-43d2-8de0-cabc18a7095b.png)
 
 
-After confirming we want to get invoices from the portal, a new window pops up offering us the option to choose which invoice we want to download. 
+After confirming that we want to get invoices from the portal, a new window pops up giving us the option to choose which invoice we want to retrieve.
+
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-69589da0-03c2-4ed5-85f2-2a1e0b8ad86a.png)
 
 
-If we want to download an individual invoice, then we enter the ID which is found on the portal in the designated field. The ID for the individual purchase invoice can be copied from the URL, as seen in the picture.
+If we want to get an individual invoice, we enter the ID found on the portal in the designated field. The ID for the individual purchase invoice can be copied from the URL, as shown in the picture.
 
 ![image.png](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-1de56b31-ce14-45d6-a8a2-89bce70644a6.png)
 
 
-Once the download is done, you get a confirmation that the download was successful, as shown in the picture
+Once the process is complete, you get a confirmation that it was successful, as shown in the picture.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-f085c079-c879-4d50-910f-77594a07083f.png)
 
-When we open the downloaded invoice (2x click on the invoice) in order to accept it we start the process of posting the purchase invoice. In addition to accepting, we also have the option of rejecting incoming invoices on the same page.
+When we open the retrieved invoice (2x click on the invoice) in order to accept it, we start the process of posting the purchase invoice. In addition to accepting, we also have the option of rejecting incoming invoices on the same page.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-0a01a0d5-8fcd-466d-a94a-cbd8d023696b.png)
 
@@ -243,7 +247,7 @@ After accepting it, we will receive a confirmation message, as shown in the pict
 
  **2. Create incoming document** 
 
-After the invoices have been downloaded from the portal, we create the incoming document from the same page where we confirmed the accepting of the invoice by clicking on the function Related -> Incoming document -> View document, as shown in the picture.
+After the invoices have been retrieved from the portal, we create the incoming document from the same page where we confirmed the acceptance of the invoice by clicking on the function Related -> Incoming document -> View document, as shown in the picture.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-fc5841d3-0366-4bf4-b9dc-21c2090f3655.png)
 
@@ -351,7 +355,7 @@ Sending a number of invoices simultaneously is possible from the list of Posted 
 
 ##  🔹 Get Purchase Invoice on Date
 
-Downloading a number of invoices simultaneously is possible from the E-invoices Purchase list. Select the option Get Purchase Invoices on Date, which is located on the Actions tab in the E-invoices section. Invoices are always downloaded for the past day, or you can choose from - to (from some day to yesterday). The date filter always excludes today when it is Get Purchase Invoices.
+Get a number of invoices simultaneously is possible from the E-invoices Purchase list. Select the option Get Purchase Invoices on Date, which is located on the Actions tab in the E-invoices section. Invoices are always got for the past day, or you can choose from - to (from some day to yesterday). The date filter always excludes today when it is Get Purchase Invoices.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-d6de8adc-cc5c-4f69-8e3e-3836c561d078.png)
 
@@ -361,7 +365,7 @@ Downloading a number of invoices simultaneously is possible from the E-invoices 
 
 ##  🔹 Job Queue Entries
 
-For automatic download, you need to setup up a Create Job Queue entries that downloads the statuses from the portal at a certain time. In the search, type Service Connections -> E-invoice setup -> Actions -> Job queue -> Create Job Queue entries, as shown in the picture.
+For automatic retrieval, you need to set up Create Job Queue entries that get the statuses from the portal at a certain time. In the search, type Service Connections -> E-invoice setup -> Actions -> Job queue -> Create Job Queue Entries, as shown in the picture.
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-9d075713-25a8-4204-af9c-3710e4f586d6.png)
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-68ec2984-40f9-45bb-95cd-4b66c97d631b.png)
