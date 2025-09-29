@@ -362,6 +362,29 @@ Get a number of invoices simultaneously is possible from the E-invoices Purchase
 **![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-b609769c-7f17-4b61-a299-0d6ada089516.png)**
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-24c925b5-1744-488d-a0b3-bf44188d2b36.png)
 
+##  🔹	Get the PDF whit details
+
+The Get PDF with Details function also allows you to retrieve the QR code for the invoice you retrieved.
+
+<img width="811" height="561" alt="image" src="https://github.com/user-attachments/assets/9c590e5b-ef99-4ac7-b157-b4df92b1c78e" />
+
+When getting the invoice, you will always receive a PDF without details and a QR code.
+This action will replace that PDF with a new one that contains more details, including the QR code.
+
+When you run the action, you will receive the following messages:
+
+<img width="621" height="209" alt="image" src="https://github.com/user-attachments/assets/ffc3ad82-257e-4e89-ad2e-22c046b2c3d8" />
+
+<img width="620" height="205" alt="image" src="https://github.com/user-attachments/assets/c68f9a94-5d05-4916-84f1-058a31daf2c6" />
+
+<img width="618" height="212" alt="image" src="https://github.com/user-attachments/assets/09e47d4b-f6b8-4ec4-86a9-eae9124244fb" />
+
+<img width="1008" height="415" alt="image" src="https://github.com/user-attachments/assets/43118115-97ce-46d4-bdb4-01c8b356c3c5" />
+
+Along with the standard PDF of the purchase invoice containing all elements, additional details with the QR code will also be retrieved.
+
+<img width="657" height="631" alt="image" src="https://github.com/user-attachments/assets/f5157fee-529b-4094-ba98-555186b051e3" />
+
 
 ##  🔹 Job Queue Entries
 
