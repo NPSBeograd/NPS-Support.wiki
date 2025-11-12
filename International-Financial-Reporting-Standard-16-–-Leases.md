@@ -258,6 +258,171 @@ General Ledger entries after confirming the schedule - After confirming the sche
 <img width="977" height="617" alt="image" src="https://github.com/user-attachments/assets/01a02783-75e0-4ae0-ab2e-98de8bdcc666" />
 
 
+# 🔶  Accruals Posted - schedule
+
+To post a monthly installment of the schedule, use the Accruals Posted action on the schedule lines. Select the line you want to post and then run the action.
+
+<img width="1019" height="233" alt="image" src="https://github.com/user-attachments/assets/755d6456-9b3f-4c84-aff5-cee2fd6ae07d" />
+
+After posting the selected line on the schedule, the Accruals Posted field for that installment will be automatically marked. Additionally, the system will automatically transfer the first long-term installment to short-term liability, so that at any time the schedule shows 12 short-term installments in accordance with accounting rules.
+
+*For example, if you have posted the first installment on the schedule, the system will automatically reclassify the 13th installment (which was previously long-term) as short-term.
+
+Schedule image (from Business Central Excel) after posting the first installment, showing the transfer of an installment from long-term to short-term liability and displaying 12 short-term installments.
+
+<img width="1019" height="339" alt="image" src="https://github.com/user-attachments/assets/22f56a55-88b5-4321-a12e-76573d958fe2" />
+
+The system does not allow skipping the posting of installments on schedule. Installations must be posted in the order they are defined; otherwise, an error will be displayed.
+
+Error message image.
+
+<img width="670" height="281" alt="image" src="https://github.com/user-attachments/assets/d76813f9-18be-4469-a52a-8ac19513c4c0" />
+
+
+In the General Ledger entries, we can see:
+
+1.	That one installment has been posted, including the principal amount, lease cost, and interest cost.
+
+2.	That the liability has been transferred from a long-term installment to a short-term installment.
+
+3.	That exchange rate differences are included in the posting of the installment.
+
+<img width="980" height="286" alt="image" src="https://github.com/user-attachments/assets/4364798c-306f-4ca1-b445-7f43cacccf19" />
+
+# 🔶 Reverse Posted Accruals
+
+Business Central does not allow reversing an arbitrary installment. If the last posted installment was number 7, the reversal must start from it. It is not possible, for example, to reverse installment number 4, because installments 5, 6, and 7 have already been posted. If you attempt to reverse an installment out of order, the system will display an error.
+
+<img width="609" height="258" alt="image" src="https://github.com/user-attachments/assets/99f1d20d-14da-436c-90e6-2c37912eee14" />
+
+Reversing an installment is initiated using the Reverse Posted Accruals action. You need to select the line you want to reverse and then run the action. A prompt will appear: Do you want to reverse Posted Accruals for contract UGIFRS0-044, schedule UGIFRS0-044-03, period 7?
+
+<img width="974" height="244" alt="image" src="https://github.com/user-attachments/assets/a4865401-6626-4981-b3a7-039eb9376852" />
+
+<img width="628" height="212" alt="image" src="https://github.com/user-attachments/assets/8c23ee52-e538-40c2-b135-54ad1b7811dc" />
+
+On the schedule, for the line that has been reversed, the Accruals Posted checkbox will be unmarked.
+
+<img width="995" height="214" alt="image" src="https://github.com/user-attachments/assets/de872edb-7a43-4042-a9be-dffbf44e3aae" />
+
+In the General Ledger entries, Business Central automatically performs two actions:
+
+1.	It reverses the related entries (because they were previously closed) and reverses the exchange rate differences that occurred when posting the installment from the schedule.
+
+2.	It creates a reversal journal and automatically posts it.
+
+
+We can see that the installation has been reversed (principal, interest, and lease cost), as well as the reclassification from long-term to short-term liability. In this way, the last short-term installment is automatically returned to long-term on the schedule and in the Vendor Ledger Entries.
+General Ledger entries image – posting reversal of the monthly installment:
+
+1.	Reversal of the installment and the long-term to short-term reclassification
+
+2.	Reversal of exchange rate differences
+
+<img width="1019" height="358" alt="image" src="https://github.com/user-attachments/assets/45c1f54b-b2ff-4f28-bebd-b0bae69ddfa5" />
+
+<img width="1019" height="358" alt="image" src="https://github.com/user-attachments/assets/4b8334fe-c67e-4055-bd66-71b9a3077448" />
+
+The journal created by the reversal has the letter “S” prefixed to the contract number, as shown in the Document No. field. This makes it clear that the journal was generated because of reversing an installment.
+
+# 🔶 Create New Schedule Version 
+
+If the contract terms have changed, requiring a modification (e.g., a change in price or interest rate), this is done using the Create New Schedule Version action on the existing contract.
+
+<img width="930" height="598" alt="image" src="https://github.com/user-attachments/assets/4b1e80c9-3f81-4081-8102-4355face53b0" />
+
+You will be prompted: Do you want to deactivate schedule UGIFRS0… version 1 and create a new schedule with version 2?
+
+<img width="678" height="230" alt="image" src="https://github.com/user-attachments/assets/3615fd7a-fa5d-4ffc-8f20-f64759ac509a" />
+
+The action allows you to:
+
+1.	Create a new schedule.
+
+2.	Enter the new modifications (price and interest rate) on the new schedule.
+
+3.	The contract itself will display two versions of the schedule (version 1, 2, 3, 4… depending on how many changes have been made to a single schedule).
+
+4.	Each schedule has its own status.
+
+A schedule that was previously in Active status is now in Old status. The Old status indicates that the contract terms have been changed, and no modifications can be made to that schedule. If you attempt to reverse or post any installment from a schedule in Old status, the system will display an error.
+
+<img width="566" height="261" alt="image" src="https://github.com/user-attachments/assets/2dd5f285-114e-41fb-83ec-9884845669c3" />
+
+The newly created schedule is initially in New status. Enter the updated contract terms on this schedule, and once it is confirmed, its status will change to Active.
+
+<img width="1019" height="204" alt="image" src="https://github.com/user-attachments/assets/edf9c86b-1f3d-4d6a-9669-aecf07240d8c" />
+
+On a new payment schedule, the fixed assets, number of payments, and the start and end periods are locked and cannot be changed. Only a new price and new interest rate can be entered, as these are editable fields. After entry, the system will validate the rows of the schedule.
+
+After making changes, it is necessary to confirm the schedule using the Confirm action so that the Liability Term Type (long-term and short-term) is assigned to the schedule rows and the price change posting is triggered.
+
+New schedule header image.
+
+<img width="999" height="456" alt="image" src="https://github.com/user-attachments/assets/053bcada-1fbb-4480-90dc-018dcf0466c5" />
+
+<img width="1019" height="446" alt="image" src="https://github.com/user-attachments/assets/cda28c3d-037e-40b8-8000-1961c1734774" />
+
+<img width="558" height="190" alt="image" src="https://github.com/user-attachments/assets/bffb66a8-57e9-43bd-ac86-49d06203c263" />
+
+<img width="562" height="192" alt="image" src="https://github.com/user-attachments/assets/65fa1727-1ba7-4578-9944-58956190b51f" />
+
+By using the Confirm action, the entries are posted, and the system will:
+
+1.	Reverse the entries from the old repayment plan.
+
+2.	Post new entries according to the new repayment plan.
+
+3.	The difference between the old and new repayment plan represents the amount of the fixed asset, which will be additionally posted to the existing fixed asset.
+
+4.	Document number – The prefix DE (DE-UGIFRS0-052-01-2) before the contract number indicates that a deactivation has been posted and the price on the repayment plan has been changed.
+
+
+After confirmation, in addition to the generated entries and the maturity of liabilities, the status of the repayment plan is changed to Active. 
+We can see that version 1 is in Old status, while version 2 is in Active status.
+
+<img width="1019" height="235" alt="image" src="https://github.com/user-attachments/assets/70b6bba8-d09e-4656-b55a-7713f912eb43" />
+
+After confirming, it is possible to proceed with posting individual installments, as well as posting subsequent changes to the contract terms, if needed.
+
+# 🔶	Schedule Statistics
+
+
+Statistics can also be accessed from both the Contract page and the Schedule page by running the Statistics action.
+
+Image: IFRS16 Contract
+
+<img width="1019" height="617" alt="image" src="https://github.com/user-attachments/assets/975b17ff-faa3-4f55-9ced-cd0d5325ac1b" />
+
+
+<img width="1019" height="456" alt="image" src="https://github.com/user-attachments/assets/c616129d-90c9-43a0-b7b6-707917445f12" />
+
+The Statistics page provides an overview of all posted general ledger entries and additionally displays summary information, such as open entries and the amounts of long-term and short-term liabilities that have already been posted.
+
+<img width="992" height="558" alt="image" src="https://github.com/user-attachments/assets/d1fb0681-c684-44eb-9221-0a9bfd0c86a9" />
+
+
+On the General tab, you can find the basic information, such as the Contract number, Schedule number, Version number, and Present Value (PV).
+
+On the Repayment Schedule History Review tab, there are linked fields that allow you to view all posted entries. Clicking on a linked field opens the related general ledger entries and vendor ledger entries.
+
+<img width="1009" height="216" alt="image" src="https://github.com/user-attachments/assets/de6bdb61-338b-41ce-b982-3d08ee1d51e0" />
+
+The General Ledger Entries on the Schedule show all entries that have been posted according to the Schedule.
+
+
+# 🔶	Depreciation of Fixed Asset
+
+Depreciation is performed in the standard way by running the Calculate Depreciation action. For a fixed asset related to IFRS 16, you can trigger this action directly from the fixed asset card, which can be accessed either from the payment schedule or via the search by entering Calculate Depreciation.
+
+
+<img width="858" height="243" alt="image" src="https://github.com/user-attachments/assets/5c16d9d4-0b5c-4642-9632-2e263f2b7d70" />
+
+
+<img width="1019" height="707" alt="image" src="https://github.com/user-attachments/assets/6947a15f-a50f-4913-a23f-604ac4ffda79" />
+
+
+<img width="707" height="233" alt="image" src="https://github.com/user-attachments/assets/7660cb45-d70e-4d8d-944a-9b6a3426f6d8" />
 
 
 
