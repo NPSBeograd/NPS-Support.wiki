@@ -322,7 +322,6 @@ General Ledger entries image – posting reversal of the monthly installment:
 
 <img width="1019" height="358" alt="image" src="https://github.com/user-attachments/assets/45c1f54b-b2ff-4f28-bebd-b0bae69ddfa5" />
 
-<img width="1019" height="358" alt="image" src="https://github.com/user-attachments/assets/4b8334fe-c67e-4055-bd66-71b9a3077448" />
 
 The journal created by the reversal has the letter “S” prefixed to the contract number, as shown in the Document No. field. This makes it clear that the journal was generated because of reversing an installment.
 
