@@ -152,7 +152,7 @@ Clicking Yes opens the schedule for the given contract.
 
 <img width="559" height="195" alt="image" src="https://github.com/user-attachments/assets/8f0fd97e-6b76-4ab2-ac98-9b9557722ecc" />
 
-<img width="846" height="555" alt="image" src="https://github.com/user-attachments/assets/9fd3d852-bc13-455a-81c4-f542a5ce2679" />
+<img width="912" height="542" alt="image" src="https://github.com/user-attachments/assets/38c399c5-68cb-4667-aac2-d54a24c0635b" />
 
 The Schedule page opens, where certain fields cannot be edited. These fields are Contract Number, Contract Date, Schedule Number, Version Number, Version Status, Vendor Number, Vendor Name, and Currency Code. Mandatory fields are marked with an asterisk.
 
