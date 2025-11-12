@@ -262,7 +262,8 @@ General Ledger entries after confirming the schedule - After confirming the sche
 
 To post a monthly installment of the schedule, use the Accruals Posted action on the schedule lines. Select the line you want to post and then run the action.
 
-<img width="1019" height="233" alt="image" src="https://github.com/user-attachments/assets/755d6456-9b3f-4c84-aff5-cee2fd6ae07d" />
+<img width="901" height="246" alt="image" src="https://github.com/user-attachments/assets/7af41861-b978-4eb2-ae80-48312bedf867" />
+
 
 After posting the selected line on the schedule, the Accruals Posted field for that installment will be automatically marked. Additionally, the system will automatically transfer the first long-term installment to short-term liability, so that at any time the schedule shows 12 short-term installments in accordance with accounting rules.
 
