@@ -186,7 +186,7 @@ Exclude Interest from the First Payment is an option located on the General tab 
 <img width="899" height="320" alt="image" src="https://github.com/user-attachments/assets/01fd0dda-9502-47aa-a057-2b606dbf27c5" />
 
 
-<img width="923" height="364" alt="image" src="https://github.com/user-attachments/assets/2649de76-3093-4994-b7f5-7c26f6aaca4c" />
+<img width="911" height="378" alt="image" src="https://github.com/user-attachments/assets/416d9d94-3b21-4e79-aff8-c5c93273ad1e" />
 
 
 ## 🔹	Creating a Fixed Asset from the Schedule
