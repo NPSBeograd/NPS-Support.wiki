@@ -600,6 +600,7 @@ Type in the search bar _Travel Orders_. On the open list click on the Travel Ord
 ![image](https://github.com/user-attachments/assets/7bacaa75-ad06-4ad4-9810-a15b6fcf74da)
 
 🔶 Overview
+
 IFRS 16 is an international accounting standard that regulates the accounting treatment of leases and has been applicable since January 1, 2019. Its application requires that leases be recognized through a right-of-use asset and a lease liability, which means that the lease is treated similarly to the purchase of an asset financed through borrowing.
 The NPS enhancement for IFRS 16 simplifies the creation and tracking of contracts, schedules, and fixed assets in accordance with the standard.
 This guide introduces the functionalities provided by the enhancement, including:
