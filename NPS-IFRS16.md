@@ -65,5 +65,47 @@ On the Fixed Asset Posting Group page, it is necessary to define the following f
 -	IFRS16 Interest Expense
 
 
+<img width="1019" height="239" alt="image" src="https://github.com/user-attachments/assets/4835358c-ddfe-488e-a7fd-3245f810c28d" />
+
+
+## 🔹	Versions and Status of the Schedule
+
+A single contract can have multiple schedules. The schedule number consists of the contract number plus the schedule number (sequentially 01, 02, 03).
+The image shows a single contract with two schedules and multiple versions.
+
+<img width="918" height="619" alt="image" src="https://github.com/user-attachments/assets/a0e2b938-ddae-48c8-a3a9-f44f7da711ce" />
+
+The version number of a schedule is automatically increased each time a new version of the schedule is created (e.g., if the leasing provider issues a new schedule for the same contract due to a change in price or contract terms).  
+For the same contract, there can be multiple schedules, and each schedule can have multiple versions (Version 1, 2, 3, 4, 5, etc., depending on the number of changes to the schedule for the same contract).
+
+The version number also tracks the status of the version. Each version can have its own status.
+
+The status of a schedule version can be:
+
+•	New – the initial status, before the schedule is confirmed.
+
+•	Active – after the schedule is confirmed, it receives the status Active. At this point, the contract itself also automatically changes to Active.
+
+•	Old – assigned to an existing version when a new version of the schedule is automatically created due to a change in price (the old schedule 
+becomes Old, and the new version is New until it is confirmed and becomes Active).
+
+•	Closed – automatically assigned when the last installment in the schedule is posted/paid.
+
+The contract status and the schedule version status are interconnected and automated:
+
+•	A schedule in New status changes to Active, and the associated contract automatically changes from Pre-contract to Active.
+
+•	When the last installment is posted, the schedule changes from Active to Closed, and the contract automatically changes from Active to Closed.
+
+Deleting an active schedule is not allowed. You can only delete a schedule that is in the New status.
+
+<img width="702" height="234" alt="image" src="https://github.com/user-attachments/assets/fec4e04f-8370-4349-b4cf-ad1a0f146c6e" />
+
+Deleting a contract is not possible when the contract is active. Deletion is only allowed when the contract is in Pre-contract status.
+
+<img width="1019" height="621" alt="image" src="https://github.com/user-attachments/assets/d31c4b9f-c607-454e-ae11-95db867bdc90" />
+
+
+## 🔹	IFRS16 Contract
 
 
