@@ -253,7 +253,7 @@ Schedule lines image – Accruals Posted.
 
 <img width="945" height="180" alt="image" src="https://github.com/user-attachments/assets/feeea15b-c593-4cdd-b19d-cbf8cbc185fc" />
 
-General Ledger entries after confirming the schedule - After confirming the schedule, the system automatically posts the acquisition cost of the fixed asset, as well as the short-term and long-term liabilities according to the contract date. For each period, a separate posting line is created with a unique General Ledger Entry No.. Vendor entry numbers are important, as they are used later when posting due installments and closing liabilities.
+General Ledger entries after confirming the schedule - After confirming the schedule, the system automatically posts the acquisition cost of the fixed asset, as well as the short-term and long-term liabilities according. For each period, a separate posting line is created with a unique General Ledger Entry No.. Vendor entry numbers are important, as they are used later when posting due installments and closing liabilities.
 
 <img width="977" height="617" alt="image" src="https://github.com/user-attachments/assets/01a02783-75e0-4ae0-ab2e-98de8bdcc666" />
 
