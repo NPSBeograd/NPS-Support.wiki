@@ -16,4 +16,4 @@ On top of Base Code partners we have delivered multiple extensions. Help for the
 |Advanced Manufacturing Cost Calculation  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Advanced-Manufacturing-Cost-Calculation) |
 |Payment Discounts  | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Payment-Discounts) |
 |Sales Price Inventory Value | [Link](https://github.com/NPSBeograd/NPS-Support/wiki/Sales-Price-Inventory-Value) |
-|International Financial Reporting Standard 16 – Leases| [Link](https://github.com/NPSBeograd/NPS-Support/wiki/International-Financial-Reporting-Standard-16-%E2%80%93-Leases#-overview) |
+|International Financial Reporting Standard 16 – Leases| [Link](https://github.com/NPSBeograd/NPS-Support/wiki/International-Financial-Reporting-Standard-16#-overview) |
