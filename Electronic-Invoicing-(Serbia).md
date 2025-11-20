@@ -308,7 +308,7 @@ After getting the status, the system will confirm that the processing is complet
 If our customer is a public company, both PIB and JBKJS numbers are sent from the customer’s card, on the basis of which SEF will then make the transfer to SUF (Serbian: SUF - Invoice management system).
 
 
-##  🔹  Credit memo
+##  🔹  Debit memo
 
 This type of document is created in the same way as a sales invoice. The only difference is that the document must be marked as a “Debit Document Type” by toggling the "Debit document type" button in the sales invoice’s electronic invoicing section as shown in the picture.
 
