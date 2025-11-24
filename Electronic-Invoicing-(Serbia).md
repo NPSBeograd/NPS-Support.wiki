@@ -338,6 +338,39 @@ When we are on the list → Posted Sales Invoices → Update Document→ Do Not 
 <img width="1008" height="285" alt="image" src="https://github.com/user-attachments/assets/65f00218-d582-42a5-bc01-5f42ff83e134" />
 
 
+##  🔹 Add Comments to Sales Invoices
+
+
+To include a specific comment on a sales invoice:
+
+- Use the Comment action.
+
+- The comment will be displayed on invoices sent to the E‑Invoice portal.
+
+- This means the customer will receive both the invoice and the comment.
+
+- The Comment field can be used to reference a specific legal provision, depending on the clauses required for inclusion in the document.
+
+
+<img width="801" height="277" alt="image" src="https://github.com/user-attachments/assets/3e91d164-4c5d-41b4-ac64-9318e8812c45" />
+
+
+Comment Field (Character Limit)
+
+• 	The Comment field has a limited number of characters.
+
+• 	To include longer text, you can enter the comment across multiple lines.
+
+• 	The comment will still be displayed on invoices sent to the E‑Invoice portal, ensuring the customer receives both the invoice and the comment.
+
+
+<img width="1008" height="236" alt="image" src="https://github.com/user-attachments/assets/af91ff71-61fa-426e-9d49-a7c2202f25d8" />
+
+
+<img width="665" height="607" alt="image" src="https://github.com/user-attachments/assets/00f09b87-41b8-46a7-95aa-86c57c5e75ea" />
+
+
+
 ##  🔹  Debit memo
 
 This type of document is created in the same way as a sales invoice. The only difference is that the document must be marked as a “Debit Document Type” by toggling the "Debit document type" button in the sales invoice’s electronic invoicing section as shown in the picture.
