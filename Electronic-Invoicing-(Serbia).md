@@ -289,6 +289,21 @@ In the same (posted) document, located in the electronic invoicing section, ther
 **The E-Invoice error text field** - shows the description of the error if the invoice was not successfully sent                                   
 **The E-Invoice status** - Shows the eInvoice statuses on the E-Fakture portal (Sent, Cancelled, Rejected, Approved...)
 
+##  🔹	Update Document
+
+On the posted sales invoice, we have the Update Document feature. It enables us to input the Sales Invoice ID into Business Central, specifically for invoices manually entered on the E-Invoice portal. Here's how it works:
+
+•	For invoices sent from Business Central, the system automatically retrieves the ID from the portal and assigns it to the corresponding sales invoice.
+•	For invoices manually entered on the E-Invoice portal, you can input the ID assigned using the Update Document feature.
+
+<img width="800" height="301" alt="image" src="https://github.com/user-attachments/assets/432b9d87-c58d-4a63-8523-bd598908fa5f" />
+
+<img width="1008" height="425" alt="image" src="https://github.com/user-attachments/assets/96f91edf-978d-481d-b98d-af43466ad504" />
+
+Sales Invoice ID - The code retrieved from the E-Invoice portal is depicted in the image
+
+<img width="735" height="258" alt="image" src="https://github.com/user-attachments/assets/a31ee625-b67d-4f72-a558-7c05313b1405" />
+
 
 ##  🔹 Get invoice status 
 
