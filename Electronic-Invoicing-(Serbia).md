@@ -325,6 +325,19 @@ After getting the status, the system will confirm that the processing is complet
 If our customer is a public company, both PIB and JBKJS numbers are sent from the customer’s card, on the basis of which SEF will then make the transfer to SUF (Serbian: SUF - Invoice management system).
 
 
+##  🔹	Do not send e-invoicing
+
+Do not send E-Invoice is an enhancement that allows you to mark which document you do not want to send to the E-Invoice portal. This field enables us to designate which document (invoice or credit memo) we prefer not to transmit to the E-Invoice portal.
+
+When we are on the list → Posted Sales Invoices → Update Document→ Do Not Send e-invoice
+
+<img width="757" height="247" alt="image" src="https://github.com/user-attachments/assets/4ba91597-dace-4143-9261-8860fbdae31f" />
+
+<img width="779" height="424" alt="image" src="https://github.com/user-attachments/assets/df8e21a5-ee7d-402e-9a79-233bde63eff5" />
+
+<img width="1008" height="285" alt="image" src="https://github.com/user-attachments/assets/65f00218-d582-42a5-bc01-5f42ff83e134" />
+
+
 ##  🔹  Debit memo
 
 This type of document is created in the same way as a sales invoice. The only difference is that the document must be marked as a “Debit Document Type” by toggling the "Debit document type" button in the sales invoice’s electronic invoicing section as shown in the picture.
