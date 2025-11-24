@@ -312,7 +312,7 @@ If our customer is a public company, both PIB and JBKJS numbers are sent from th
 
 This type of document is created in the same way as a sales invoice. The only difference is that the document must be marked as a “Debit Document Type” by toggling the "Debit document type" button in the sales invoice’s electronic invoicing section as shown in the picture.
 
-We always select the invoice related to the charge memo, the invoice whose value should be increased by the amount of the Charge memo. When we marked that it is Debit Document Type, we must select Source Invoice No. or to enter a date (period, month, day) in the Date Period field. 
+We always select the invoice related to the debit memo, the invoice whose value should be increased by the amount of the debit memo. When we marked that it is Debit Document Type, we must select Source Invoice No. or to enter a date (period, month, day) in the Date Period field. 
 
 ![alt](https://github.com/NPSBeograd/NPS-Support/blob/main/.attachments/image-8ea822c6-a740-4deb-9c0a-372ac8baf794.png)
 
