@@ -291,12 +291,9 @@ In the same (posted) document, located in the electronic invoicing section, ther
 
 ##  🔹	Update Document
 
-On the posted sales invoice, we have the Update Document feature. It enables us to input the Sales Invoice ID into Business Central, specifically for invoices manually entered on the E-Invoice portal. Here's how it works:
+On the posted sales invoice, there is an Update Document feature that allows you to enter the Sales Invoice ID into Business Central. This feature is used exclusively for invoices that were manually entered on the E-Fakture portal.
 
-•	For invoices sent from Business Central, the system automatically retrieves the ID from the portal and assigns it to the corresponding sales invoice.
-
-•	For invoices manually entered on the E-Invoice portal, you can input the ID assigned using the Update Document feature.
-
+For such invoices, the ID assigned on the portal can be manually entered into Business Central using the Update Document function.
 
 <img width="800" height="301" alt="image" src="https://github.com/user-attachments/assets/432b9d87-c58d-4a63-8523-bd598908fa5f" />
 
