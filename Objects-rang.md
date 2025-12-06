@@ -67,7 +67,11 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| SPI        | Sales Price Inventory Value            | 49021601 | 49021650 |
+| SPI        | Sales Price Inventory Value            | 49021601 | 49021630 |
+
+|**Feature**|**Description**                          |  **From**|    **To**|
+|-----------|-----------------------------------------|---------:|---------:|
+| SPI        | Sales Price Inventory Value            | 49021631 | 49021660 |
 
 - **NPS rang objekata za HLC**: 49021690 - 49021699 
 
