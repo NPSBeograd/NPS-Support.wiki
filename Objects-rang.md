@@ -71,7 +71,7 @@
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| SPI        | Sales Price Inventory Value            | 49021631 | 49021660 |
+| ESP       | Electronic Shipments                    | 49021631 | 49021660 |
 
 - **NPS rang objekata za HLC**: 49021690 - 49021699 
 
