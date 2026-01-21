@@ -179,20 +179,15 @@ Update Document allows you to enter data that has not been transferred to the e-
 
 <img width="1019" height="361" alt="image" src="https://github.com/user-attachments/assets/11a4aee2-9f3b-48c7-8998-1c38a1a96c5b" />
 
+In the Update Document action, you can enter the ID from the portal in the following cases:
+•	when the document was sent directly from the portal,
+•	or when the document was sent, but the ID has not yet been transferred to the BC system.
+In these situations, the ID can be entered later using the Update Document action.
+The ID is essential as it allows:
+•	tracking and retrieving the document’s status,
+•	as well as potentially canceling the document.
 
-
-After that, you can send the shipment by using the Send Document action.
-
-
-<img width="830" height="417" alt="image" src="https://github.com/user-attachments/assets/08d1120a-6ff3-4205-b360-5a13ecb84bd7" />
-
-
-
-After sending, the Send Document action populates the fields on the Electronic Shipments Integration tab.
-
-
-
-<img width="1019" height="299" alt="image" src="https://github.com/user-attachments/assets/6c52add7-200f-41ba-84ab-c177605fe3ee" />
+<img width="1019" height="862" alt="image" src="https://github.com/user-attachments/assets/8c3b9ede-87d4-4cd2-91ea-b6bf47bba8d2" />
 
 
 
@@ -241,8 +236,41 @@ After that, the customer’s receipt can be either accepted or rejected using th
 This action allows you to delete the selected E-document from the system. Deletion is used when a document was created by mistake or does not need to be sent. After deletion, it is possible to create a new E-document for the same original document, ensuring process continuity and data accuracy.
 
 
-
 <img width="1019" height="394" alt="image" src="https://github.com/user-attachments/assets/fef0c937-385a-4ffa-8f9b-94767be7fdc5" />
+
+
+## 🔹 Send Document
+
+The action Send Document is used to send the document to the e-Shipment portal.
+
+
+<img width="884" height="344" alt="image" src="https://github.com/user-attachments/assets/cfbda068-2126-4a47-b990-c08f8c039224" />
+
+
+After sending the document, the fields are populated on the Electronic Shipments Integration tab.
+
+
+<img width="931" height="228" alt="image" src="https://github.com/user-attachments/assets/56102a91-8e76-4ca8-8c10-2985cdf28d92" />
+
+
+## 🔹 Get Approval
+
+Status can be retrieved using the Get Approval action, either from the e-Document list or directly on the document.
+
+
+<img width="957" height="257" alt="image" src="https://github.com/user-attachments/assets/93a944c9-8a28-440b-a810-171e427df3b0" />
+
+
+<img width="957" height="325" alt="image" src="https://github.com/user-attachments/assets/a99089d2-1fcb-4fb6-af0e-919c1e1f34f3" />
+
+
+Statuses are visible both on the e-Document list and on the document itself, in the Electronic Shipments Integration tab.
+
+
+<img width="1019" height="310" alt="image" src="https://github.com/user-attachments/assets/8b9e80d9-b109-40bc-b500-abbd1376008c" />
+
+
+<img width="1019" height="252" alt="image" src="https://github.com/user-attachments/assets/f6951f8d-ec9e-4554-8592-d83d3e1ecd0e" />
 
 
 
