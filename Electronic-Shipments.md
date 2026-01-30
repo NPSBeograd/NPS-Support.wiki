@@ -273,5 +273,10 @@ Statuses are visible both on the e-Document list and on the document itself, in 
 <img width="1019" height="252" alt="image" src="https://github.com/user-attachments/assets/f6951f8d-ec9e-4554-8592-d83d3e1ecd0e" />
 
 
+## 🔹 Completely Invoiced
 
+Completely Invoiced is a field that is visible on the e-documents list and specifically refers to e-shipments. It enables the user to see from the list which delivery has been fully invoiced, that is, for which the sales process has been completed.
+
+
+<img width="1019" height="193" alt="image" src="https://github.com/user-attachments/assets/b7c17d40-b24a-40a9-921b-8033b7fa2a03" />
 
