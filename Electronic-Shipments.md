@@ -190,12 +190,30 @@ The ID is essential as it allows:
 <img width="1019" height="862" alt="image" src="https://github.com/user-attachments/assets/8c3b9ede-87d4-4cd2-91ea-b6bf47bba8d2" />
 
 
+## 🔹	Hazardous Materials
+
+To activate the Hazardous Materials action on the list and enable further data entry for hazardous materials, the Contains Hazardous Materials option must first be selected using the Update Document action.
+
+<img width="857" height="347" alt="image" src="https://github.com/user-attachments/assets/9fc29b8a-29cf-4240-a6de-29349c82d84f" />
+
+<img width="757" height="460" alt="image" src="https://github.com/user-attachments/assets/32fa2499-d964-4776-bb8c-b2e63599bd85" />
+
+
 
 ## 🔹   Validate Document
 
 This action checks the validity of the e-document before it is sent. Validation includes verifying all required structures and formats needed for electronic exchange, ensuring that the document complies with both the system and external service rules.
 
+
 <img width="949" height="395" alt="image" src="https://github.com/user-attachments/assets/c66b3733-4429-4f64-887b-6607a1e3344a" />
+
+
+After selecting the checkbox, the action will become visible and enabled for further data entry.
+
+
+<img width="646" height="218" alt="image" src="https://github.com/user-attachments/assets/5a742e70-b1e3-4ec5-82bc-752c3010ba5c" />
+
+
 
 
 ## 🔹    Download PDF
@@ -215,20 +233,20 @@ The Get Changes action allows you to download information about the customer’s
 <img width="936" height="426" alt="image" src="https://github.com/user-attachments/assets/1b50c0cd-85ed-48be-9c70-65e2ee8b0fe6" />
 
 
-
 <img width="971" height="601" alt="image" src="https://github.com/user-attachments/assets/db11550c-4cfd-433f-80c1-3798de4c7cd0" />
-
 
 
 <img width="667" height="252" alt="image" src="https://github.com/user-attachments/assets/8368dffa-abd6-4447-aef6-3e89869e2f27" />
 
 
-
 After that, the customer’s receipt can be either accepted or rejected using the Accept or Reject actions.
 
 
-
 <img width="1019" height="445" alt="image" src="https://github.com/user-attachments/assets/9b342680-1ac0-4338-a77e-6b68520c11af" />
+
+
+<img width="1004" height="219" alt="image" src="https://github.com/user-attachments/assets/79db7a9c-4f45-44f2-9292-9b4cafb5942d" />
+
 
 
 ## 🔹   Delete E-document
