@@ -267,9 +267,6 @@ Status can be retrieved using the Get Approval action, either from the e-Documen
 Statuses are visible both on the e-Document list and on the document itself, in the Electronic Shipments Integration tab.
 
 
-<img width="1019" height="310" alt="image" src="https://github.com/user-attachments/assets/8b9e80d9-b109-40bc-b500-abbd1376008c" />
-
-
 <img width="1019" height="252" alt="image" src="https://github.com/user-attachments/assets/f6951f8d-ec9e-4554-8592-d83d3e1ecd0e" />
 
 
