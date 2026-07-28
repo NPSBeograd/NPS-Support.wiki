@@ -109,19 +109,25 @@
 |-----------|-----------------------------------------|---------:|---------:|
 | CWM       | Customs Warehouse Management            | 49021790 | 49021809 |
 
+- **NPS rang objekata za POS**: 49021810 - 49021859
+
+|**Feature**|**Description**                          |  **From**|    **To**|
+|-----------|-----------------------------------------|---------:|---------:|
+| POS       | Point of Sale Retail                    | 49021810 | 49021859 |
+
 
 - **NPS rang objekata za Test Automation**: 49021958- 49022039
 
 |**Feature**|**Description**                          |  **From**|    **To**|
 |-----------|-----------------------------------------|---------:|---------:|
-| IFR       | International Financial Reporting       | 49021850 | 49021852 |
-| CWM       | Customs Warehouse Management            | 49021853 | 49021857 |
-| RAP       | Recommend Apps                          | 49021858 | 49021859 |
-| PYD       | Payment Discounts                       | 49021860 | 49021869 |
-| SPI       | Sales Price Inventory Value             | 49021870 | 49021879 |
-| EIN       | Electronic Invoicing                    | 49021880 | 49021910 |
-| ELC       | EIN and Localization Connector          | 49021910 | 49021916 |
-| TRO       | Travel Order                            | 49021917 | 49021927 |
-| MFM       | Manufacturing Management                | 49021928 | 49021938 |
+| IFR       | International Financial Reporting       | 49021939 | 49022039 |
+| CWM       | Customs Warehouse Management            | 49021939 | 49022039 |
+| RAP       | Recommend Apps                          | 49021939 | 49022039 |
+| PYD       | Payment Discounts                       | 49021939 | 49022039 |
+| SPI       | Sales Price Inventory Value             | 49021939 | 49022039 |
+| EIN       | Electronic Invoicing                    | 49021939 | 49022039 |
+| ELC       | EIN and Localization Connector          | 49021939 | 49022039 |
+| TRO       | Travel Order                            | 49021939 | 49022039 |
+| MFM       | Manufacturing Management                | 49021939 | 49022039 |
 | NPS       | Localization Feature                    | 49021939 | 49022039 |
 
