@@ -115,6 +115,12 @@
 |-----------|-----------------------------------------|---------:|---------:|
 | POS       | Point of Sale Retail                    | 49021810 | 49021859 |
 
+- **NPS rang objekata za PRA**: 49021860 - 49021874
+
+| **Feature** | **Description**              | **From**  | **To**    |
+| ----------- | ---------------------------- | --------- | --------- |
+| PRA         | Payment Reconciliation Agent | 49021860  | 49021874  |
+
 
 - **NPS rang objekata za Test Automation**: 49021958- 49022039
 
