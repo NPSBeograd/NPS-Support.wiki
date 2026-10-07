@@ -121,6 +121,12 @@
 | ----------- | ---------------------------- | --------- | --------- |
 | PRA         | Payment Reconciliation Agent | 49021860  | 49021874  |
 
+- **NPS rang objekata za OHS**: 49021875 - 49021899
+
+| **Feature** | **Description**                | **From**  | **To**    |
+| ----------- | ------------------------------ | --------- | --------- |
+| PRA         | Occupational Health and Safety | 49021875  | 49021899  |
+
 
 - **NPS rang objekata za Test Automation**: 49021958- 49022039
 
