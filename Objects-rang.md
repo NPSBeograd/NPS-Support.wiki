@@ -125,7 +125,7 @@
 
 | **Feature** | **Description**                | **From**  | **To**    |
 | ----------- | ------------------------------ | --------- | --------- |
-| PRA         | Occupational Health and Safety | 49021875  | 49021899  |
+| PRA         | Occupational Health and Safety | 49021875  | 49021909  |
 
 
 - **NPS rang objekata za Test Automation**: 49021958- 49022039
